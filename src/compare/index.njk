@@ -2,7 +2,7 @@
 layout: base.njk
 title: Compare
 permalink: /compare/
-description: Detection and false positives for Atomdrift and other scanners on 30 days of live zero-day malware and known-good samples, at each sensitivity setting.
+description: Detection and false positives for Atomdrift and other scanners on the latest live zero-day malware and known-good samples, at each sensitivity setting.
 ---
 <link rel="stylesheet" href="/assets/css/compare.css">
 
@@ -36,12 +36,12 @@ description: Detection and false positives for Atomdrift and other scanners on 3
 <div class="main-full scoreboard" id="compare-scoreboard">
   <div class="scoreboard-header">
     <h1>Zero-day detection</h1>
-    {% if scoreboard.meanAge != null %}<p class="sample-age"><strong>{{ scoreboard.meanAge | pct1 }} h</strong> average malware age at scan</p>{% endif %}
+    {% if scoreboard.days %}<p class="sample-age">Based on {{ scoreboard.days }}d of sampling{% if scoreboard.meanAge != null %} (average sample age: {{ scoreboard.meanAge | pct1 }}h){% endif %}</p>{% endif %}
   </div>
 
   <div class="scoreboard-toolbar">
     <p class="benchmark-period">
-      <span>{% if scoreboard.days %}{{ scoreboard.days }} days · {% endif %}{{ scoreboard.dateRange }}</span>
+      <span>{{ scoreboard.dateRange }}</span>
       <span id="compare-count" aria-live="polite">{{ counts(scoreboard.all) }}</span>
     </p>
     {% if scoreboard.ecosystems | length %}
@@ -90,16 +90,16 @@ description: Detection and false positives for Atomdrift and other scanners on 3
   <details class="comparison-section run-history" open>
     <summary><h2>Detection rate history</h2></summary>
     <div class="section-heading">
-      <p>Malware detected · all ecosystems</p>
+      <p>Malware detected · all ecosystems · last {{ scoreboard.historyDays }} days</p>
       <label for="compare-peer">Compare with
         <select id="compare-peer">
-          {% for key, name in scoreboard.chart.labels %}{% if key != 'ascan' %}
+          {% for key, name in scoreboard.chart.labels %}{% if key != 'ascan' and key != 'ascan-zero-day' %}
           <option value="{{ key }}"{% if key == 'virustotal' %} selected{% endif %}>{{ name }}</option>
           {% endif %}{% endfor %}
         </select>
       </label>
     </div>
-    <div class="legend trend-legend"><span><i class="atomdrift"></i>Atomdrift</span><span><i class="peer"></i><span class="peer-name"></span></span></div>
+    <div class="legend trend-legend"><span><i class="ascan"></i>{{ scoreboard.chart.labels.ascan }}</span>{% if scoreboard.chart.labels['ascan-zero-day'] %}<span><i class="ascan-zero-day"></i>{{ scoreboard.chart.labels['ascan-zero-day'] }}</span>{% endif %}<span><i class="peer"></i><span class="peer-name"></span></span></div>
     <svg class="trend-plot" role="img" aria-label="Per-run malware detection rates"></svg>
     <details class="chart-data">
       <summary>Data</summary>

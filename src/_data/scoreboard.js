@@ -1,5 +1,16 @@
 const battle = require("./battle.json");
+const history = require("./history.json");
 const providers = require("./providers.json");
+
+const day = 24 * 60 * 60 * 1000;
+const historyDays = 30; // the trend spans longer than the scoreboard's window
+
+// scored counts the samples an engine returned any verdict on. It falls short of
+// the cohort only for an engine added inside the window (it was not run on the
+// older samples), which is scored on the samples it saw rather than charged a
+// miss for runs it was never part of.
+const scored = (row) => ["hostile", "suspicious", "benign", "nodata", "errored", "unsupported"]
+  .reduce((n, tier) => n + (row[tier] || 0), 0);
 
 module.exports = function () {
   const labels = Object.fromEntries(Object.entries(providers)
@@ -11,15 +22,19 @@ module.exports = function () {
     const rows = detection.filter((row) => Object.hasOwn(labels, row.scanner))
       .map((row) => {
         const fp = knownGood.get(row.scanner);
+        const of = Math.min(scored(row), bad) || bad;
+        const goodOf = fp ? Math.min(scored(fp), good) || good : good;
+        const breakdown = [[row.hostile, "hostile"], [row.suspicious, "suspicious"], [row.unsupported, "out of scope"],
+          [row.nodata, "no record"], [row.errored, "errors"]].filter(([n]) => n).map(([n, label]) => n + " " + label);
+        if (of < bad) breakdown.unshift(`newest ${of} of ${bad} samples`);
         return {
           key: row.scanner,
           name: labels[row.scanner],
-          hostile: 100 * row.hostile / bad,
-          suspicious: 100 * row.suspicious / bad,
-          errors: 100 * (row.errored || 0) / bad,
-          breakdown: [[row.hostile, "hostile"], [row.suspicious, "suspicious"], [row.unsupported, "out of scope"],
-            [row.nodata, "no record"], [row.errored, "errors"]].filter(([n]) => n).map(([n, label]) => n + " " + label).join(" · "),
-          falsePositive: good ? 100 * (fp?.hostile ?? 0) / good : 0,
+          hostile: 100 * row.hostile / of,
+          suspicious: 100 * row.suspicious / of,
+          errors: 100 * (row.errored || 0) / of,
+          breakdown: breakdown.join(" · "),
+          falsePositive: goodOf ? 100 * (fp?.hostile ?? 0) / goodOf : 0,
         };
       }).sort((a, b) => (b.hostile + b.suspicious) - (a.hostile + a.suspicious)
         || b.hostile - a.hostile || a.name.localeCompare(b.name));
@@ -35,26 +50,21 @@ module.exports = function () {
 
   const end = Date.parse(battle.window?.to || battle.generated_at);
   const days = battle.window?.days || 0;
-  const start = days ? end - days * 24 * 60 * 60 * 1000 : end;
-  const byRun = new Map();
-  for (const sample of battle.samples || []) {
-    if (sample.label !== "bad") continue;
-    const when = Date.parse(sample.scanned_at || battle.generated_at);
-    if (!Number.isFinite(when) || when < start || when > end) continue;
-    if (!byRun.has(when)) byRun.set(when, { at: when, n: 0, values: {} });
-    const run = byRun.get(when);
-    run.n++;
-    for (const verdict of sample.verdicts || []) {
-      const key = verdict.scanner;
-      if (!Object.hasOwn(labels, key) || key === sample.excluded) continue;
-      const flagged = verdict.tier === "hostile" || verdict.tier === "suspicious";
-      run.values[key] = (run.values[key] || 0) + Number(flagged);
-    }
-  }
-  const runs = Array.from(byRun.values()).sort((a, b) => a.at - b.at);
-  for (const run of runs) {
-    for (const key of Object.keys(run.values)) run.values[key] /= run.n;
-  }
+
+  // The trend reads history.json, one point per run, so it can reach further back
+  // than the samples battle.json pools. "detected" is hostile or suspicious, the
+  // measure the bars use.
+  const runs = history.filter((point) => point.detected)
+    .map((point) => ({
+      at: Date.parse(point.at),
+      n: point.bad,
+      values: Object.fromEntries(Object.entries(point.detected).filter(([key]) => Object.hasOwn(labels, key))),
+    }))
+    .filter((run) => Number.isFinite(run.at))
+    .sort((a, b) => a.at - b.at);
+  const historyEnd = runs.at(-1)?.at ?? end;
+  const historyStart = historyEnd - historyDays * day;
+  const recent = runs.filter((run) => run.at >= historyStart);
   const sensitivity = {};
   for (const key of ["ascan", "virustotal"]) {
     sensitivity[key] = (battle.operating_points || [])
@@ -66,9 +76,9 @@ module.exports = function () {
   const period = new Intl.DateTimeFormat("en-US", { ...dateOptions, year: "numeric" });
   const dateFrom = battle.window?.from ? Date.parse(battle.window.from) : end;
   return {
-    all, ecosystems, days,
+    all, ecosystems, days, historyDays,
     dateRange: period.formatRange(dateFrom, end),
     meanAge: battle.malware_age?.mean_hours,
-    chart: { labels, runs, sensitivity, start, end },
+    chart: { labels, runs: recent, sensitivity, start: historyStart, end: historyEnd },
   };
 };

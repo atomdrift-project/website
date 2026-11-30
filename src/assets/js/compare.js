@@ -46,20 +46,22 @@
   if (trend) {
     const peer = root.querySelector("#compare-peer");
     const legend = root.querySelector(".peer-name");
-    const drawTrend = graph(trend, 142, (width) => {
-      const left = 35, right = width - 14, top = 12, bottom = 112;
+    const own = ["ascan", "ascan-zero-day"].filter((key) => data.labels[key]);
+    const drawTrend = graph(trend, 170, (width) => {
+      const left = 35, right = width - 14, top = 12, bottom = 140;
       const x = (at) => left + (at - data.start) * (right - left) / (data.end - data.start);
       const y = (value) => bottom - value * (bottom - top);
       const peerName = data.labels[peer.value];
       legend.textContent = peerName;
-      trend.setAttribute("aria-label", `Detection rate history for Atomdrift and ${peerName}`);
+      trend.setAttribute("aria-label", `Detection rate history for ${own.map((key) => data.labels[key]).join(", ")} and ${peerName}`);
       for (const value of [0, .5, 1]) yTick(trend, left, right, y(value), 100 * value + "%");
       const ticks = width < 430 ? [[0, "start"], [1, "end"]] : [[0, "start"], [.5, "middle"], [1, "end"]];
       for (const [part, anchor] of ticks) {
         const at = data.start + (data.end - data.start) * part;
         mark(trend, "text", { x: x(at), y: bottom + 19, "text-anchor": anchor }, date.format(at));
       }
-      for (const [engine, style] of [[peer.value, "virustotal"], ["ascan", "ascan"]]) {
+      // The peer is drawn first so Atomdrift's own lines sit on top of it.
+      for (const [engine, style] of [[peer.value, "peer"], ...own.toReversed().map((key) => [key, key])]) {
         let path = "", continuing = false;
         for (const run of data.runs) {
           const value = run.values[engine];
@@ -74,7 +76,9 @@
         const a = previous ? x((previous.at + run.at) / 2) : left;
         const b = next ? x((next.at + run.at) / 2) : right;
         const hit = mark(trend, "rect", { x: a, y: top, width: b - a, height: bottom - top, class: "hit" });
-        mark(hit, "title", {}, `${date.format(run.at)} ${time.format(run.at)} UTC · ${run.n} samples · Atomdrift ${percent(run.values.ascan)} · ${peerName} ${percent(run.values[peer.value])}`);
+        const rates = [...own, peer.value].filter((key) => run.values[key] != null)
+          .map((key) => `${data.labels[key]} ${percent(run.values[key])}`);
+        mark(hit, "title", {}, [`${date.format(run.at)} ${time.format(run.at)} UTC`, `${run.n} samples`, ...rates].join(" · "));
       }
     });
     peer.addEventListener("change", drawTrend);
