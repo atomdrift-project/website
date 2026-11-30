@@ -6,7 +6,7 @@ summary: "How Atomdrift works, and why it was built"
 
 The founder of the Atomdrift Project - Thomas Stromberg - sat down with Josh Bressers of the [Open Source Security](https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift/) podcast to discuss how it works, and why it was built. Specific topics include:
 
-- The inspiration: The 3CX attack - how a `strings` diff of the trojaned FFmpeg library made the implant "plain as fucking day"
+- The inspiration: The 3CX attack - how a `strings` diff of dylibs made the implant "plain as fucking day"
 - Atoms and malecules: one new behavior is noise, a suspicious combination is signal
 - Why hand-written YARA rules stopped scaling: supply-chain attacks went from one or two a week to several a day
 - XZ Utils: flagged as interesting, not hostile
