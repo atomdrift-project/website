@@ -84,6 +84,8 @@
 .scoreboard .sensitivity-ends { display: flex; justify-content: space-between; color: var(--iron); font-size: 11px; }
 .scoreboard #sensitivity-explanation { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 .scoreboard #sensitivity-explanation code { white-space: nowrap; }
+.scoreboard .note-mark { color: #dc2626; font-weight: 700; text-decoration: none; }
+.scoreboard .note { margin: 32px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 @media (max-width: 545px) {
   .scoreboard { padding-inline: 15px; }
   .scoreboard .benchmark-period { display: block; }
