@@ -1,26 +1,20 @@
 ---
 title: "Atomdrift on the Open Source Security podcast"
 date: 2026-11-30
-summary: "How Atomdrift works, and why it was built"
+summary: "Seven takeaways on why scanners keep missing supply-chain attacks"
 ---
 
-The founder of the Atomdrift Project - Thomas Stromberg - sat down with Josh Bressers of the [Open Source Security](https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift/) podcast to discuss how it works, and why it was built. Specific topics include:
+Sendmail, OpenSSH, tcpdump, XZ Utils: each shipped a backdoor, and each was caught by a curious engineer. "None of these attacks were discovered by a malware scanner," Atomdrift founder Thomas Stromberg told Josh Bressers of the [Open Source Security](https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift/) podcast. In an hour-long interview, Stromberg explained why he thinks that is, and what he built in response. The seven points worth your time:
 
-- The inspiration: The 3CX attack - how a `strings` diff of dylibs made the implant "plain as fucking day"
-- Atoms and malecules: one new behavior is noise, a suspicious combination is signal
-- Why hand-written YARA rules stopped scaling: supply-chain attacks went from one or two a week to several a day
-- XZ Utils: flagged as interesting, not hostile
-- The self-improving loop: follow the blogs, grab the sample, test detection, let LLMs fix the rules - behind tons of guardrails
-- [stng](/stng/): strings++ for Go and Rust binaries, with automatic XOR decoding
-- [cleave](/cleave/): ~175,000 rules across regex, AST matching, and YARA - it reports behaviors, not verdicts
-- [scan](/scan/): one model stalled at 40% detection; the [Azoth](/azoth/) ensemble of LightGBM models reaches 95-97% on ELF
-- Scanning source and binaries: most scanners ignore C and Go
-- Local first: no GPU required, runs on a Raspberry Pi; the LLM second opinion is optional
-- Bloom filters: skip known files without shipping 275TB of data
-- Evasion: most Go malware is written in Lua, because nobody scans Lua
-- Open rules: the free feed runs a couple of days behind, so attackers can't tune against fresh signatures
-- Tunable paranoia: like `gzip -9`, `-l` sets the false-positive rate per 100 million samples (default: 25)
-- What's next: an open-source VirusTotal
+- **The 3CX implant was never hidden.** Stromberg ran `strings` on the trojanized library and on a clean copy, then diffed the two. The result, he said, was "plain as fucking day." Nobody had looked.
+- **Nobody looks, because looking isn't the default.** "If it isn't the default, it will not ever be done," Stromberg said. He was blunt about npm and GitHub, whose owner has "hundreds of billions of dollars of resources" and has not fixed the problem: "There is no incentive for them to do it."
+- **One odd behavior is noise. The combination is the signal.** Atomdrift treats each program behavior as an atom. Diffing single atoms buried engineers in alerts, so the scanner now hunts for suspicious combinations, which Stromberg calls malecules.
+- **Hand-written rules lost the race.** Supply-chain attacks went from "one or two" a week to "multiple a day." Atomdrift's ~175,000 rules are now maintained by a loop that follows the blogs, grabs the sample, tests detection, and lets LLMs repair what failed, behind "tons and tons of guardrails."
+- **A unified XGBoost model stalled at 40%. A LightGBM ensemble reached 95-97%.** Stromberg's verdict on the single model: "Clearly this sucks." Nobody would ship that, he said, "but ClamAV does": it caught 17.8% of zero-day samples in Atomdrift's [live benchmark](/compare/) this week. The fix was [Azoth](/azoth/), a set of LightGBM models split by file type, which he said now detects 95 to 97% of ELF malware. Neural networks were tried and dropped; he had picked them "strictly because it sounds so cool."
+- **It runs locally, on a Raspberry Pi.** No GPU, no cloud scanner: files are analyzed on your own CPU. Rather than ship users its 275TB corpus, Atomdrift ships Bloom filters ("a lossy collection of SHA-256 sums") so known files are skipped. An LLM second opinion is available, but off by default.
+- **Attackers go where scanners don't.** "Almost all Go malware is not actually written in Go. It is written in Lua," Stromberg said, because nobody scans Lua. Atomdrift's own free rules feed runs a couple of days behind, so attackers can't tune against fresh signatures.
+
+Next on Stromberg's list: an open-source VirusTotal.
 
 Listen, or read the transcript: [Atomdrift malware scanner with Thomas Strömberg](https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift/)
 
