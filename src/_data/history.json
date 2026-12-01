@@ -1,40 +1,5 @@
 [
   {
-    "at": "2026-10-07T07:33:56.393498448Z",
-    "detection": {
-      "aikido": 0.02127659574468085,
-      "ascan": 0.425531914893617,
-      "clamav": 0.2978723404255319,
-      "guarddog": 0.02127659574468085,
-      "malcontent": 0.2127659574468085,
-      "safedep": 0,
-      "socket": 0.02127659574468085,
-      "virustotal": 0.7446808510638298
-    },
-    "detected": {
-      "aikido": 0.02127659574468085,
-      "ascan": 0.5957446808510638,
-      "clamav": 0.2978723404255319,
-      "guarddog": 0.02127659574468085,
-      "malcontent": 0.3617021276595745,
-      "safedep": 0,
-      "socket": 0.02127659574468085,
-      "virustotal": 0.9148936170212766
-    },
-    "false_positive": {
-      "aikido": 0,
-      "ascan": 0,
-      "clamav": 0,
-      "guarddog": 0,
-      "malcontent": 0,
-      "safedep": 0,
-      "socket": 0,
-      "virustotal": 0
-    },
-    "bad": 47,
-    "good": 50
-  },
-  {
     "at": "2026-10-07T19:26:11.384654393Z",
     "detection": {
       "aikido": 0.11627906976744186,
@@ -3311,6 +3276,47 @@
       "virustotal": 0
     },
     "bad": 43,
+    "good": 50
+  },
+  {
+    "at": "2026-12-01T21:39:28.593392449Z",
+    "detection": {
+      "aikido": 0.25,
+      "ascan": 0.4791666666666667,
+      "ascan-supporter": 0.5208333333333334,
+      "ascan-zero-day": 0.4791666666666667,
+      "clamav": 0.1875,
+      "guarddog": 0.1875,
+      "malcontent": 0.3541666666666667,
+      "safedep": 0.2916666666666667,
+      "socket": 0.3333333333333333,
+      "virustotal": 0.375
+    },
+    "detected": {
+      "aikido": 0.25,
+      "ascan": 0.625,
+      "ascan-supporter": 0.6875,
+      "ascan-zero-day": 0.6041666666666666,
+      "clamav": 0.1875,
+      "guarddog": 0.22916666666666666,
+      "malcontent": 0.6458333333333334,
+      "safedep": 0.3125,
+      "socket": 0.3333333333333333,
+      "virustotal": 0.4791666666666667
+    },
+    "false_positive": {
+      "aikido": 0,
+      "ascan": 0,
+      "ascan-supporter": 0,
+      "ascan-zero-day": 0,
+      "clamav": 0,
+      "guarddog": 0,
+      "malcontent": 0,
+      "safedep": 0,
+      "socket": 0,
+      "virustotal": 0
+    },
+    "bad": 48,
     "good": 50
   }
 ]
