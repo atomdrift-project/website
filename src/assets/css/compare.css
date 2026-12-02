@@ -60,17 +60,23 @@
 .scoreboard .chart-data :is(th, td):first-child { text-align: start; }
 .scoreboard .chart-data thead th { font-weight: 600; color: var(--iron); }
 .scoreboard .chart-data caption { text-align: start; }
-.scoreboard .trend-plot { height: 170px; margin-top: 6px; }
+.scoreboard .trend-plot { height: 200px; margin-top: 10px; }
 .scoreboard .sensitivity-plot { height: 252px; margin-top: 20px; }
-.scoreboard svg text { fill: var(--iron); font: 11px Inter, system-ui, sans-serif; }
-.scoreboard svg .grid { stroke: var(--border); stroke-width: 1; }
-.scoreboard svg .series { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.scoreboard svg .series:is(.ascan, .ascan-zero-day) { stroke-width: 2; }
-.scoreboard svg .series:is(.virustotal, .peer) { stroke-dasharray: 4 3; }
-.scoreboard svg .point { fill: var(--white); stroke: currentColor; stroke-width: 1.4; }
+.scoreboard svg text { fill: var(--iron); font: 11px Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.scoreboard svg .grid { stroke: var(--border); stroke-width: 1; shape-rendering: crispEdges; }
+.scoreboard svg .grid.minor { stroke-dasharray: 2 3; }
+.scoreboard svg .series { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.scoreboard svg .series:is(.ascan, .ascan-zero-day) { stroke-width: 2.5; }
+.scoreboard svg .series:is(.virustotal, .peer) { stroke-dasharray: 5 4; }
+.scoreboard svg .end { fill: currentColor; stroke: var(--white); stroke-width: 1.5; }
+.scoreboard svg .point { fill: var(--white); stroke: currentColor; stroke-width: 1.5; }
 .scoreboard svg .selected { fill: currentColor; stroke: var(--white); stroke-width: 2; }
-.scoreboard svg .hit { fill: transparent; }
-.scoreboard svg .hit:hover { fill: var(--toxic-dim); }
+.scoreboard svg .halo { fill: currentColor; fill-opacity: .15; }
+.scoreboard svg .hit rect { fill: transparent; }
+.scoreboard svg .hit .cursor { visibility: hidden; }
+.scoreboard svg .hit:hover .cursor { visibility: visible; }
+.scoreboard svg line.cursor { stroke: var(--iron); stroke-width: 1; stroke-dasharray: 2 3; }
+.scoreboard svg circle.cursor { fill: currentColor; stroke: var(--white); stroke-width: 2; }
 .scoreboard .ascan { --series: var(--own); color: var(--series); }
 .scoreboard .ascan-zero-day { --series: var(--own-zero-day); color: var(--series); }
 .scoreboard :is(.virustotal, .peer) { --series: var(--peer); color: var(--series); }

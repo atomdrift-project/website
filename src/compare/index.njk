@@ -70,7 +70,7 @@ description: Detection and false positives for Atomdrift and other scanners on t
 
   {% if scoreboard.chart.sensitivity.ascan | length and scoreboard.chart.sensitivity.virustotal | length %}
   <section class="comparison-section" aria-labelledby="compare-sensitivity">
-    <h2 id="compare-sensitivity">Sensitivity: detection vs. false positives</h2>
+    <h2 id="compare-sensitivity">Tunable Sensitivity: Detection vs False-Positive Rates</h2>
     <p id="sensitivity-explanation">Use Atomdrift’s <code>-l N</code> flag to target <code>N</code> hostile false positives per 100 million benign samples.</p>
     <div class="sensitivity-controls">
       {% for key, name in scoreboard.chart.labels %}{% if key == 'ascan' or key == 'virustotal' %}
