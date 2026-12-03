@@ -1,40 +1,5 @@
 [
   {
-    "at": "2026-10-08T21:49:32.288333546Z",
-    "detection": {
-      "aikido": 0.08163265306122448,
-      "ascan": 0.5306122448979592,
-      "clamav": 0.2857142857142857,
-      "guarddog": 0.10204081632653061,
-      "malcontent": 0.30612244897959184,
-      "safedep": 0.04081632653061224,
-      "socket": 0.08163265306122448,
-      "virustotal": 0.5510204081632653
-    },
-    "detected": {
-      "aikido": 0.08163265306122448,
-      "ascan": 0.8775510204081632,
-      "clamav": 0.2857142857142857,
-      "guarddog": 0.1836734693877551,
-      "malcontent": 0.4897959183673469,
-      "safedep": 0.10204081632653061,
-      "socket": 0.08163265306122448,
-      "virustotal": 0.6326530612244898
-    },
-    "false_positive": {
-      "aikido": 0,
-      "ascan": 0,
-      "clamav": 0,
-      "guarddog": 0,
-      "malcontent": 0.02,
-      "safedep": 0,
-      "socket": 0,
-      "virustotal": 0
-    },
-    "bad": 49,
-    "good": 50
-  },
-  {
     "at": "2026-10-09T06:48:11.189304785Z",
     "detection": {
       "aikido": 0.12195121951219512,
@@ -3330,5 +3295,46 @@
     },
     "bad": 50,
     "good": 49
+  },
+  {
+    "at": "2026-12-03T08:49:12.482509729Z",
+    "detection": {
+      "aikido": 0.05128205128205128,
+      "ascan": 0.6666666666666666,
+      "ascan-supporter": 0.6923076923076923,
+      "ascan-zero-day": 0.8461538461538461,
+      "clamav": 0.23076923076923078,
+      "guarddog": 0.10256410256410256,
+      "malcontent": 0.4358974358974359,
+      "safedep": 0.07692307692307693,
+      "socket": 0.10256410256410256,
+      "virustotal": 0.6153846153846154
+    },
+    "detected": {
+      "aikido": 0.05128205128205128,
+      "ascan": 0.8974358974358975,
+      "ascan-supporter": 0.8974358974358975,
+      "ascan-zero-day": 0.9743589743589743,
+      "clamav": 0.23076923076923078,
+      "guarddog": 0.10256410256410256,
+      "malcontent": 0.5897435897435898,
+      "safedep": 0.10256410256410256,
+      "socket": 0.10256410256410256,
+      "virustotal": 0.6923076923076923
+    },
+    "false_positive": {
+      "aikido": 0,
+      "ascan": 0,
+      "ascan-supporter": 0,
+      "ascan-zero-day": 0.02,
+      "clamav": 0,
+      "guarddog": 0,
+      "malcontent": 0,
+      "safedep": 0,
+      "socket": 0,
+      "virustotal": 0
+    },
+    "bad": 39,
+    "good": 50
   }
 ]
