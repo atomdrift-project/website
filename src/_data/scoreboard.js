@@ -32,12 +32,12 @@ function p90(values) {
 // at a glance.
 function apiLatency(measured, names) {
   const services = [["atomdrift", "ascan"], ["virustotal", "virustotal"]];
-  const calls = [["lookup", "Lookups that return a file"], ["upload", "Uploads, until the verdict"]];
+  const calls = [["lookup", "Hash lookup"], ["upload", "Upload to verdict"]];
   return calls.map(([call, title]) => {
     const found = services.map(([service, key]) => ({ key, name: names[key] || service,
       ms: measured[call]?.[service] || [] })).filter((row) => row.ms.length);
     const max = Math.max(...found.map((row) => p90(row.ms)), 1);
-    const rows = found.map((row) => ({ key: row.key, name: row.name, n: row.ms.length,
+    const rows = found.map((row) => ({ key: row.key, name: row.name,
       p90: duration(p90(row.ms)), width: 100 * p90(row.ms) / max }));
     return { call, title, rows };
   }).filter((chart) => chart.rows.length);
@@ -111,7 +111,6 @@ module.exports = function () {
     dateRange: period.formatRange(dateFrom, end),
     meanAge: battle.malware_age?.mean_hours,
     latency: apiLatency(latency, labels),
-    latencyMeasured: latency.measured,
     chart: { labels, runs: recent, sensitivity, start: historyStart, end: historyEnd },
   };
 };

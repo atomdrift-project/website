@@ -88,8 +88,7 @@ description: Detection and false positives for Atomdrift and other scanners on t
 
   {% if scoreboard.latency | length %}
   <section class="comparison-section" aria-labelledby="compare-latency">
-    <h2 id="compare-latency">API latency</h2>
-    <p class="section-note">P90, measured {{ scoreboard.latencyMeasured }} with the same files and hashes sent to each service’s API. Atomdrift’s uploads were forced to a fresh analysis; VirusTotal’s were polled every few seconds for their verdict.</p>
+    <h2 id="compare-latency">API latency (P90)</h2>
     <div class="latency-charts">
     {% for chart in scoreboard.latency %}
       <table class="scores latency" aria-labelledby="latency-{{ chart.call }}">
@@ -103,7 +102,6 @@ description: Detection and false positives for Atomdrift and other scanners on t
                 <span class="track" aria-hidden="true"><i style="width:{{ row.width }}%"></i></span>
                 <span class="rate">{{ row.p90 }}</span>
               </div>
-              <span class="breakdown">{{ row.n }} {{ chart.call }}{{ "s" if row.n != 1 }}</span>
             </td>
           </tr>
         {% endfor %}

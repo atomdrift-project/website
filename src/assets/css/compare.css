@@ -90,7 +90,6 @@
 .scoreboard .sensitivity-ends { display: flex; justify-content: space-between; color: var(--iron); font-size: 11px; }
 .scoreboard #sensitivity-explanation { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 .scoreboard #sensitivity-explanation code { white-space: nowrap; }
-.scoreboard .section-note { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 .scoreboard .latency-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 22px; }
 .scoreboard .latency caption { text-align: start; font-size: 14px; font-weight: 700; padding-bottom: 4px; }
 .scoreboard .latency tbody th { width: 30%; color: var(--series); }
