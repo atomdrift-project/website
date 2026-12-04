@@ -90,6 +90,13 @@
 .scoreboard .sensitivity-ends { display: flex; justify-content: space-between; color: var(--iron); font-size: 11px; }
 .scoreboard #sensitivity-explanation { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 .scoreboard #sensitivity-explanation code { white-space: nowrap; }
+.scoreboard .section-note { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
+.scoreboard .latency-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 22px; }
+.scoreboard .latency caption { text-align: start; font-size: 14px; font-weight: 700; padding-bottom: 4px; }
+.scoreboard .latency tbody th { width: 30%; color: var(--series); }
+.scoreboard .latency :is(th, td):last-child { width: auto; text-align: start; }
+.scoreboard .latency .measure { grid-template-columns: minmax(10px, 1fr) minmax(7ch, auto); }
+.scoreboard .latency .track i { background: var(--series); }
 .scoreboard .note-mark { color: #dc2626; font-weight: 700; text-decoration: none; }
 .scoreboard .note { margin: 32px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 @media (max-width: 545px) {
@@ -103,7 +110,7 @@
   .scoreboard .scores :is(th, td):last-child { width: 26%; }
   .scoreboard .measure { gap: 5px; }
   .scoreboard .rate { font-size: 12px; }
-  .scoreboard .sensitivity-controls { grid-template-columns: 1fr; }
+  .scoreboard :is(.sensitivity-controls, .latency-charts) { grid-template-columns: 1fr; }
 }
 @media (pointer: coarse) {
   .scoreboard :is(select, .sensitivity-control input) { min-height: 44px; }

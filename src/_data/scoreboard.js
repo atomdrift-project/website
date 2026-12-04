@@ -1,6 +1,7 @@
 const battle = require("./battle.json");
 const history = require("./history.json");
 const providers = require("./providers.json");
+const latency = require("./latency.json");
 
 const day = 24 * 60 * 60 * 1000;
 const historyDays = 30; // the trend spans longer than the scoreboard's window
@@ -11,6 +12,36 @@ const historyDays = 30; // the trend spans longer than the scoreboard's window
 // miss for runs it was never part of.
 const scored = (row) => ["hostile", "suspicious", "benign", "nodata", "errored", "unsupported"]
   .reduce((n, tier) => n + (row[tier] || 0), 0);
+
+// Milliseconds as a reader would say them: 340 ms, 4.2 s, 3m 10s.
+function duration(ms) {
+  if (ms < 1000) return `${Math.round(ms)} ms`;
+  if (ms < 60000) return `${(ms / 1000).toFixed(1)} s`;
+  const s = Math.round(ms / 1000);
+  return `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, "0")}s`;
+}
+
+// Nearest-rank 90th percentile: the smallest value at least 90% of them do not exceed.
+function p90(values) {
+  const sorted = [...values].sort((a, b) => a - b);
+  return sorted[Math.ceil(0.9 * sorted.length) - 1];
+}
+
+// API latency, from hand-run measurements in latency.json: one horizontal bar
+// per service for each call, scaled to the slower of the two so the gap reads
+// at a glance.
+function apiLatency(measured, names) {
+  const services = [["atomdrift", "ascan"], ["virustotal", "virustotal"]];
+  const calls = [["lookup", "Lookups that return a file"], ["upload", "Uploads, until the verdict"]];
+  return calls.map(([call, title]) => {
+    const found = services.map(([service, key]) => ({ key, name: names[key] || service,
+      ms: measured[call]?.[service] || [] })).filter((row) => row.ms.length);
+    const max = Math.max(...found.map((row) => p90(row.ms)), 1);
+    const rows = found.map((row) => ({ key: row.key, name: row.name, n: row.ms.length,
+      p90: duration(p90(row.ms)), width: 100 * p90(row.ms) / max }));
+    return { call, title, rows };
+  }).filter((chart) => chart.rows.length);
+}
 
 module.exports = function () {
   const labels = Object.fromEntries(Object.entries(providers)
@@ -79,6 +110,8 @@ module.exports = function () {
     all, ecosystems, days, historyDays,
     dateRange: period.formatRange(dateFrom, end),
     meanAge: battle.malware_age?.mean_hours,
+    latency: apiLatency(latency, labels),
+    latencyMeasured: latency.measured,
     chart: { labels, runs: recent, sensitivity, start: historyStart, end: historyEnd },
   };
 };
