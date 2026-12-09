@@ -6,7 +6,7 @@
   --own: var(--toxic-dark);
   --own-zero-day: #7c3aed;
   --peer: #0891b2;
-  padding-top: clamp(32px, 5vw, 56px);
+  padding-top: clamp(20px, 3.5vw, 40px);
   padding-bottom: 56px;
 }
 .scoreboard h1, .scoreboard h2 { font-family: Oxanium, sans-serif; font-weight: 700; line-height: 1.2; margin: 0; }
@@ -15,8 +15,7 @@
 .scoreboard-toolbar, .scoreboard .section-heading {
   display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 20px;
 }
-.scoreboard-toolbar { margin: 24px 0 15px; align-items: center; }
-.scoreboard .sample-age { margin: 8px 0 0; font-size: 14px; color: var(--iron); }
+.scoreboard-toolbar { margin: 14px 0 10px; align-items: center; }
 .scoreboard :is(.benchmark-period, .section-heading p) { color: var(--iron); font-size: 13px; margin: 0; }
 .scoreboard .benchmark-period { display: flex; gap: 2px 9px; flex-wrap: wrap; }
 .scoreboard .benchmark-period span + span::before { content: "·"; margin-inline-end: 9px; }
@@ -24,21 +23,25 @@
 .scoreboard select { min-height: 35px; padding: 4px 8px; margin-inline-start: 4px; font: inherit; border: 1px solid #8a8a8a; border-radius: 4px; background: var(--white); color: var(--carbon); }
 .scoreboard .scores { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
 .scoreboard .scores :is(th, td) { border-bottom: 1px solid #efefef; vertical-align: middle; text-align: start; }
-.scoreboard .scores thead th { font-size: 13px; font-weight: 600; padding: 0 10px 10px 0; color: var(--iron); }
-.scoreboard .scores tbody :is(th, td) { padding: 14px 10px 14px 0; }
+.scoreboard .scores thead th { font-size: 13px; font-weight: 600; padding: 0 10px 6px 0; color: var(--iron); }
+.scoreboard .scores tbody :is(th, td) { padding: 8px 10px 8px 0; }
 .scoreboard .scores thead th:first-child { width: 23%; }
 .scoreboard .scores tbody th { font-weight: 600; }
 .scoreboard .scores tr.own th { color: var(--toxic-dark); }
 .scoreboard .scores :is(th, td):last-child { width: 22%; text-align: end; padding-inline-end: 0; }
 .scoreboard .measure { display: grid; grid-template-columns: minmax(10px, 1fr) minmax(5ch, auto); gap: 10px; align-items: center; }
 .scoreboard .rate { text-align: end; white-space: nowrap; font: 600 15px/1.2 Inter, sans-serif; font-variant-numeric: tabular-nums; }
-.scoreboard .breakdown { display: block; margin-top: 3px; color: var(--iron); font-size: 12px; }
-.scoreboard .track { display: flex; height: 9px; overflow: hidden; border-radius: 2px; background: var(--mist); }
+.scoreboard .breakdown { display: block; margin-top: 2px; line-height: 1.25; color: var(--iron); font-size: 12px; }
+.scoreboard .track { display: flex; height: 8px; overflow: hidden; border-radius: 2px; background: var(--mist); }
 .scoreboard .track i { flex: 0 0 auto; }
 .scoreboard .hostile { background: var(--hostile); }
 .scoreboard .suspicious { background: var(--suspicious); }
 .scoreboard .error { margin-inline-start: auto; background: var(--scan-error); }
-.scoreboard .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--iron); font-size: 12px; margin-top: 12px; }
+.scoreboard .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--iron); font-size: 12px; margin-top: 10px; }
+.scoreboard .sampling-summary { margin-top: 10px; color: var(--iron); font-size: 13px; line-height: 1.5; text-wrap: pretty; }
+.scoreboard .sampling-summary p { margin: 0; }
+.scoreboard .format-breakdown { margin: 6px 0 0; }
+.scoreboard .format-breakdown table { width: auto; min-width: min(360px, 100%); }
 .scoreboard .legend span { display: inline-flex; gap: 5px; align-items: center; }
 .scoreboard .legend i { width: 9px; height: 9px; border-radius: 1px; }
 .scoreboard .trend-legend i { width: 15px; height: 3px; border-radius: 0; }
@@ -104,7 +107,7 @@
   .scoreboard .benchmark-period span { display: block; }
   .scoreboard .benchmark-period span + span::before { content: none; }
   .scoreboard .scores { font-size: 12px; }
-  .scoreboard .scores tbody :is(th, td) { padding-inline-end: 6px; }
+  .scoreboard .scores tbody :is(th, td) { padding: 7px 6px 7px 0; }
   .scoreboard .scores thead th:first-child { width: 27%; }
   .scoreboard .scores :is(th, td):last-child { width: 26%; }
   .scoreboard .measure { gap: 5px; }

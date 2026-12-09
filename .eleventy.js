@@ -795,6 +795,12 @@ module.exports = function(eleventyConfig) {
     "crates.io", "go", "golang", "php", "packagist", "composer", "github-actions", "github_actions",
     "actions", "terraform", "terraform_module", "terraform_provider", "vscode", "openvsx", "homebrew",
     "github", "github_release", "github_repo", "github_repository"]);
+  // RL Spectra Assure Community — the OSS communities spectraCommunities in
+  // gauntlet maps a sample onto (VS Code Marketplace only, never Open VSX).
+  const RL_ECOS = new Set(["javascript", "typescript", "npm", "node", "nodejs",
+    "python", "pypi", "csharp", "dotnet", "nuget", "ruby", "rubygems", "gem",
+    "java", "maven", "vscode", "vsx", "powershell", "psgallery", "mcp",
+    "clawhub", "clawhub.ai", "openclaw"]);
   // Per-engine supported file types, in ascan's vocabulary. ascan is special-cased
   // to battle.ascan_types in computeCoverage. ecos gates a deps service to the
   // package ecosystems it indexes.
@@ -814,6 +820,9 @@ module.exports = function(eleventyConfig) {
     aikido: { types: union(T_SOURCE, T_SCRIPT, T_MANIFEST, new Set(["markdown"])), ecos: AIKIDO_ECOS },
     guarddog: { types: union(T_SOURCE, T_SCRIPT, T_MANIFEST), ecos: GUARDDOG_ECOS },
     safedep: { types: union(T_SOURCE, T_SCRIPT, T_MANIFEST), ecos: SAFEDEP_ECOS },
+    // RL Spectra Assure Community unpacks and analyses package contents
+    // (including binaries and nested archives) within the OSS ecosystems it indexes.
+    rl: { types: union(T_SOURCE, T_SCRIPT, T_BINARY, T_ARCHIVE, T_MANIFEST), ecos: RL_ECOS },
     // VT takes any file: it identifies by hash, so every byte sequence is in
     // scope and no registry or file type gates it. Coverage is capability, not
     // knowledge — whether VT has a *record* of a file is scored as detection.

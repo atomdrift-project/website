@@ -86,6 +86,17 @@
     "registries": ["npm", "PyPI", "Maven", "RubyGems", "NuGet", "crates.io", "Go", "Packagist", "GitHub Actions", "GitHub", "VS Code", "Open VSX", "Homebrew", "Terraform"],
     "url": "https://safedep.io/"
   },
+  "rl": {
+    "name": "RL Spectra Assure Community",
+    "license": "SaaS, free community API",
+    "appcode": false, "vendored": false, "deps": true, "binaries": false, "airgap": false,
+    "identifies": "package version",
+    "detect": "≥ warning",
+    "hosted": true,
+    "slot": 9, "color": "#4f6d7a",
+    "registries": ["npm", "PyPI", "NuGet", "RubyGems", "Maven", "VS Code", "PowerShell Gallery", "MCP", "ClawHub"],
+    "url": "https://secure.software/"
+  },
   "ascan-zero-day": { "name": "Atomdrift + Zero-Day Feed" },
   "malscan": { "hidden": true },
   "ossgadget-backdoor": { "hidden": true }

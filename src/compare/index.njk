@@ -36,7 +36,6 @@ description: Detection and false positives for Atomdrift and other scanners on t
 <div class="main-full scoreboard" id="compare-scoreboard">
   <div class="scoreboard-header">
     <h1>Zero-day detection</h1>
-    {% if scoreboard.days %}<p class="sample-age">Based on {{ scoreboard.days }}d of sampling{% if scoreboard.meanAge != null %} (average sample age: {{ scoreboard.meanAge | pct1 }}h){% endif %}</p>{% endif %}
   </div>
 
   <div class="scoreboard-toolbar">
@@ -67,6 +66,31 @@ description: Detection and false positives for Atomdrift and other scanners on t
   <div class="legend" role="group" aria-label="Malware verdicts">
     <span><i class="hostile"></i>Hostile</span><span><i class="suspicious"></i>Suspicious</span><span><i class="error"></i>Error</span>
   </div>
+  {% if scoreboard.days or scoreboard.meanAge != null or scoreboard.formats.summary %}
+  <div class="sampling-summary">
+    <p>
+      {%- if scoreboard.days -%}Based on {{ scoreboard.days }}d of sampling{%- endif -%}
+      {%- if scoreboard.meanAge != null -%}{%- if scoreboard.days %} · {% endif -%}Average sample age: {{ scoreboard.meanAge | pct1 }}h{%- endif -%}
+      {%- if scoreboard.formats.summary -%}{%- if scoreboard.days or scoreboard.meanAge != null %} · {% endif -%}File formats include {{ scoreboard.formats.summary }}{%- endif -%}.
+    </p>
+    {% if scoreboard.formats.rows | length %}
+    <details class="chart-data format-breakdown">
+      <summary>Format breakdown</summary>
+      <div class="table-scroll" role="region" aria-label="Identified sample formats" tabindex="0">
+        <table>
+          <caption class="visually-hidden">Samples by identified file format</caption>
+          <thead><tr><th scope="col">Format</th><th scope="col">Malware</th><th scope="col">Known-good</th></tr></thead>
+          <tbody>
+          {%- for fmt in scoreboard.formats.rows %}
+            <tr><th scope="row">{{ fmt.name }}</th><td>{{ fmt.bad }}</td><td>{{ fmt.good }}</td></tr>
+          {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+    {% endif %}
+  </div>
+  {% endif %}
 
   {% if scoreboard.chart.sensitivity.ascan | length and scoreboard.chart.sensitivity.virustotal | length %}
   <section class="comparison-section" aria-labelledby="compare-sensitivity">
