@@ -30,30 +30,31 @@ function p90(values) {
 // Human-friendly labels for identified sample formats. Unmapped raw types
 // (unknown, data, sample, numeric extensions, …) are excluded from the summary.
 const formatLabels = {
-  pe: "Windows PE", exe: "Windows PE", dll: "Windows PE", dos_com: "Windows PE",
-  msi: "Windows MSI", lnk: "Windows shortcuts",
-  elf: "Linux ELF",
-  macho: "macOS Mach-O", pkg_macos: "macOS installers", dmg: "macOS installers",
+  pe: "Windows PE binaries", exe: "Windows PE binaries", dll: "Windows PE binaries", dos_com: "Windows PE binaries",
+  msi: "Windows installers", lnk: "Windows shortcuts",
+  elf: "Linux ELF binaries",
+  macho: "macOS Mach-O binaries", pkg_macos: "macOS installers", dmg: "macOS installers",
   npm: "npm packages",
-  whl: "Python wheels", python_sdist: "Python sdists", python_bytecode: "Python bytecode",
+  whl: "Python packages", python_sdist: "Python packages", python_bytecode: "Python bytecode",
   crx: "Chrome extensions", vsix: "VS Code extensions",
   go_module: "Go modules", "go-module": "Go modules",
-  crate: "Rust crates", gem: "Ruby gems", composer: "PHP Composer",
+  crate: "Rust crates", gem: "Ruby gems", composer: "PHP Composer packages",
   nuget: "NuGet packages", nupkg: "NuGet packages",
   jar: "Java JARs", war: "Java JARs",
   apk_android: "Android APKs", apk_alpine: "Alpine APKs",
   rpm: "RPM packages", deb: "Debian packages", pkg_freebsd: "FreeBSD packages",
-  conda: "Conda packages", cpan: "Perl CPAN", hackage: "Haskell packages",
+  conda: "Conda packages", cpan: "Perl CPAN packages", hackage: "Haskell packages",
   hex: "Hex packages", snap: "Snap packages", flatpak: "Flatpak packages", ipa: "iOS apps",
   github_actions: "GitHub Actions", "github-actions": "GitHub Actions",
   javascript: "JavaScript", js: "JavaScript", typescript: "TypeScript",
-  python: "Python", shell: "shell scripts", powershell: "PowerShell",
-  batch: "Windows batch", vbs: "VBScript", applescript: "AppleScript",
-  c: "C/C++", cpp: "C/C++", objective_c: "Objective-C",
-  php: "PHP", ruby: "Ruby", rust: "Rust", go: "Go", lua: "Lua",
-  asp: "ASP", jsp: "JSP", dockerfile: "Dockerfiles", shellcode: "shellcode",
-  ole: "Office OLE", ole_doc: "Office OLE",
-  ooxml: "Office Open XML", xlsx: "Office Open XML", docx: "Office Open XML", pptx: "Office Open XML",
+  python: "Python scripts", shell: "shell scripts", powershell: "PowerShell scripts",
+  batch: "Windows batch scripts", vbs: "VBScript", applescript: "AppleScript",
+  c: "C/C++ source", cpp: "C/C++ source", objective_c: "Objective-C source",
+  php: "PHP scripts", ruby: "Ruby scripts", rust: "Rust source", go: "Go source", lua: "Lua scripts",
+  asp: "ASP scripts", jsp: "JSP scripts", dockerfile: "Dockerfiles", shellcode: "shellcode",
+  ole: "Office OLE documents", ole_doc: "Office OLE documents",
+  ooxml: "Office Open XML documents", xlsx: "Office Open XML documents",
+  docx: "Office Open XML documents", pptx: "Office Open XML documents",
   pdf: "PDFs",
   zip: "ZIP archives",
   tar: "tarballs", "tar.gz": "tarballs", tgz: "tarballs", "tar.xz": "tarballs",
@@ -63,37 +64,32 @@ const formatLabels = {
   zst: "compressed files", lz: "compressed files", lzma: "compressed files",
 };
 
-const formatMinShare = 0.02;
+const formatMinShare = 0.01;
 
-// formatMakeup summarises the human-named file formats in battle.samples:
-// a frequency-ordered prose list of malware formats clearing >2% share (plus
-// how many other recognized formats appeared), and a full sorted breakdown.
+// formatMakeup summarises the human-named malware sample formats in
+// battle.samples as a frequency-ordered prose list of formats with >=1% share,
+// plus how many other recognized formats appeared.
 function formatMakeup(samples) {
   const counts = new Map();
   let badTotal = 0;
   for (const sample of samples || []) {
-    if (sample.label !== "bad" && sample.label !== "good") continue;
-    if (sample.label === "bad") badTotal++;
+    if (sample.label !== "bad") continue;
+    badTotal++;
     const raw = (sample.cohort_class || sample.filetype || "").toLowerCase().trim();
     const label = formatLabels[raw];
     if (!label) continue;
-    const entry = counts.get(label) || { name: label, bad: 0, good: 0 };
-    entry[sample.label]++;
-    counts.set(label, entry);
+    counts.set(label, (counts.get(label) || 0) + 1);
   }
-  const all = [...counts.values()]
-    .sort((a, b) => b.bad - a.bad || b.good - a.good || a.name.localeCompare(b.name));
-  const badFormats = all.filter((entry) => entry.bad > 0);
+  const ranked = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const major = badTotal > 0
-    ? badFormats.filter((entry) => entry.bad / badTotal > formatMinShare).map((entry) => entry.name)
+    ? ranked.filter(([, count]) => count / badTotal >= formatMinShare).map(([name]) => name)
     : [];
-  const other = badFormats.length - major.length;
-  const list = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" });
+  const other = ranked.length - major.length;
   const parts = other > 0 ? [...major, `${other} more`] : major;
-  return {
-    summary: parts.length ? list.format(parts) : "",
-    rows: all,
-  };
+  return parts.length
+    ? new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(parts)
+    : "";
 }
 
 // API latency, from hand-run measurements in latency.json: one horizontal bar

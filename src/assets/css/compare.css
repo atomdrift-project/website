@@ -16,9 +16,8 @@
   display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 20px;
 }
 .scoreboard-toolbar { margin: 14px 0 10px; align-items: center; }
+.scoreboard .scoreboard-intro { margin: 8px 0 0; font-size: 14px; color: var(--iron); }
 .scoreboard :is(.benchmark-period, .section-heading p) { color: var(--iron); font-size: 13px; margin: 0; }
-.scoreboard .benchmark-period { display: flex; gap: 2px 9px; flex-wrap: wrap; }
-.scoreboard .benchmark-period span + span::before { content: "·"; margin-inline-end: 9px; }
 .scoreboard label { font-size: 13px; color: var(--iron); }
 .scoreboard select { min-height: 35px; padding: 4px 8px; margin-inline-start: 4px; font: inherit; border: 1px solid #8a8a8a; border-radius: 4px; background: var(--white); color: var(--carbon); }
 .scoreboard .scores { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -38,10 +37,7 @@
 .scoreboard .suspicious { background: var(--suspicious); }
 .scoreboard .error { margin-inline-start: auto; background: var(--scan-error); }
 .scoreboard .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--iron); font-size: 12px; margin-top: 10px; }
-.scoreboard .sampling-summary { margin-top: 10px; color: var(--iron); font-size: 13px; line-height: 1.5; text-wrap: pretty; }
-.scoreboard .sampling-summary p { margin: 0; }
-.scoreboard .format-breakdown { margin: 6px 0 0; }
-.scoreboard .format-breakdown table { width: auto; min-width: min(360px, 100%); }
+.scoreboard .sampling-summary { margin: 10px 0 0; color: var(--iron); font-size: 13px; line-height: 1.5; text-wrap: pretty; }
 .scoreboard .legend span { display: inline-flex; gap: 5px; align-items: center; }
 .scoreboard .legend i { width: 9px; height: 9px; border-radius: 1px; }
 .scoreboard .trend-legend i { width: 15px; height: 3px; border-radius: 0; }
@@ -103,9 +99,6 @@
 .scoreboard .note { margin: 32px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
 @media (max-width: 545px) {
   .scoreboard { padding-inline: 15px; }
-  .scoreboard .benchmark-period { display: block; }
-  .scoreboard .benchmark-period span { display: block; }
-  .scoreboard .benchmark-period span + span::before { content: none; }
   .scoreboard .scores { font-size: 12px; }
   .scoreboard .scores tbody :is(th, td) { padding: 7px 6px 7px 0; }
   .scoreboard .scores thead th:first-child { width: 27%; }

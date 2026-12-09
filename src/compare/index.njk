@@ -29,20 +29,14 @@ description: Detection and false positives for Atomdrift and other scanners on t
   {%- endfor %}
 {%- endmacro %}
 
-{% macro counts(cohort) -%}
-  {{ cohort.bad }} malware · {{ cohort.good }} known-good
-{%- endmacro %}
-
 <div class="main-full scoreboard" id="compare-scoreboard">
   <div class="scoreboard-header">
     <h1>Zero-day detection</h1>
+    <p class="scoreboard-intro">With support for 170+ file formats, Atomdrift is the least terrible 0-day malware detection available.</p>
   </div>
 
   <div class="scoreboard-toolbar">
-    <p class="benchmark-period">
-      <span>{{ scoreboard.dateRange }}</span>
-      <span id="compare-count" aria-live="polite">{{ counts(scoreboard.all) }}</span>
-    </p>
+    <p class="benchmark-period">{{ scoreboard.dateRange }}</p>
     {% if scoreboard.ecosystems | length %}
     <label for="compare-ecosystem">Ecosystem
       <select id="compare-ecosystem">
@@ -53,43 +47,23 @@ description: Detection and false positives for Atomdrift and other scanners on t
     {% endif %}
   </div>
 
-  <table class="scores" aria-label="Scanner benchmark" aria-describedby="compare-count">
+  <table class="scores" aria-label="Scanner benchmark">
     <thead><tr><th scope="col">Engine</th><th scope="col">Malware detected</th><th scope="col">False positives</th></tr></thead>
     <tbody>{{ rows(scoreboard.all) }}</tbody>
   </table>
   {% if scoreboard.ecosystems | length %}
-    <template data-cohort="all" data-count="{{ counts(scoreboard.all) }}"><table><tbody>{{ rows(scoreboard.all) }}</tbody></table></template>
+    <template data-cohort="all"><table><tbody>{{ rows(scoreboard.all) }}</tbody></table></template>
     {% for ecosystem in scoreboard.ecosystems %}
-      <template data-cohort="{{ loop.index }}" data-count="{{ counts(ecosystem) }}"><table><tbody>{{ rows(ecosystem) }}</tbody></table></template>
+      <template data-cohort="{{ loop.index }}"><table><tbody>{{ rows(ecosystem) }}</tbody></table></template>
     {% endfor %}
   {% endif %}
   <div class="legend" role="group" aria-label="Malware verdicts">
     <span><i class="hostile"></i>Hostile</span><span><i class="suspicious"></i>Suspicious</span><span><i class="error"></i>Error</span>
   </div>
-  {% if scoreboard.days or scoreboard.meanAge != null or scoreboard.formats.summary %}
-  <div class="sampling-summary">
-    <p>
-      {%- if scoreboard.days -%}Based on {{ scoreboard.days }}d of sampling{%- endif -%}
-      {%- if scoreboard.meanAge != null -%}{%- if scoreboard.days %} · {% endif -%}Average sample age: {{ scoreboard.meanAge | pct1 }}h{%- endif -%}
-      {%- if scoreboard.formats.summary -%}{%- if scoreboard.days or scoreboard.meanAge != null %} · {% endif -%}File formats include {{ scoreboard.formats.summary }}{%- endif -%}.
-    </p>
-    {% if scoreboard.formats.rows | length %}
-    <details class="chart-data format-breakdown">
-      <summary>Format breakdown</summary>
-      <div class="table-scroll" role="region" aria-label="Identified sample formats" tabindex="0">
-        <table>
-          <caption class="visually-hidden">Samples by identified file format</caption>
-          <thead><tr><th scope="col">Format</th><th scope="col">Malware</th><th scope="col">Known-good</th></tr></thead>
-          <tbody>
-          {%- for fmt in scoreboard.formats.rows %}
-            <tr><th scope="row">{{ fmt.name }}</th><td>{{ fmt.bad }}</td><td>{{ fmt.good }}</td></tr>
-          {%- endfor %}
-          </tbody>
-        </table>
-      </div>
-    </details>
-    {% endif %}
-  </div>
+  {% if scoreboard.meanAge != null or scoreboard.formats %}
+  <p class="sampling-summary">
+    {%- if scoreboard.formats -%}Samples span {{ scoreboard.formats }}{%- if scoreboard.meanAge != null %}, with an average sample age of {{ scoreboard.meanAge | pct1 }}h{%- endif -%}.{%- else -%}Average sample age: {{ scoreboard.meanAge | pct1 }}h.{%- endif -%}
+  </p>
   {% endif %}
 
   {% if scoreboard.chart.sensitivity.ascan | length and scoreboard.chart.sensitivity.virustotal | length %}

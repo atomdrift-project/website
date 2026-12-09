@@ -8,13 +8,11 @@
   const ecosystem = root.querySelector("#compare-ecosystem");
   if (ecosystem) {
     const table = root.querySelector(".scores tbody");
-    const count = root.querySelector("#compare-count");
     const templates = new Map(Array.from(root.querySelectorAll("template[data-cohort]"),
       (template) => [template.dataset.cohort, template]));
     ecosystem.addEventListener("change", () => {
       const template = templates.get(ecosystem.value);
       table.replaceChildren(...template.content.querySelector("tbody").cloneNode(true).childNodes);
-      count.textContent = template.dataset.count;
     });
   }
 
