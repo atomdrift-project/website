@@ -1,40 +1,5 @@
 [
   {
-    "at": "2026-10-15T20:05:30.272584584Z",
-    "detection": {
-      "aikido": 0.13157894736842105,
-      "ascan": 0.631578947368421,
-      "clamav": 0.2894736842105263,
-      "guarddog": 0.13157894736842105,
-      "malcontent": 0.4473684210526316,
-      "safedep": 0.07894736842105263,
-      "socket": 0.07894736842105263,
-      "virustotal": 0
-    },
-    "detected": {
-      "aikido": 0.13157894736842105,
-      "ascan": 0.8421052631578947,
-      "clamav": 0.2894736842105263,
-      "guarddog": 0.18421052631578946,
-      "malcontent": 0.631578947368421,
-      "safedep": 0.07894736842105263,
-      "socket": 0.07894736842105263,
-      "virustotal": 0
-    },
-    "false_positive": {
-      "aikido": 0,
-      "ascan": 0,
-      "clamav": 0,
-      "guarddog": 0,
-      "malcontent": 0,
-      "safedep": 0,
-      "socket": 0,
-      "virustotal": 0
-    },
-    "bad": 38,
-    "good": 50
-  },
-  {
     "at": "2026-10-16T07:04:11.756539805Z",
     "detection": {
       "aikido": 0.05555555555555555,
@@ -3377,28 +3342,28 @@
   {
     "at": "2026-12-09T20:51:43.029217698Z",
     "detection": {
-      "aikido": 0.0625,
-      "ascan": 0.6875,
-      "ascan-supporter": 0.6875,
-      "ascan-zero-day": 0.6666666666666666,
-      "clamav": 0.2708333333333333,
-      "guarddog": 0.08333333333333333,
-      "malcontent": 0.3125,
-      "safedep": 0.0625,
-      "socket": 0.020833333333333332,
-      "virustotal": 0.5416666666666666
+      "aikido": 0.06666666666666667,
+      "ascan": 0.7333333333333333,
+      "ascan-supporter": 0.7333333333333333,
+      "ascan-zero-day": 0.7111111111111111,
+      "clamav": 0.28888888888888886,
+      "guarddog": 0.06666666666666667,
+      "malcontent": 0.3333333333333333,
+      "safedep": 0.06666666666666667,
+      "socket": 0.022222222222222223,
+      "virustotal": 0.5777777777777777
     },
     "detected": {
-      "aikido": 0.0625,
-      "ascan": 0.7916666666666666,
-      "ascan-supporter": 0.7708333333333334,
-      "ascan-zero-day": 0.7916666666666666,
-      "clamav": 0.2708333333333333,
-      "guarddog": 0.08333333333333333,
-      "malcontent": 0.6875,
-      "safedep": 0.0625,
-      "socket": 0.020833333333333332,
-      "virustotal": 0.5625
+      "aikido": 0.06666666666666667,
+      "ascan": 0.8444444444444444,
+      "ascan-supporter": 0.8222222222222222,
+      "ascan-zero-day": 0.8444444444444444,
+      "clamav": 0.28888888888888886,
+      "guarddog": 0.06666666666666667,
+      "malcontent": 0.6666666666666666,
+      "safedep": 0.06666666666666667,
+      "socket": 0.022222222222222223,
+      "virustotal": 0.6
     },
     "false_positive": {
       "aikido": 0,
@@ -3412,7 +3377,51 @@
       "socket": 0,
       "virustotal": 0
     },
-    "bad": 48,
+    "bad": 45,
+    "good": 50
+  },
+  {
+    "at": "2026-12-09T23:23:23.1299761Z",
+    "detection": {
+      "aikido": 0.022222222222222223,
+      "ascan": 0.5777777777777777,
+      "ascan-supporter": 0.6444444444444445,
+      "ascan-zero-day": 0.6888888888888889,
+      "clamav": 0.17777777777777778,
+      "guarddog": 0.08888888888888889,
+      "malcontent": 0.28888888888888886,
+      "rl": 0.022222222222222223,
+      "safedep": 0.022222222222222223,
+      "socket": 0.022222222222222223,
+      "virustotal": 0.4666666666666667
+    },
+    "detected": {
+      "aikido": 0.022222222222222223,
+      "ascan": 0.7333333333333333,
+      "ascan-supporter": 0.7777777777777778,
+      "ascan-zero-day": 0.8,
+      "clamav": 0.17777777777777778,
+      "guarddog": 0.15555555555555556,
+      "malcontent": 0.6444444444444445,
+      "rl": 0.022222222222222223,
+      "safedep": 0.022222222222222223,
+      "socket": 0.022222222222222223,
+      "virustotal": 0.5777777777777777
+    },
+    "false_positive": {
+      "aikido": 0,
+      "ascan": 0,
+      "ascan-supporter": 0,
+      "ascan-zero-day": 0,
+      "clamav": 0,
+      "guarddog": 0,
+      "malcontent": 0,
+      "rl": 0,
+      "safedep": 0,
+      "socket": 0,
+      "virustotal": 0
+    },
+    "bad": 45,
     "good": 50
   }
 ]
