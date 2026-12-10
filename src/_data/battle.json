@@ -6,36 +6,36 @@
       "left": "aikido",
       "right": "ascan",
       "sample_count": 74,
-      "both_flagged": 63,
-      "left_only": 11,
+      "both_flagged": 65,
+      "left_only": 9,
       "right_only": 0,
       "neither": 0,
       "left_hostile": 73,
-      "right_hostile": 42
+      "right_hostile": 43
     },
     {
       "cohort": "bad",
       "left": "aikido",
       "right": "ascan-supporter",
       "sample_count": 74,
-      "both_flagged": 63,
-      "left_only": 11,
+      "both_flagged": 65,
+      "left_only": 9,
       "right_only": 0,
       "neither": 0,
       "left_hostile": 73,
-      "right_hostile": 38
+      "right_hostile": 39
     },
     {
       "cohort": "bad",
       "left": "aikido",
       "right": "ascan-zero-day",
       "sample_count": 76,
-      "both_flagged": 67,
-      "left_only": 9,
+      "both_flagged": 69,
+      "left_only": 7,
       "right_only": 0,
       "neither": 0,
       "left_hostile": 75,
-      "right_hostile": 40
+      "right_hostile": 41
     },
     {
       "cohort": "bad",
@@ -126,35 +126,35 @@
       "left": "ascan",
       "right": "ascan-supporter",
       "sample_count": 501,
-      "both_flagged": 424,
+      "both_flagged": 430,
       "left_only": 0,
-      "right_only": 13,
-      "neither": 64,
-      "left_hostile": 346,
-      "right_hostile": 349
+      "right_only": 14,
+      "neither": 57,
+      "left_hostile": 355,
+      "right_hostile": 360
     },
     {
       "cohort": "bad",
       "left": "ascan",
       "right": "ascan-zero-day",
       "sample_count": 502,
-      "both_flagged": 417,
-      "left_only": 8,
-      "right_only": 26,
-      "neither": 51,
-      "left_hostile": 346,
-      "right_hostile": 342
+      "both_flagged": 429,
+      "left_only": 2,
+      "right_only": 28,
+      "neither": 43,
+      "left_hostile": 355,
+      "right_hostile": 357
     },
     {
       "cohort": "bad",
       "left": "ascan",
       "right": "clamav",
       "sample_count": 502,
-      "both_flagged": 114,
-      "left_only": 311,
-      "right_only": 1,
-      "neither": 76,
-      "left_hostile": 346,
+      "both_flagged": 115,
+      "left_only": 316,
+      "right_only": 0,
+      "neither": 71,
+      "left_hostile": 355,
       "right_hostile": 115
     },
     {
@@ -162,11 +162,11 @@
       "left": "ascan",
       "right": "guarddog",
       "sample_count": 180,
-      "both_flagged": 63,
+      "both_flagged": 66,
       "left_only": 70,
-      "right_only": 19,
+      "right_only": 16,
       "neither": 28,
-      "left_hostile": 98,
+      "left_hostile": 100,
       "right_hostile": 54
     },
     {
@@ -174,11 +174,11 @@
       "left": "ascan",
       "right": "malcontent",
       "sample_count": 502,
-      "both_flagged": 269,
-      "left_only": 156,
-      "right_only": 32,
-      "neither": 45,
-      "left_hostile": 346,
+      "both_flagged": 273,
+      "left_only": 158,
+      "right_only": 28,
+      "neither": 43,
+      "left_hostile": 355,
       "right_hostile": 160
     },
     {
@@ -186,11 +186,11 @@
       "left": "ascan",
       "right": "rl",
       "sample_count": 17,
-      "both_flagged": 3,
-      "left_only": 2,
-      "right_only": 3,
-      "neither": 9,
-      "left_hostile": 3,
+      "both_flagged": 4,
+      "left_only": 4,
+      "right_only": 2,
+      "neither": 7,
+      "left_hostile": 4,
       "right_hostile": 1
     },
     {
@@ -210,11 +210,11 @@
       "left": "ascan",
       "right": "socket",
       "sample_count": 47,
-      "both_flagged": 36,
+      "both_flagged": 37,
       "left_only": 0,
-      "right_only": 11,
+      "right_only": 10,
       "neither": 0,
-      "left_hostile": 30,
+      "left_hostile": 31,
       "right_hostile": 47
     },
     {
@@ -222,11 +222,11 @@
       "left": "ascan",
       "right": "virustotal",
       "sample_count": 502,
-      "both_flagged": 281,
-      "left_only": 144,
-      "right_only": 12,
-      "neither": 65,
-      "left_hostile": 346,
+      "both_flagged": 283,
+      "left_only": 148,
+      "right_only": 10,
+      "neither": 61,
+      "left_hostile": 355,
       "right_hostile": 247
     },
     {
@@ -234,23 +234,23 @@
       "left": "ascan-supporter",
       "right": "ascan-zero-day",
       "sample_count": 501,
-      "both_flagged": 429,
-      "left_only": 8,
-      "right_only": 13,
-      "neither": 51,
-      "left_hostile": 349,
-      "right_hostile": 342
+      "both_flagged": 442,
+      "left_only": 2,
+      "right_only": 14,
+      "neither": 43,
+      "left_hostile": 360,
+      "right_hostile": 357
     },
     {
       "cohort": "bad",
       "left": "ascan-supporter",
       "right": "clamav",
       "sample_count": 501,
-      "both_flagged": 114,
-      "left_only": 323,
-      "right_only": 1,
-      "neither": 63,
-      "left_hostile": 349,
+      "both_flagged": 115,
+      "left_only": 329,
+      "right_only": 0,
+      "neither": 57,
+      "left_hostile": 360,
       "right_hostile": 115
     },
     {
@@ -258,11 +258,11 @@
       "left": "ascan-supporter",
       "right": "guarddog",
       "sample_count": 179,
-      "both_flagged": 64,
+      "both_flagged": 67,
       "left_only": 79,
-      "right_only": 18,
+      "right_only": 15,
       "neither": 18,
-      "left_hostile": 100,
+      "left_hostile": 103,
       "right_hostile": 54
     },
     {
@@ -270,11 +270,11 @@
       "left": "ascan-supporter",
       "right": "malcontent",
       "sample_count": 501,
-      "both_flagged": 272,
-      "left_only": 165,
-      "right_only": 28,
-      "neither": 36,
-      "left_hostile": 349,
+      "both_flagged": 277,
+      "left_only": 167,
+      "right_only": 23,
+      "neither": 34,
+      "left_hostile": 360,
       "right_hostile": 160
     },
     {
@@ -282,11 +282,11 @@
       "left": "ascan-supporter",
       "right": "rl",
       "sample_count": 17,
-      "both_flagged": 3,
-      "left_only": 2,
-      "right_only": 3,
-      "neither": 9,
-      "left_hostile": 3,
+      "both_flagged": 4,
+      "left_only": 4,
+      "right_only": 2,
+      "neither": 7,
+      "left_hostile": 4,
       "right_hostile": 1
     },
     {
@@ -306,11 +306,11 @@
       "left": "ascan-supporter",
       "right": "socket",
       "sample_count": 47,
-      "both_flagged": 37,
+      "both_flagged": 38,
       "left_only": 0,
-      "right_only": 10,
+      "right_only": 9,
       "neither": 0,
-      "left_hostile": 28,
+      "left_hostile": 29,
       "right_hostile": 47
     },
     {
@@ -318,11 +318,11 @@
       "left": "ascan-supporter",
       "right": "virustotal",
       "sample_count": 501,
-      "both_flagged": 282,
-      "left_only": 155,
-      "right_only": 11,
-      "neither": 53,
-      "left_hostile": 349,
+      "both_flagged": 285,
+      "left_only": 159,
+      "right_only": 8,
+      "neither": 49,
+      "left_hostile": 360,
       "right_hostile": 247
     },
     {
@@ -330,11 +330,11 @@
       "left": "ascan-zero-day",
       "right": "clamav",
       "sample_count": 504,
-      "both_flagged": 114,
-      "left_only": 331,
-      "right_only": 2,
-      "neither": 57,
-      "left_hostile": 342,
+      "both_flagged": 116,
+      "left_only": 343,
+      "right_only": 0,
+      "neither": 45,
+      "left_hostile": 357,
       "right_hostile": 116
     },
     {
@@ -342,11 +342,11 @@
       "left": "ascan-zero-day",
       "right": "guarddog",
       "sample_count": 182,
-      "both_flagged": 64,
+      "both_flagged": 67,
       "left_only": 84,
-      "right_only": 20,
+      "right_only": 17,
       "neither": 14,
-      "left_hostile": 103,
+      "left_hostile": 106,
       "right_hostile": 55
     },
     {
@@ -354,11 +354,11 @@
       "left": "ascan-zero-day",
       "right": "malcontent",
       "sample_count": 504,
-      "both_flagged": 276,
-      "left_only": 169,
-      "right_only": 27,
-      "neither": 32,
-      "left_hostile": 342,
+      "both_flagged": 283,
+      "left_only": 176,
+      "right_only": 20,
+      "neither": 25,
+      "left_hostile": 357,
       "right_hostile": 161
     },
     {
@@ -366,11 +366,11 @@
       "left": "ascan-zero-day",
       "right": "rl",
       "sample_count": 17,
-      "both_flagged": 2,
-      "left_only": 2,
-      "right_only": 4,
-      "neither": 9,
-      "left_hostile": 2,
+      "both_flagged": 3,
+      "left_only": 4,
+      "right_only": 3,
+      "neither": 7,
+      "left_hostile": 3,
       "right_hostile": 1
     },
     {
@@ -390,11 +390,11 @@
       "left": "ascan-zero-day",
       "right": "socket",
       "sample_count": 47,
-      "both_flagged": 39,
+      "both_flagged": 40,
       "left_only": 0,
-      "right_only": 8,
+      "right_only": 7,
       "neither": 0,
-      "left_hostile": 30,
+      "left_hostile": 31,
       "right_hostile": 47
     },
     {
@@ -402,11 +402,11 @@
       "left": "ascan-zero-day",
       "right": "virustotal",
       "sample_count": 504,
-      "both_flagged": 282,
-      "left_only": 163,
-      "right_only": 12,
-      "neither": 47,
-      "left_hostile": 342,
+      "both_flagged": 289,
+      "left_only": 170,
+      "right_only": 5,
+      "neither": 40,
+      "left_hostile": 357,
       "right_hostile": 248
     },
     {
@@ -1379,102 +1379,146 @@
   "ascan_curve": [
     {
       "level": 0,
-      "hostile": 278,
-      "suspicious": 124,
-      "caught": 402,
-      "cohort_n": 504,
+      "hostile": 7,
+      "suspicious": 8,
+      "caught": 15,
+      "cohort_n": 37,
       "fp_hostile": 0,
       "fp_suspicious": 0,
       "fp_flagged": 0,
-      "fp_cohort_n": 597
+      "fp_cohort_n": 48
     },
     {
       "level": 1,
-      "hostile": 291,
-      "suspicious": 111,
-      "caught": 402,
-      "cohort_n": 504,
+      "hostile": 7,
+      "suspicious": 8,
+      "caught": 15,
+      "cohort_n": 37,
       "fp_hostile": 0,
       "fp_suspicious": 0,
       "fp_flagged": 0,
-      "fp_cohort_n": 597
+      "fp_cohort_n": 48
     },
     {
-      "level": 5,
-      "hostile": 294,
-      "suspicious": 108,
-      "caught": 402,
-      "cohort_n": 504,
+      "level": 10,
+      "hostile": 10,
+      "suspicious": 5,
+      "caught": 15,
+      "cohort_n": 37,
       "fp_hostile": 0,
       "fp_suspicious": 0,
       "fp_flagged": 0,
-      "fp_cohort_n": 597
+      "fp_cohort_n": 48
     },
     {
       "level": 25,
-      "hostile": 346,
-      "suspicious": 76,
-      "caught": 422,
-      "cohort_n": 504,
+      "hostile": 13,
+      "suspicious": 2,
+      "caught": 15,
+      "cohort_n": 37,
       "fp_hostile": 0,
       "fp_suspicious": 0,
       "fp_flagged": 0,
-      "fp_cohort_n": 597
+      "fp_cohort_n": 48
     },
     {
       "level": 50,
-      "hostile": 352,
-      "suspicious": 75,
-      "caught": 427,
-      "cohort_n": 504,
+      "hostile": 13,
+      "suspicious": 3,
+      "caught": 16,
+      "cohort_n": 37,
       "fp_hostile": 0,
       "fp_suspicious": 0,
       "fp_flagged": 0,
-      "fp_cohort_n": 597
+      "fp_cohort_n": 48
+    },
+    {
+      "level": 100,
+      "hostile": 14,
+      "suspicious": 7,
+      "caught": 21,
+      "cohort_n": 37,
+      "fp_hostile": 0,
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
+    },
+    {
+      "level": 250,
+      "hostile": 14,
+      "suspicious": 12,
+      "caught": 26,
+      "cohort_n": 37,
+      "fp_hostile": 0,
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
     },
     {
       "level": 500,
-      "hostile": 402,
-      "suspicious": 34,
-      "caught": 436,
-      "cohort_n": 504,
+      "hostile": 15,
+      "suspicious": 12,
+      "caught": 27,
+      "cohort_n": 37,
       "fp_hostile": 0,
-      "fp_suspicious": 1,
-      "fp_flagged": 1,
-      "fp_cohort_n": 597
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
     },
     {
       "level": 1000,
-      "hostile": 404,
-      "suspicious": 32,
-      "caught": 436,
-      "cohort_n": 504,
+      "hostile": 15,
+      "suspicious": 12,
+      "caught": 27,
+      "cohort_n": 37,
       "fp_hostile": 0,
-      "fp_suspicious": 1,
-      "fp_flagged": 1,
-      "fp_cohort_n": 597
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
     },
     {
       "level": 2500,
-      "hostile": 422,
-      "suspicious": 14,
-      "caught": 436,
-      "cohort_n": 504,
+      "hostile": 18,
+      "suspicious": 9,
+      "caught": 27,
+      "cohort_n": 37,
       "fp_hostile": 0,
-      "fp_suspicious": 1,
-      "fp_flagged": 1,
-      "fp_cohort_n": 597
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
     },
     {
-      "level": 25000,
-      "hostile": 436,
-      "suspicious": 0,
-      "caught": 436,
-      "cohort_n": 504,
-      "fp_hostile": 1,
+      "level": 5000,
+      "hostile": 21,
+      "suspicious": 6,
+      "caught": 27,
+      "cohort_n": 37,
+      "fp_hostile": 0,
       "fp_suspicious": 0,
-      "fp_flagged": 1,
-      "fp_cohort_n": 597
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
+    },
+    {
+      "level": 10000,
+      "hostile": 27,
+      "suspicious": 0,
+      "caught": 27,
+      "cohort_n": 37,
+      "fp_hostile": 0,
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
+    },
+    {
+      "level": 32767,
+      "hostile": 27,
+      "suspicious": 0,
+      "caught": 27,
+      "cohort_n": 37,
+      "fp_hostile": 0,
+      "fp_suspicious": 0,
+      "fp_flagged": 0,
+      "fp_cohort_n": 48
     }
   ],
   "window": {
@@ -1487,110 +1531,93 @@
     {
       "scanner": "ascan",
       "setting": "L0",
-      "detected": 278,
+      "level": 188,
+      "detected": 14,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "ascan",
       "setting": "L1",
-      "level": 1,
-      "detected": 291,
+      "level": 375,
+      "detected": 15,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
+    },
+    {
+      "scanner": "ascan",
+      "setting": "L2",
+      "level": 750,
+      "detected": 15,
+      "false_positives": 0,
+      "cohort_n": 37,
+      "fp_cohort_n": 48
+    },
+    {
+      "scanner": "ascan",
+      "setting": "L3",
+      "level": 1500,
+      "detected": 16,
+      "false_positives": 0,
+      "cohort_n": 37,
+      "fp_cohort_n": 48
+    },
+    {
+      "scanner": "ascan",
+      "setting": "L4",
+      "level": 3000,
+      "detected": 21,
+      "false_positives": 0,
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "ascan",
       "setting": "L5",
-      "level": 5,
-      "detected": 294,
+      "level": 6000,
+      "detected": 22,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
-    },
-    {
-      "scanner": "ascan",
-      "setting": "L10",
-      "level": 10,
-      "detected": 301,
-      "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
-    },
-    {
-      "scanner": "ascan",
-      "setting": "L25",
-      "level": 25,
-      "detected": 346,
-      "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597,
+      "cohort_n": 37,
+      "fp_cohort_n": 48,
       "default": true
     },
     {
       "scanner": "ascan",
-      "setting": "L50",
-      "level": 50,
-      "detected": 352,
+      "setting": "L6",
+      "level": 12000,
+      "detected": 27,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "ascan",
-      "setting": "L100",
-      "level": 100,
-      "detected": 384,
+      "setting": "L7",
+      "level": 24000,
+      "detected": 27,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "ascan",
-      "setting": "L250",
-      "level": 250,
-      "detected": 384,
+      "setting": "L8",
+      "level": 32767,
+      "detected": 27,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "ascan",
-      "setting": "L500",
-      "level": 500,
-      "detected": 402,
+      "setting": "L9",
+      "level": 32767,
+      "detected": 27,
       "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
-    },
-    {
-      "scanner": "ascan",
-      "setting": "L1000",
-      "level": 1000,
-      "detected": 404,
-      "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
-    },
-    {
-      "scanner": "ascan",
-      "setting": "L2000",
-      "level": 2000,
-      "detected": 407,
-      "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
-    },
-    {
-      "scanner": "ascan",
-      "setting": "L2500",
-      "level": 2500,
-      "detected": 422,
-      "false_positives": 0,
-      "cohort_n": 504,
-      "fp_cohort_n": 597
+      "cohort_n": 37,
+      "fp_cohort_n": 48
     },
     {
       "scanner": "virustotal",
@@ -1719,7 +1746,7 @@
     {
       "scanner": "ascan-supporter",
       "setting": "hostile",
-      "detected": 349,
+      "detected": 360,
       "false_positives": 0,
       "cohort_n": 504,
       "fp_cohort_n": 597,
@@ -1728,7 +1755,7 @@
     {
       "scanner": "ascan-zero-day",
       "setting": "hostile",
-      "detected": 342,
+      "detected": 357,
       "false_positives": 0,
       "cohort_n": 504,
       "fp_cohort_n": 597,
@@ -1776,110 +1803,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 3,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 3,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 1,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 3,
+        "level": 6000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34,
+        "cohort_n": 1,
+        "fp_cohort_n": 3,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 3,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 3,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 3,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 3,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 5,
-        "fp_cohort_n": 34
+        "cohort_n": 1,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "virustotal",
@@ -2008,7 +2018,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 3,
+        "detected": 4,
         "false_positives": 0,
         "cohort_n": 5,
         "fp_cohort_n": 34,
@@ -2017,7 +2027,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 3,
+        "detected": 4,
         "false_positives": 0,
         "cohort_n": 5,
         "fp_cohort_n": 34,
@@ -2064,110 +2074,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
+        "level": 188,
         "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
+        "level": 375,
         "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 3,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 3,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
+        "level": 6000,
         "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 4,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 18,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2,
+        "cohort_n": 3,
+        "fp_cohort_n": 0,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 18,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 18,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 18,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 18,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 18,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 18,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 23,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 2
+        "cohort_n": 3,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "virustotal",
@@ -2352,110 +2345,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 2,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 2,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 2,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 2,
-        "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 2,
-        "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2,
+        "cohort_n": 1,
+        "fp_cohort_n": 0,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 3,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 3,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 3,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 3,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 3,
-        "false_positives": 0,
-        "cohort_n": 4,
-        "fp_cohort_n": 2
+        "cohort_n": 1,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "virustotal",
@@ -2928,110 +2904,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 1,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 1,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 1,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 1,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 1,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22,
+        "cohort_n": 0,
+        "fp_cohort_n": 2,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 1,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 1,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 1,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 1,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 1,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 1,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 1,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 22
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "virustotal",
@@ -3216,110 +3175,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 9,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 11,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 3
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 11,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 11,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 11,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37,
+        "cohort_n": 0,
+        "fp_cohort_n": 3,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 11,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 16,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 16,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 19,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 19,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 19,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 19,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 37
+        "cohort_n": 0,
+        "fp_cohort_n": 3
       },
       {
         "scanner": "virustotal",
@@ -3504,110 +3446,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 4,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 4,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 4,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 4,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 4,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13,
+        "cohort_n": 1,
+        "fp_cohort_n": 1,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 4,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 5,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 5,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 5,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 5,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 5,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 5,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 13
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "virustotal",
@@ -3792,110 +3717,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 40,
+        "level": 188,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 44,
+        "level": 375,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 10,
+        "fp_cohort_n": 7
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 10,
+        "fp_cohort_n": 7
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 3,
+        "false_positives": 0,
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 44,
+        "level": 6000,
+        "detected": 4,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 48,
-        "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 62,
-        "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73,
+        "cohort_n": 10,
+        "fp_cohort_n": 7,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 62,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 5,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 66,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 5,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 66,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 5,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 67,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 5,
         "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 68,
-        "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 69,
-        "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 76,
-        "false_positives": 0,
-        "cohort_n": 94,
-        "fp_cohort_n": 73
+        "cohort_n": 10,
+        "fp_cohort_n": 7
       },
       {
         "scanner": "virustotal",
@@ -4024,7 +3932,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 58,
+        "detected": 60,
         "false_positives": 0,
         "cohort_n": 94,
         "fp_cohort_n": 73,
@@ -4033,7 +3941,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 57,
+        "detected": 59,
         "false_positives": 0,
         "cohort_n": 94,
         "fp_cohort_n": 73,
@@ -4080,110 +3988,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 47,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 47,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 9
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 9
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 47,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 47,
-        "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 48,
-        "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105,
+        "cohort_n": 0,
+        "fp_cohort_n": 9,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 49,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 49,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 49,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 50,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 51,
-        "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 51,
-        "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 51,
-        "false_positives": 0,
-        "cohort_n": 52,
-        "fp_cohort_n": 105
+        "cohort_n": 0,
+        "fp_cohort_n": 9
       },
       {
         "scanner": "virustotal",
@@ -4368,110 +4259,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 3,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 6,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 11
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 11
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 6,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132,
+        "cohort_n": 0,
+        "fp_cohort_n": 11,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 6,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 6,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 6,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 7,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 7,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 7,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 7,
-        "false_positives": 0,
-        "cohort_n": 10,
-        "fp_cohort_n": 132
+        "cohort_n": 0,
+        "fp_cohort_n": 11
       },
       {
         "scanner": "virustotal",
@@ -4656,110 +4530,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 4,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 4,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 4,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 4,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17,
+        "cohort_n": 0,
+        "fp_cohort_n": 1,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 6,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 6,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 6,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 6,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 6,
-        "fp_cohort_n": 17
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "virustotal",
@@ -4944,110 +4801,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 16,
+        "level": 188,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 16,
+        "level": 375,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 4,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 4,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 2,
+        "false_positives": 0,
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 16,
+        "level": 6000,
+        "detected": 2,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 16,
-        "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 19,
-        "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39,
+        "cohort_n": 4,
+        "fp_cohort_n": 2,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 20,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 3,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 23,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 3,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 23,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 3,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 27,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 3,
         "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 27,
-        "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 27,
-        "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 30,
-        "false_positives": 0,
-        "cohort_n": 57,
-        "fp_cohort_n": 39
+        "cohort_n": 4,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "virustotal",
@@ -5176,7 +5016,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 25,
+        "detected": 26,
         "false_positives": 0,
         "cohort_n": 57,
         "fp_cohort_n": 39,
@@ -5185,7 +5025,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 27,
+        "detected": 28,
         "false_positives": 0,
         "cohort_n": 57,
         "fp_cohort_n": 39,
@@ -5232,110 +5072,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 5,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 6,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 6,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 6,
-        "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13,
+        "cohort_n": 0,
+        "fp_cohort_n": 1,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 6,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 8,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 8,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 8,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 8,
-        "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 8,
-        "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 8,
-        "false_positives": 0,
-        "cohort_n": 9,
-        "fp_cohort_n": 13
+        "cohort_n": 0,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "virustotal",
@@ -5520,110 +5343,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
+        "level": 188,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
+        "level": 375,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
+        "level": 6000,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 0,
-        "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 0,
-        "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30,
+        "cohort_n": 0,
+        "fp_cohort_n": 2,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
+        "setting": "L6",
+        "level": 12000,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
+        "setting": "L7",
+        "level": 24000,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
+        "setting": "L8",
+        "level": 32767,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
+        "setting": "L9",
+        "level": 32767,
         "detected": 0,
         "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 0,
-        "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 0,
-        "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 0,
-        "false_positives": 0,
-        "cohort_n": 1,
-        "fp_cohort_n": 30
+        "cohort_n": 0,
+        "fp_cohort_n": 2
       },
       {
         "scanner": "virustotal",
@@ -5808,110 +5614,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 16,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 16,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 5
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 5
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 1,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 16,
+        "level": 6000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 17,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 19,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39,
+        "cohort_n": 1,
+        "fp_cohort_n": 5,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 19,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 19,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 19,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 20,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 1,
         "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 20,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 21,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 21,
-        "false_positives": 0,
-        "cohort_n": 22,
-        "fp_cohort_n": 39
+        "cohort_n": 1,
+        "fp_cohort_n": 5
       },
       {
         "scanner": "virustotal",
@@ -6040,7 +5829,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 19,
+        "detected": 20,
         "false_positives": 0,
         "cohort_n": 22,
         "fp_cohort_n": 39,
@@ -6049,7 +5838,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 19,
+        "detected": 20,
         "false_positives": 0,
         "cohort_n": 22,
         "fp_cohort_n": 39,
@@ -6096,110 +5885,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 102,
+        "level": 188,
+        "detected": 8,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 103,
+        "level": 375,
+        "detected": 9,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 9,
+        "false_positives": 0,
+        "cohort_n": 14,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 10,
+        "false_positives": 0,
+        "cohort_n": 14,
+        "fp_cohort_n": 0
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 11,
+        "false_positives": 0,
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 106,
+        "level": 6000,
+        "detected": 11,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 106,
-        "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 115,
-        "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9,
+        "cohort_n": 14,
+        "fp_cohort_n": 0,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 117,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 14,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 134,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 14,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 134,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 14,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 140,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 14,
         "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 140,
-        "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 141,
-        "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 141,
-        "false_positives": 0,
-        "cohort_n": 146,
-        "fp_cohort_n": 9
+        "cohort_n": 14,
+        "fp_cohort_n": 0
       },
       {
         "scanner": "virustotal",
@@ -6328,7 +6100,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 116,
+        "detected": 120,
         "false_positives": 0,
         "cohort_n": 146,
         "fp_cohort_n": 9,
@@ -6337,7 +6109,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 116,
+        "detected": 124,
         "false_positives": 0,
         "cohort_n": 146,
         "fp_cohort_n": 9,
@@ -6384,110 +6156,93 @@
       {
         "scanner": "ascan",
         "setting": "L0",
-        "detected": 21,
+        "level": 188,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L1",
-        "level": 1,
-        "detected": 23,
+        "level": 375,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L2",
+        "level": 750,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L3",
+        "level": 1500,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
+      },
+      {
+        "scanner": "ascan",
+        "setting": "L4",
+        "level": 3000,
+        "detected": 0,
+        "false_positives": 0,
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
         "setting": "L5",
-        "level": 5,
-        "detected": 23,
+        "level": 6000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L10",
-        "level": 10,
-        "detected": 23,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L25",
-        "level": 25,
-        "detected": 23,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17,
+        "cohort_n": 1,
+        "fp_cohort_n": 1,
         "default": true
       },
       {
         "scanner": "ascan",
-        "setting": "L50",
-        "level": 50,
-        "detected": 24,
+        "setting": "L6",
+        "level": 12000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L100",
-        "level": 100,
-        "detected": 24,
+        "setting": "L7",
+        "level": 24000,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L250",
-        "level": 250,
-        "detected": 24,
+        "setting": "L8",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "ascan",
-        "setting": "L500",
-        "level": 500,
-        "detected": 24,
+        "setting": "L9",
+        "level": 32767,
+        "detected": 0,
         "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L1000",
-        "level": 1000,
-        "detected": 24,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2000",
-        "level": 2000,
-        "detected": 24,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
-      },
-      {
-        "scanner": "ascan",
-        "setting": "L2500",
-        "level": 2500,
-        "detected": 24,
-        "false_positives": 0,
-        "cohort_n": 26,
-        "fp_cohort_n": 17
+        "cohort_n": 1,
+        "fp_cohort_n": 1
       },
       {
         "scanner": "virustotal",
@@ -6616,7 +6371,7 @@
       {
         "scanner": "ascan-supporter",
         "setting": "hostile",
-        "detected": 23,
+        "detected": 24,
         "false_positives": 0,
         "cohort_n": 26,
         "fp_cohort_n": 17,
@@ -6625,7 +6380,7 @@
       {
         "scanner": "ascan-zero-day",
         "setting": "hostile",
-        "detected": 23,
+        "detected": 24,
         "false_positives": 0,
         "cohort_n": 26,
         "fp_cohort_n": 17,
@@ -96813,6 +96568,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: intel/reference/member, intel/reference/member, objectives/evasion/masquerade/version-resource/claim::unsigned-microsoft-masquerade-socks5-service",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -96821,14 +96577,16 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: intel/reference/member, intel/reference/member, objectives/evasion/masquerade/version-resource/claim::unsigned-microsoft-masquerade-socks5-service",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 745 (p=0.9998, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -97036,6 +96794,7 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: well-known/game/cheat/control::cheat-control-set, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -97044,14 +96803,17 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: well-known/game/cheat/control::cheat-control-set, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.7774, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -97252,21 +97014,27 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9995, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9995, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9995, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -97473,6 +97241,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: intel/reference/member, intel/reference/member, objectives/evasion/process/hook/inline::peb-resolved-hotpatch-prologue-unhook",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -97481,14 +97250,16 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: intel/reference/member, intel/reference/member, objectives/evasion/process/hook/inline::peb-resolved-hotpatch-prologue-unhook",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 486 (p=0.9999, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -97696,6 +97467,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: third_party/SigBase/Apt28/Win/Zebrocy/Golang/Loader/Modified, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -97704,14 +97476,17 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: third_party/SigBase/Apt28/Win/Zebrocy/Golang/Loader/Modified, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.9828, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -97915,6 +97690,7 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -97923,14 +97699,17 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.9910, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -98134,23 +97913,26 @@
         },
         {
           "scanner": "ascan",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1305 (p=0.9995, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1305 (p=0.9995, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1305 (p=0.9995, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -98358,6 +98140,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: objectives/evasion/anti-av/ssdt/targeting::physical-memory-ssdt-refs-with-security-product, objectives/impact/infect/resource::resource-host-wrapper-overwrite, well-known/malware/trojan/elex/dropper/elex::elex-yyzusb-moz-maintenance-multi-pe-dropper",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -98366,14 +98149,16 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 0: objectives/evasion/anti-av/ssdt/targeting::physical-memory-ssdt-refs-with-security-product, objectives/impact/infect/resource::resource-host-wrapper-overwrite, well-known/malware/trojan/elex/dropper/elex::elex-yyzusb-moz-maintenance-multi-pe-dropper",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1097 (p=0.9998, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -98577,23 +98362,26 @@
         },
         {
           "scanner": "ascan",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 358 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 358 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 358 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -98800,6 +98588,7 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: objectives/execution/staging/runtime::negligible-code-resource-temp-process-clues, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -98808,14 +98597,17 @@
           "tier": "suspicious",
           "severity": "suspicious",
           "detail": "remote verdict, level 6001: objectives/execution/staging/runtime::negligible-code-resource-temp-process-clues, intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.5249, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -99019,6 +98811,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.2657)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99026,6 +98819,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.2657)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99033,6 +98827,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.9822)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99235,20 +99030,23 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.2277)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 870 (p=0.9995, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 930 (p=0.9995, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99463,21 +99261,27 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.1901, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.1985, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 6001 (p=0.1985, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -99684,6 +99488,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99691,6 +99496,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99698,6 +99504,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99902,6 +99709,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99909,6 +99717,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -99916,6 +99725,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100120,6 +99930,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100127,6 +99938,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100134,6 +99946,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 4 (p=1.0000, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100350,21 +100163,27 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.0101)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.9927)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.9927)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -100582,6 +100401,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.0532)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100589,6 +100409,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.0476)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100596,6 +100417,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "level 0 (p=0.0476)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -100803,18 +100625,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.6634)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.6634)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.6634)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -101017,23 +100842,26 @@
         },
         {
           "scanner": "ascan",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 81 (p=0.9990, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 81 (p=0.9990, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 81 (p=0.9990, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -101232,23 +101060,26 @@
         },
         {
           "scanner": "ascan",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1718 (p=0.9983, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1718 (p=0.9983, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1718 (p=0.9983, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -101456,6 +101287,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -101463,6 +101295,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -101470,6 +101303,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0057)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -101670,23 +101504,26 @@
         },
         {
           "scanner": "ascan",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1692 (p=0.9997, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1685 (p=0.9998, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "suspicious",
-          "severity": "suspicious",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 1685 (p=0.9998, llm)",
+          "cutoff": 6000,
           "status": "detected"
         },
         {
@@ -101894,21 +101731,27 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 2574 (p=0.9954, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 2570 (p=0.9955, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 2570 (p=0.9955, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -111821,19 +111664,24 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.1863)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.8699, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 6000 (p=0.8699, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -112036,21 +111884,27 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9970, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9965, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "hostile",
+          "severity": "hostile",
           "detail": "level 3000 (p=0.9965, llm)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -112262,6 +112116,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -112269,6 +112124,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -112276,6 +112132,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.1407)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -112495,20 +112352,25 @@
         },
         {
           "scanner": "ascan",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 8460 (p=0.0101)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-supporter",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 8460 (p=0.0101)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0101, llm)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -112726,6 +112588,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1: objectives/credential-access/discord/token/collection::discord-user-token-gateway-session",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -112733,6 +112596,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1: objectives/credential-access/discord/token/collection::discord-user-token-gateway-session",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -112740,6 +112604,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.3691)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -112958,6 +112823,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -112966,14 +112832,17 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 32767 (p=0.3653)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -113189,6 +113058,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1: objectives/credential-access/dev-tools/ai::default-on-agent-auth-subscription-transfer",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -113196,6 +113066,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1: objectives/credential-access/dev-tools/ai::default-on-agent-auth-subscription-transfer",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -113203,6 +113074,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.1483)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -113420,6 +113292,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -113427,6 +113300,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -113434,6 +113308,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.3072)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -113647,18 +113522,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.1651)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.2068)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.2068)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -113875,6 +113753,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -113883,14 +113762,17 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 32767 (p=0.0436)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -114099,6 +113981,7 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
@@ -114107,14 +113990,17 @@
           "tier": "hostile",
           "severity": "hostile",
           "detail": "remote verdict, level 25: intel/feed/malicious",
+          "cutoff": 6000,
           "source": "remote",
           "status": "detected"
         },
         {
           "scanner": "ascan-zero-day",
-          "tier": "benign",
+          "tier": "suspicious",
+          "severity": "suspicious",
           "detail": "level 32767 (p=0.1124)",
-          "status": "benign"
+          "cutoff": 6000,
+          "status": "detected"
         },
         {
           "scanner": "bazaar",
@@ -114248,6 +114134,232 @@
           "tier": "benign",
           "detail": "0/62 engines",
           "link": "https://www.virustotal.com/gui/file/c4597a021c42541f65801d97c81564e6353eebd225c59f35ace749e37b353f14",
+          "status": "benign"
+        },
+        {
+          "scanner": "vsmarketplace",
+          "tier": "unsupported",
+          "detail": "vsmarketplace doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "vsmarketplace-pr",
+          "tier": "unsupported",
+          "detail": "vsmarketplace-pr doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "vsxsentry",
+          "tier": "unsupported",
+          "detail": "vsxsentry doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "wordfence",
+          "tier": "unsupported",
+          "detail": "wordfence doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        }
+      ]
+    },
+    {
+      "created_at": "2026-12-10T02:26:14.061301-05:00",
+      "scanned_at": "2026-12-10T08:53:40.6686164Z",
+      "file_types": {
+        "data": 23,
+        "html": 26,
+        "javascript": 73,
+        "json": 37,
+        "markdown": 1,
+        "text": 18,
+        "unknown": 78
+      },
+      "pool_label": "unknown",
+      "filetype": "crx",
+      "filename": "gighmmpiobklfepjocnamgkkbiglidom.crx",
+      "label": "bad",
+      "feed": "chromewebstore.google.com",
+      "sha256": "837c952f3cb20481fd94e0af30fcb567f34e50cd8e63f2283cc670ac52fffb6d",
+      "cohort_tier": "predicted",
+      "cohort_source": "purl:pkg:chrome-extension",
+      "cohort_class": "crx",
+      "cohort_stratum": "fairness",
+      "package": "gighmmpiobklfepjocnamgkkbiglidom",
+      "purl_base": "pkg:chrome-extension/gighmmpiobklfepjocnamgkkbiglidom",
+      "ecosystem": "chrome",
+      "version": "6.57.0",
+      "verdicts": [
+        {
+          "scanner": "aikido",
+          "tier": "unsupported",
+          "detail": "aikido doesn't cover chrome-extension",
+          "status": "skipped"
+        },
+        {
+          "scanner": "aikido-wordpress",
+          "tier": "unsupported",
+          "detail": "aikido-wordpress doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "ascan",
+          "tier": "benign",
+          "detail": "level -1 (p=0.1212)",
+          "cutoff": 6000,
+          "status": "benign"
+        },
+        {
+          "scanner": "ascan-supporter",
+          "tier": "benign",
+          "detail": "level -1 (p=0.1417)",
+          "cutoff": 6000,
+          "status": "benign"
+        },
+        {
+          "scanner": "ascan-zero-day",
+          "tier": "suspicious",
+          "severity": "suspicious",
+          "detail": "level 32767 (p=0.1417)",
+          "cutoff": 6000,
+          "status": "detected"
+        },
+        {
+          "scanner": "bazaar",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "clamav",
+          "tier": "benign",
+          "status": "benign"
+        },
+        {
+          "scanner": "datadog",
+          "tier": "unsupported",
+          "detail": "datadog doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "extsentry",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "filescan",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "ghsa",
+          "tier": "unsupported",
+          "detail": "ghsa doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "guarddog",
+          "tier": "unsupported",
+          "detail": "guarddog doesn't support chrome",
+          "status": "skipped"
+        },
+        {
+          "scanner": "kmsec",
+          "tier": "unsupported",
+          "detail": "kmsec: feed is empty; it has moved or changed shape",
+          "status": "error",
+          "oracle": true
+        },
+        {
+          "scanner": "lpm",
+          "tier": "unsupported",
+          "detail": "lpm doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "malcontent",
+          "tier": "benign",
+          "status": "benign"
+        },
+        {
+          "scanner": "malext",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "malshare",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "ossf",
+          "tier": "unsupported",
+          "detail": "ossf doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "osv",
+          "tier": "unsupported",
+          "detail": "osv doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "rl",
+          "tier": "unsupported",
+          "detail": "rl doesn't cover chrome-extension",
+          "status": "skipped"
+        },
+        {
+          "scanner": "safedep",
+          "tier": "unsupported",
+          "detail": "safedep doesn't cover chrome-extension",
+          "link": "https://safedep.io/ti/packages/chrome/gighmmpiobklfepjocnamgkkbiglidom",
+          "status": "skipped"
+        },
+        {
+          "scanner": "socket",
+          "tier": "unsupported",
+          "detail": "socket doesn't cover chrome-extension",
+          "link": "https://socket.dev/chrome/package/gighmmpiobklfepjocnamgkkbiglidom/overview/6.57.0",
+          "status": "skipped"
+        },
+        {
+          "scanner": "stepsecurity",
+          "tier": "unsupported",
+          "detail": "stepsecurity doesn't cover chrome-extension",
+          "status": "skipped",
+          "oracle": true
+        },
+        {
+          "scanner": "triage",
+          "tier": "nodata",
+          "detail": "no record",
+          "status": "nodata",
+          "oracle": true
+        },
+        {
+          "scanner": "virustotal",
+          "tier": "benign",
+          "detail": "0/58 engines",
+          "link": "https://www.virustotal.com/gui/file/837c952f3cb20481fd94e0af30fcb567f34e50cd8e63f2283cc670ac52fffb6d",
           "status": "benign"
         },
         {
@@ -114698,229 +114810,6 @@
       "provisional": true
     },
     {
-      "created_at": "2026-12-10T02:26:14.061301-05:00",
-      "scanned_at": "2026-12-10T08:53:40.6686164Z",
-      "file_types": {
-        "data": 23,
-        "html": 26,
-        "javascript": 73,
-        "json": 37,
-        "markdown": 1,
-        "text": 18,
-        "unknown": 78
-      },
-      "pool_label": "unknown",
-      "filetype": "crx",
-      "filename": "gighmmpiobklfepjocnamgkkbiglidom.crx",
-      "label": "bad",
-      "feed": "chromewebstore.google.com",
-      "sha256": "837c952f3cb20481fd94e0af30fcb567f34e50cd8e63f2283cc670ac52fffb6d",
-      "cohort_tier": "predicted",
-      "cohort_source": "purl:pkg:chrome-extension",
-      "cohort_class": "crx",
-      "cohort_stratum": "fairness",
-      "package": "gighmmpiobklfepjocnamgkkbiglidom",
-      "purl_base": "pkg:chrome-extension/gighmmpiobklfepjocnamgkkbiglidom",
-      "ecosystem": "chrome",
-      "version": "6.57.0",
-      "verdicts": [
-        {
-          "scanner": "aikido",
-          "tier": "unsupported",
-          "detail": "aikido doesn't cover chrome-extension",
-          "status": "skipped"
-        },
-        {
-          "scanner": "aikido-wordpress",
-          "tier": "unsupported",
-          "detail": "aikido-wordpress doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "ascan",
-          "tier": "benign",
-          "detail": "level -1 (p=0.1212)",
-          "status": "benign"
-        },
-        {
-          "scanner": "ascan-supporter",
-          "tier": "benign",
-          "detail": "level -1 (p=0.1417)",
-          "status": "benign"
-        },
-        {
-          "scanner": "ascan-zero-day",
-          "tier": "benign",
-          "detail": "level 32767 (p=0.1417)",
-          "status": "benign"
-        },
-        {
-          "scanner": "bazaar",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "clamav",
-          "tier": "benign",
-          "status": "benign"
-        },
-        {
-          "scanner": "datadog",
-          "tier": "unsupported",
-          "detail": "datadog doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "extsentry",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "filescan",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "ghsa",
-          "tier": "unsupported",
-          "detail": "ghsa doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "guarddog",
-          "tier": "unsupported",
-          "detail": "guarddog doesn't support chrome",
-          "status": "skipped"
-        },
-        {
-          "scanner": "kmsec",
-          "tier": "unsupported",
-          "detail": "kmsec: feed is empty; it has moved or changed shape",
-          "status": "error",
-          "oracle": true
-        },
-        {
-          "scanner": "lpm",
-          "tier": "unsupported",
-          "detail": "lpm doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "malcontent",
-          "tier": "benign",
-          "status": "benign"
-        },
-        {
-          "scanner": "malext",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "malshare",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "ossf",
-          "tier": "unsupported",
-          "detail": "ossf doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "osv",
-          "tier": "unsupported",
-          "detail": "osv doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "rl",
-          "tier": "unsupported",
-          "detail": "rl doesn't cover chrome-extension",
-          "status": "skipped"
-        },
-        {
-          "scanner": "safedep",
-          "tier": "unsupported",
-          "detail": "safedep doesn't cover chrome-extension",
-          "link": "https://safedep.io/ti/packages/chrome/gighmmpiobklfepjocnamgkkbiglidom",
-          "status": "skipped"
-        },
-        {
-          "scanner": "socket",
-          "tier": "unsupported",
-          "detail": "socket doesn't cover chrome-extension",
-          "link": "https://socket.dev/chrome/package/gighmmpiobklfepjocnamgkkbiglidom/overview/6.57.0",
-          "status": "skipped"
-        },
-        {
-          "scanner": "stepsecurity",
-          "tier": "unsupported",
-          "detail": "stepsecurity doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "triage",
-          "tier": "nodata",
-          "detail": "no record",
-          "status": "nodata",
-          "oracle": true
-        },
-        {
-          "scanner": "virustotal",
-          "tier": "benign",
-          "detail": "0/58 engines",
-          "link": "https://www.virustotal.com/gui/file/837c952f3cb20481fd94e0af30fcb567f34e50cd8e63f2283cc670ac52fffb6d",
-          "status": "benign"
-        },
-        {
-          "scanner": "vsmarketplace",
-          "tier": "unsupported",
-          "detail": "vsmarketplace doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "vsmarketplace-pr",
-          "tier": "unsupported",
-          "detail": "vsmarketplace-pr doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "vsxsentry",
-          "tier": "unsupported",
-          "detail": "vsxsentry doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        },
-        {
-          "scanner": "wordfence",
-          "tier": "unsupported",
-          "detail": "wordfence doesn't cover chrome-extension",
-          "status": "skipped",
-          "oracle": true
-        }
-      ],
-      "provisional": true
-    },
-    {
       "created_at": "2026-12-10T00:02:14.055482-05:00",
       "scanned_at": "2026-12-10T08:53:40.6686164Z",
       "file_types": {
@@ -114963,18 +114852,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0092)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0085)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0139)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -226845,18 +226737,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0189)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0101)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0101)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -227059,18 +226954,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0040)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0040)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0040)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -227271,18 +227169,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0011)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0010)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0010)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -227494,18 +227395,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0008)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0008)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0010)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -227718,18 +227622,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0009)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0009)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0011)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -227933,18 +227840,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0045)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0110)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0110)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -228148,18 +228058,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -228359,18 +228272,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -228579,18 +228495,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0517)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0592)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0592)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -228793,18 +228712,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -229005,18 +228927,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.1227)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.1227)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.1227)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -229225,18 +229150,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0120)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0120)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0120)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -229448,18 +229376,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0355)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0355)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0355)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -229672,18 +229603,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0109)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0109)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0109)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -229893,6 +229827,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -229900,6 +229835,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -229907,6 +229843,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0324)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -230118,18 +230055,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0086)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0086)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0086)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -230344,6 +230284,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -230351,6 +230292,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -230358,6 +230300,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.1085)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -230559,18 +230502,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0007)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0007)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0007)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -230779,18 +230725,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0053)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0053)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0053)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -230995,18 +230944,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -231219,18 +231171,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0662)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0658)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0658)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -231442,6 +231397,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1: micro-behaviors/process/control/kill::ruby-kill, objectives/anti-static/obfuscation/eval/scripting/reflection::marshal-load-dup",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -231449,6 +231405,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1: micro-behaviors/process/control/kill::ruby-kill, objectives/anti-static/obfuscation/eval/scripting/reflection::marshal-load-dup",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -231456,6 +231413,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0061)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -231670,18 +231628,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0094)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0094)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0094)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -231884,18 +231845,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0787)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0840)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0840)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -232103,6 +232067,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -232110,6 +232075,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -232117,6 +232083,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0326)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -232319,18 +232286,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0017)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0017)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0017)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -232535,18 +232505,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0446)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0446)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0446)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -232770,6 +232743,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1: intel/reference/command, micro-behaviors/process/create/shell/bridge::js-decode-pipe-shell-command",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -232777,6 +232751,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1: intel/reference/command, micro-behaviors/process/create/shell/bridge::js-decode-pipe-shell-command",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -232784,6 +232759,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.7995, llm)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -232993,18 +232969,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0042)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0042)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0042)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -233216,18 +233195,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0133)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0133)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0133)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -233431,18 +233413,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0215)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0215)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0215)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -233642,18 +233627,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -233860,18 +233848,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0081)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0081)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0081)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -234074,6 +234065,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -234081,6 +234073,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -234088,6 +234081,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.4365)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -234286,18 +234280,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -234500,6 +234497,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -234507,6 +234505,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -234514,6 +234513,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0005)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -234712,18 +234712,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0771)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0771)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -234921,18 +234924,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0023)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0023)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0023)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -235133,18 +235139,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -235344,18 +235353,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0007)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0007)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -235552,18 +235564,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -235761,18 +235776,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.5283)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.7797)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.7797)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -235973,18 +235991,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.2091)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.2091)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.2091)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -236181,6 +236202,7 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -236188,6 +236210,7 @@
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "remote verdict, level -1",
+          "cutoff": 6000,
           "source": "remote",
           "status": "benign"
         },
@@ -236195,6 +236218,7 @@
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0002)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -236393,18 +236417,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -236601,18 +236628,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -236811,18 +236841,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -237020,18 +237053,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0003)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -237228,18 +237264,21 @@
           "scanner": "ascan",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-supporter",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
           "scanner": "ascan-zero-day",
           "tier": "benign",
           "detail": "level -1 (p=0.0001)",
+          "cutoff": 6000,
           "status": "benign"
         },
         {
@@ -237409,6 +237448,42 @@
     "by_ecosystem": {
       "Android": [
         {
+          "scanner": "ascan",
+          "hostile": 4,
+          "suspicious": 1,
+          "benign": 0,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 5,
+          "hostile_rate": 0.8,
+          "flagged_rate": 1,
+          "rank": 1
+        },
+        {
+          "scanner": "ascan-supporter",
+          "hostile": 4,
+          "suspicious": 1,
+          "benign": 0,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 5,
+          "hostile_rate": 0.8,
+          "flagged_rate": 1,
+          "rank": 2
+        },
+        {
+          "scanner": "ascan-zero-day",
+          "hostile": 4,
+          "suspicious": 1,
+          "benign": 0,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 5,
+          "hostile_rate": 0.8,
+          "flagged_rate": 1,
+          "rank": 3
+        },
+        {
           "scanner": "virustotal",
           "hostile": 4,
           "suspicious": 0,
@@ -237417,42 +237492,6 @@
           "unsupported": 0,
           "supported": 5,
           "hostile_rate": 0.8,
-          "flagged_rate": 0.8,
-          "rank": 1
-        },
-        {
-          "scanner": "ascan",
-          "hostile": 3,
-          "suspicious": 1,
-          "benign": 1,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 5,
-          "hostile_rate": 0.6,
-          "flagged_rate": 0.8,
-          "rank": 2
-        },
-        {
-          "scanner": "ascan-supporter",
-          "hostile": 3,
-          "suspicious": 1,
-          "benign": 1,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 5,
-          "hostile_rate": 0.6,
-          "flagged_rate": 0.8,
-          "rank": 3
-        },
-        {
-          "scanner": "ascan-zero-day",
-          "hostile": 3,
-          "suspicious": 1,
-          "benign": 1,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 5,
-          "hostile_rate": 0.6,
           "flagged_rate": 0.8,
           "rank": 4
         },
@@ -237544,38 +237583,38 @@
       "Archives": [
         {
           "scanner": "ascan",
-          "hostile": 3,
+          "hostile": 4,
           "suspicious": 0,
-          "benign": 2,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 5,
-          "hostile_rate": 0.6,
-          "flagged_rate": 0.6,
-          "rank": 1
-        },
-        {
-          "scanner": "ascan-supporter",
-          "hostile": 3,
-          "suspicious": 0,
-          "benign": 2,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 5,
-          "hostile_rate": 0.6,
-          "flagged_rate": 0.6,
-          "rank": 2
-        },
-        {
-          "scanner": "ascan-zero-day",
-          "hostile": 3,
-          "suspicious": 1,
           "benign": 1,
           "nodata": 0,
           "unsupported": 0,
           "supported": 5,
-          "hostile_rate": 0.6,
+          "hostile_rate": 0.8,
           "flagged_rate": 0.8,
+          "rank": 1
+        },
+        {
+          "scanner": "ascan-supporter",
+          "hostile": 4,
+          "suspicious": 0,
+          "benign": 1,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 5,
+          "hostile_rate": 0.8,
+          "flagged_rate": 0.8,
+          "rank": 2
+        },
+        {
+          "scanner": "ascan-zero-day",
+          "hostile": 4,
+          "suspicious": 1,
+          "benign": 0,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 5,
+          "hostile_rate": 0.8,
+          "flagged_rate": 1,
           "rank": 3
         },
         {
@@ -237703,13 +237742,13 @@
         {
           "scanner": "ascan-zero-day",
           "hostile": 4,
-          "suspicious": 17,
-          "benign": 5,
+          "suspicious": 20,
+          "benign": 2,
           "nodata": 0,
           "unsupported": 0,
           "supported": 26,
           "hostile_rate": 0.153846,
-          "flagged_rate": 0.807692,
+          "flagged_rate": 0.923077,
           "rank": 3
         },
         {
@@ -238484,39 +238523,39 @@
       "JavaScript": [
         {
           "scanner": "ascan",
-          "hostile": 62,
+          "hostile": 64,
           "suspicious": 14,
-          "benign": 18,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 94,
-          "hostile_rate": 0.659574,
-          "flagged_rate": 0.808511,
-          "rank": 1
-        },
-        {
-          "scanner": "ascan-supporter",
-          "hostile": 58,
-          "suspicious": 20,
-          "benign": 15,
-          "nodata": 0,
-          "errored": 1,
-          "unsupported": 0,
-          "supported": 94,
-          "hostile_rate": 0.617021,
-          "flagged_rate": 0.829787,
-          "rank": 2
-        },
-        {
-          "scanner": "ascan-zero-day",
-          "hostile": 57,
-          "suspicious": 21,
           "benign": 16,
           "nodata": 0,
           "unsupported": 0,
           "supported": 94,
-          "hostile_rate": 0.606383,
+          "hostile_rate": 0.680851,
           "flagged_rate": 0.829787,
+          "rank": 1
+        },
+        {
+          "scanner": "ascan-supporter",
+          "hostile": 60,
+          "suspicious": 20,
+          "benign": 13,
+          "nodata": 0,
+          "errored": 1,
+          "unsupported": 0,
+          "supported": 94,
+          "hostile_rate": 0.638298,
+          "flagged_rate": 0.851064,
+          "rank": 2
+        },
+        {
+          "scanner": "ascan-zero-day",
+          "hostile": 59,
+          "suspicious": 21,
+          "benign": 14,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 94,
+          "hostile_rate": 0.62766,
+          "flagged_rate": 0.851064,
           "rank": 3
         },
         {
@@ -239009,26 +239048,26 @@
       "Python": [
         {
           "scanner": "ascan-zero-day",
-          "hostile": 27,
+          "hostile": 28,
           "suspicious": 12,
-          "benign": 18,
+          "benign": 17,
           "nodata": 0,
           "unsupported": 0,
           "supported": 57,
-          "hostile_rate": 0.473684,
-          "flagged_rate": 0.684211,
+          "hostile_rate": 0.491228,
+          "flagged_rate": 0.701754,
           "rank": 1
         },
         {
           "scanner": "ascan-supporter",
-          "hostile": 25,
+          "hostile": 26,
           "suspicious": 13,
-          "benign": 19,
+          "benign": 18,
           "nodata": 0,
           "unsupported": 0,
           "supported": 57,
-          "hostile_rate": 0.438596,
-          "flagged_rate": 0.666667,
+          "hostile_rate": 0.45614,
+          "flagged_rate": 0.684211,
           "rank": 2
         },
         {
@@ -239046,13 +239085,13 @@
         {
           "scanner": "ascan",
           "hostile": 19,
-          "suspicious": 11,
-          "benign": 27,
+          "suspicious": 12,
+          "benign": 26,
           "nodata": 0,
           "unsupported": 0,
           "supported": 57,
           "hostile_rate": 0.333333,
-          "flagged_rate": 0.526316,
+          "flagged_rate": 0.54386,
           "rank": 4
         },
         {
@@ -239387,37 +239426,37 @@
       "Scripts": [
         {
           "scanner": "ascan",
-          "hostile": 19,
-          "suspicious": 2,
+          "hostile": 20,
+          "suspicious": 1,
           "benign": 1,
           "nodata": 0,
           "unsupported": 0,
           "supported": 22,
-          "hostile_rate": 0.863636,
+          "hostile_rate": 0.909091,
           "flagged_rate": 0.954545,
           "rank": 1
         },
         {
           "scanner": "ascan-supporter",
-          "hostile": 19,
-          "suspicious": 2,
+          "hostile": 20,
+          "suspicious": 1,
           "benign": 1,
           "nodata": 0,
           "unsupported": 0,
           "supported": 22,
-          "hostile_rate": 0.863636,
+          "hostile_rate": 0.909091,
           "flagged_rate": 0.954545,
           "rank": 2
         },
         {
           "scanner": "ascan-zero-day",
-          "hostile": 19,
-          "suspicious": 2,
+          "hostile": 20,
+          "suspicious": 1,
           "benign": 1,
           "nodata": 0,
           "unsupported": 0,
           "supported": 22,
-          "hostile_rate": 0.863636,
+          "hostile_rate": 0.909091,
           "flagged_rate": 0.954545,
           "rank": 3
         },
@@ -239532,39 +239571,39 @@
           "rank": 1
         },
         {
-          "scanner": "ascan-supporter",
-          "hostile": 116,
-          "suspicious": 29,
-          "benign": 1,
+          "scanner": "ascan-zero-day",
+          "hostile": 124,
+          "suspicious": 22,
+          "benign": 0,
           "nodata": 0,
           "unsupported": 0,
           "supported": 146,
-          "hostile_rate": 0.794521,
-          "flagged_rate": 0.993151,
+          "hostile_rate": 0.849315,
+          "flagged_rate": 1,
           "rank": 2
         },
         {
-          "scanner": "ascan-zero-day",
-          "hostile": 116,
-          "suspicious": 25,
-          "benign": 5,
+          "scanner": "ascan-supporter",
+          "hostile": 120,
+          "suspicious": 26,
+          "benign": 0,
           "nodata": 0,
           "unsupported": 0,
           "supported": 146,
-          "hostile_rate": 0.794521,
-          "flagged_rate": 0.965753,
+          "hostile_rate": 0.821918,
+          "flagged_rate": 1,
           "rank": 3
         },
         {
           "scanner": "ascan",
-          "hostile": 115,
-          "suspicious": 29,
-          "benign": 2,
+          "hostile": 119,
+          "suspicious": 26,
+          "benign": 1,
           "nodata": 0,
           "unsupported": 0,
           "supported": 146,
-          "hostile_rate": 0.787671,
-          "flagged_rate": 0.986301,
+          "hostile_rate": 0.815068,
+          "flagged_rate": 0.993151,
           "rank": 4
         },
         {
@@ -239654,6 +239693,30 @@
       ],
       "macOS": [
         {
+          "scanner": "ascan-supporter",
+          "hostile": 24,
+          "suspicious": 1,
+          "benign": 1,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 26,
+          "hostile_rate": 0.923077,
+          "flagged_rate": 0.961538,
+          "rank": 1
+        },
+        {
+          "scanner": "ascan-zero-day",
+          "hostile": 24,
+          "suspicious": 1,
+          "benign": 1,
+          "nodata": 0,
+          "unsupported": 0,
+          "supported": 26,
+          "hostile_rate": 0.923077,
+          "flagged_rate": 0.961538,
+          "rank": 2
+        },
+        {
           "scanner": "virustotal",
           "hostile": 24,
           "suspicious": 2,
@@ -239663,34 +239726,10 @@
           "supported": 26,
           "hostile_rate": 0.923077,
           "flagged_rate": 1,
-          "rank": 1
-        },
-        {
-          "scanner": "ascan",
-          "hostile": 23,
-          "suspicious": 1,
-          "benign": 2,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 26,
-          "hostile_rate": 0.884615,
-          "flagged_rate": 0.923077,
-          "rank": 2
-        },
-        {
-          "scanner": "ascan-supporter",
-          "hostile": 23,
-          "suspicious": 1,
-          "benign": 2,
-          "nodata": 0,
-          "unsupported": 0,
-          "supported": 26,
-          "hostile_rate": 0.884615,
-          "flagged_rate": 0.923077,
           "rank": 3
         },
         {
-          "scanner": "ascan-zero-day",
+          "scanner": "ascan",
           "hostile": 23,
           "suspicious": 1,
           "benign": 2,
@@ -239951,7 +239990,7 @@
           "newest_age_hours": 20.294996
         }
       ],
-      "population_covered": 1.0000000000000002,
+      "population_covered": 1,
       "stalest_class_hours": 20.294996
     },
     "strata_count": {
@@ -239963,48 +240002,48 @@
     "leaderboard": [
       {
         "scanner": "ascan-supporter",
-        "hostile": 349,
-        "suspicious": 88,
-        "benign": 64,
+        "hostile": 360,
+        "suspicious": 84,
+        "benign": 57,
         "nodata": 0,
         "errored": 3,
         "unsupported": 0,
         "supported": 504,
-        "hostile_rate": 0.69246,
-        "weighted_hostile_rate": 0.790754,
-        "flagged_rate": 0.867063,
-        "weighted_flagged_rate": 0.970194,
+        "hostile_rate": 0.714286,
+        "weighted_hostile_rate": 0.823069,
+        "flagged_rate": 0.880952,
+        "weighted_flagged_rate": 0.987569,
         "effective_n": 159.703979,
         "rank": 1
       },
       {
-        "scanner": "ascan",
-        "hostile": 346,
-        "suspicious": 79,
-        "benign": 77,
+        "scanner": "ascan-zero-day",
+        "hostile": 357,
+        "suspicious": 102,
+        "benign": 45,
         "nodata": 0,
-        "errored": 2,
         "unsupported": 0,
         "supported": 504,
-        "hostile_rate": 0.686508,
-        "weighted_hostile_rate": 0.784046,
-        "flagged_rate": 0.843254,
-        "weighted_flagged_rate": 0.968691,
+        "hostile_rate": 0.708333,
+        "weighted_hostile_rate": 0.843762,
+        "flagged_rate": 0.910714,
+        "weighted_flagged_rate": 0.992262,
         "effective_n": 159.703979,
         "rank": 2
       },
       {
-        "scanner": "ascan-zero-day",
-        "hostile": 342,
-        "suspicious": 103,
-        "benign": 59,
+        "scanner": "ascan",
+        "hostile": 355,
+        "suspicious": 76,
+        "benign": 71,
         "nodata": 0,
+        "errored": 2,
         "unsupported": 0,
         "supported": 504,
-        "hostile_rate": 0.678571,
-        "weighted_hostile_rate": 0.783497,
-        "flagged_rate": 0.882937,
-        "weighted_flagged_rate": 0.946861,
+        "hostile_rate": 0.704365,
+        "weighted_hostile_rate": 0.812627,
+        "flagged_rate": 0.855159,
+        "weighted_flagged_rate": 0.982409,
         "effective_n": 159.703979,
         "rank": 3
       },
@@ -244557,7 +244596,7 @@
           "newest_age_hours": 1268.795292
         }
       ],
-      "population_covered": 1.0000000000000016,
+      "population_covered": 1.000000000000001,
       "stalest_class_hours": 1412.836525
     },
     "strata_count": {
