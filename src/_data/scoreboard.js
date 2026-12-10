@@ -120,16 +120,17 @@ module.exports = function () {
         const fp = knownGood.get(row.scanner);
         const of = Math.min(scored(row), bad) || bad;
         const goodOf = fp ? Math.min(scored(fp), good) || good : good;
-        const breakdown = [[row.hostile, "hostile"], [row.suspicious, "suspicious"], [row.unsupported, "out of scope"],
+        const parts = [[row.hostile, "hostile"], [row.suspicious, "suspicious"], [row.unsupported, "out of scope"],
           [row.nodata, "no record"], [row.errored, "errors"]].filter(([n]) => n).map(([n, label]) => n + " " + label);
-        if (of < bad) breakdown.unshift(`newest ${of} of ${bad} samples`);
+        const note = of < bad ? "new feed, dataset incomplete" : "";
+        const breakdown = parts.length && note ? `${parts.join(" · ")} (${note})` : parts.join(" · ") || note;
         return {
           key: row.scanner,
           name: labels[row.scanner],
           hostile: 100 * row.hostile / of,
           suspicious: 100 * row.suspicious / of,
           errors: 100 * (row.errored || 0) / of,
-          breakdown: breakdown.join(" · "),
+          breakdown,
           falsePositive: goodOf ? 100 * (fp?.hostile ?? 0) / goodOf : 0,
         };
       }).sort((a, b) => (b.hostile + b.suspicious) - (a.hostile + a.suspicious)
