@@ -24,9 +24,10 @@ tool: scan
     retrain continuously from new samples, threat feeds, and published
     research, and ship about 1,000 rule updates a day.</p>
     <p>Sensitivity is a false-positive budget, not a dial labelled medium.
-    <code>-l 25</code>, the default, means 25 false positives per 100 million
-    benign files. <code>-l 0</code> means none observed. Go higher when
-    missing something costs more than a second look.</p>
+    By default Scan uses the model's recommended budget, currently 6,000 false
+    positives per 100 million benign files. <code>-0</code> through <code>-9</code>
+    halve or double it a step at a time, and <code>--fpr N</code> sets an exact
+    budget. Go higher when missing something costs more than a second look.</p>
     <p>Measured daily against live zero-day malware, next to
     VirusTotal, Socket, ClamAV, and others.
     <a href="/compare/">See the numbers &rarr;</a></p>

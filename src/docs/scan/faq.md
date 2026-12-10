@@ -15,11 +15,12 @@ CLI follows referenced dependencies, packages, and URLs. After setup, use
 `SCAN_NO_UPDATE_CHECK=1 atomscan --no-update --follow=none …` for a fully
 offline run.
 
-## What does L25 mean?
+## What does FPR 6000 mean?
 
-It is an operating target of 25 hostile false positives per 100 million benign
-files, or 0.25 per million. It is the current bundle default. Your real rate
-depends on how closely your inputs resemble the evaluation corpus.
+It is an operating target of 6,000 hostile false positives per 100 million
+benign files, or 60 per million. It is the current model's recommended budget,
+and what Scan uses unless you pass `--fpr` or a preset. Your real rate depends
+on how closely your inputs resemble the evaluation corpus.
 
 ## Is a benign verdict proof that a file is safe?
 

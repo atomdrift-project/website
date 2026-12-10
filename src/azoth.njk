@@ -45,8 +45,8 @@ title: "azoth — Open-source AI model for general malware detection"
     has its own directory holding a <code>models/seed_*.onnx</code> ensemble
     and <code>feature_spec.json</code>, the features those models expect.
     Scores are the models' raw probabilities; there is no separate
-    calibrator. The deployed default is L25: 0.25 expected false positives per million benign
-    files.</p>
+    calibrator. The deployed default is FPR 6000: 6,000 expected false positives per 100 million
+    benign files, or 60 per million.</p>
 
     <h2>Design</h2>
     <p><strong>No prompt injection.</strong> There is no instruction channel.
@@ -66,7 +66,7 @@ title: "azoth — Open-source AI model for general malware detection"
     <p>Thresholds were fit on a 17.5-million-row partition of the labeled
     corpus. Published numbers come from a locked 2.2-million-row test
     partition, disjoint from training and calibration. Per-filetype PR AUC,
-    ROC AUC, F1, and recall at L25 are on
+    ROC AUC, F1, and recall at the deployed default are on
     <a href="https://github.com/atomdrift-project/azoth">GitHub</a>,
     next to the weights, pipeline, and harness.</p>
 

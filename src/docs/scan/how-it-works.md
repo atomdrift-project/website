@@ -16,14 +16,17 @@ Atomdrift Scan combines local static analysis with a routed ONNX model:
 
 ## False-positive levels
 
-`-l N` means an expected `N` hostile false positives per 100 million benign
-files. Lower levels are quieter; higher levels are more sensitive. When `-l` is
-omitted, the installed model bundle supplies the default, currently L25.
+`--fpr N` sets an exact budget: an expected `N` hostile false positives per 100
+million benign files, from 0 to 32767. Lower budgets are quieter; higher ones
+are more sensitive. The presets `-0` through `-9` are relative to the installed
+model's recommended budget: `-5` is that budget, and each step halves or doubles
+it. With neither, Scan uses the recommendation, currently 6000.
 
 ```bash
-atomscan -l 0 ./release       # quietest operating point
-atomscan ./release            # bundle default
-atomscan -l 5000 ./release    # more sensitive and noisier
+atomscan --fpr 0 ./release    # the model's strictest cut
+atomscan -3 ./release         # a quarter of the recommended budget
+atomscan ./release            # the recommended budget (-5)
+atomscan -7 ./release         # four times the budget: more sensitive and noisier
 ```
 
 ## Reproducibility
