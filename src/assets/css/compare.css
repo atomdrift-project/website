@@ -16,6 +16,8 @@
   display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 20px;
 }
 .scoreboard-toolbar { margin: 14px 0 10px; align-items: center; }
+.scoreboard .scoreboard-subhead { margin-top: clamp(28px, 4vw, 40px); }
+.scoreboard .scoreboard-description { margin: 8px 0 0; font-size: 14px; color: var(--iron); max-width: 72ch; }
 .scoreboard .scoreboard-intro { margin: 8px 0 0; font-size: 14px; color: var(--iron); max-width: 72ch; }
 .scoreboard .scoreboard-intro p { margin: 0; }
 .scoreboard .scoreboard-intro ul { margin: 8px 0 0; padding-inline-start: 18px; }
@@ -41,7 +43,6 @@
 .scoreboard .suspicious { background: var(--suspicious); }
 .scoreboard .error { margin-inline-start: auto; background: var(--scan-error); }
 .scoreboard .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--iron); font-size: 12px; margin-top: 10px; }
-.scoreboard .sampling-summary { margin: 10px 0 0; color: var(--iron); font-size: 13px; line-height: 1.5; text-wrap: pretty; }
 .scoreboard .legend span { display: inline-flex; gap: 5px; align-items: center; }
 .scoreboard .legend i { width: 9px; height: 9px; border-radius: 1px; }
 .scoreboard .trend-legend i { width: 15px; height: 3px; border-radius: 0; }

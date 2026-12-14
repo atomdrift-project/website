@@ -60,36 +60,25 @@ const formatLabels = {
   tar: "tarballs", "tar.gz": "tarballs", tgz: "tarballs", "tar.xz": "tarballs",
   "tar.bz2": "tarballs", "tar.zst": "tarballs",
   rar: "RAR archives", "7z": "7z archives", iso: "ISO images",
-  gz: "compressed files", xz: "compressed files", bz2: "compressed files",
-  zst: "compressed files", lz: "compressed files", lzma: "compressed files",
 };
 
-const formatMinShare = 0.01;
-
-// formatMakeup summarises the human-named malware sample formats in
-// battle.samples as a frequency-ordered prose list of formats with >=1% share,
-// plus how many other recognized formats appeared.
-function formatMakeup(samples) {
+// formatMakeup summarises the human-named sample formats, malware and benign
+// alike, in battle.samples: how many distinct formats appeared, and the most
+// frequent ones as a prose list.
+function formatMakeup(samples, top = 5) {
   const counts = new Map();
-  let badTotal = 0;
   for (const sample of samples || []) {
-    if (sample.label !== "bad") continue;
-    badTotal++;
     const raw = (sample.cohort_class || sample.filetype || "").toLowerCase().trim();
     const label = formatLabels[raw];
-    if (!label) continue;
-    counts.set(label, (counts.get(label) || 0) + 1);
+    if (label) counts.set(label, (counts.get(label) || 0) + 1);
   }
   const ranked = [...counts.entries()]
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const major = badTotal > 0
-    ? ranked.filter(([, count]) => count / badTotal >= formatMinShare).map(([name]) => name)
-    : [];
-  const other = ranked.length - major.length;
-  const parts = other > 0 ? [...major, `${other} more`] : major;
-  return parts.length
-    ? new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(parts)
-    : "";
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([name]) => name);
+  return {
+    count: ranked.length,
+    top: new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(ranked.slice(0, top)),
+  };
 }
 
 // API latency, from hand-run measurements in latency.json: one horizontal bar
@@ -177,7 +166,6 @@ module.exports = function () {
   return {
     all, ecosystems, days, historyDays,
     dateRange: period.formatRange(dateFrom, end),
-    meanAge: battle.malware_age?.mean_hours,
     formats: formatMakeup(battle.samples),
     latency: apiLatency(latency, labels),
     chart: { labels: chartLabels, runs: recent, sensitivity, start: historyStart, end: historyEnd },

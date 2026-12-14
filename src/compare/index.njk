@@ -44,6 +44,8 @@ description: Detection and false positives for Atomdrift and other scanners on t
     </div>
   </div>
 
+  <h2 class="scoreboard-subhead">Competitive Analysis</h2>
+  <p class="scoreboard-description">Twice a day we poll every feed we can for the latest malware samples, as well as benign feeds, and scan them against every provider we have access to.{% if scoreboard.formats.count %} Samples span {{ scoreboard.formats.count }} different file types, including {{ scoreboard.formats.top }}.{% endif %}</p>
   <div class="scoreboard-toolbar">
     <p class="benchmark-period">{{ scoreboard.dateRange }}</p>
     {% if scoreboard.ecosystems | length %}
@@ -69,11 +71,6 @@ description: Detection and false positives for Atomdrift and other scanners on t
   <div class="legend" role="group" aria-label="Malware verdicts">
     <span><i class="hostile"></i>Hostile</span><span><i class="suspicious"></i>Suspicious</span><span><i class="error"></i>Error</span>
   </div>
-  {% if scoreboard.meanAge != null or scoreboard.formats %}
-  <p class="sampling-summary">
-    {%- if scoreboard.formats -%}Samples span {{ scoreboard.formats }}{%- if scoreboard.meanAge != null %}, with an average sample age of {{ scoreboard.meanAge | pct1 }}h{%- endif -%}.{%- else -%}Average sample age: {{ scoreboard.meanAge | pct1 }}h.{%- endif -%}
-  </p>
-  {% endif %}
 
   {% if scoreboard.chart.sensitivity.ascan | length and scoreboard.chart.sensitivity.virustotal | length %}
   <section class="comparison-section" aria-labelledby="compare-sensitivity">
