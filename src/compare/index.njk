@@ -31,11 +31,11 @@ description: Detection and false positives for Atomdrift and other scanners on t
 
 <div class="main-full scoreboard" id="compare-scoreboard">
   <div class="scoreboard-header">
-    <h1>Zero-day detection</h1>
+    <h1>Zero-Day Detection</h1>
     <div class="scoreboard-intro">
       <p>Tuned to detect zero-day malware attacks in the supply chain, Atomdrift is radically different from anything else available, commercial or otherwise:</p>
       <ul>
-        <li><strong>Gap-free analysis:</strong> Capable of <a href="/scan/how-it-works/">detecting malware locally</a>, even before we do upstream. No more waiting for vendor scanning pipelines.</li>
+        <li><strong>Gap-free analysis:</strong> Capable of <a href="/scan/how-it-works/">detecting malware locally</a>, before anyone else. No more waiting for vendor scanning pipelines.</li>
         <li><strong>Supports the modern software supply chain:</strong> From AppleScript to C to ELF to npm to PNG. Most vendors analyze either source or binaries; <a href="https://github.com/atomdrift-project/cleave/blob/main/FILE_FORMATS.md">we do everything</a>.</li>
         <li><strong>Zero telemetry, offline-capable:</strong> We’ll check SHA256 hashes and PURLs against threat feeds for faster analysis, but <a href="https://github.com/atomdrift-project/scan/blob/main/docs/privacy.md">that’s it</a>.</li>
         <li><strong>Open-source, cross-platform:</strong> <a href="https://install.atomdrift.org/">Runs on Windows, macOS, Linux, FreeBSD, illumos, whatever</a>. Hell, it’ll even run on your router or mainframe.</li>
@@ -44,38 +44,40 @@ description: Detection and false positives for Atomdrift and other scanners on t
     </div>
   </div>
 
-  <h2 class="scoreboard-subhead">Competitive Analysis</h2>
-  <p class="scoreboard-description">Twice a day we poll every feed we can for the latest malware samples, as well as benign feeds, and scan them against every provider we have access to.{% if scoreboard.formats.count %} Samples span {{ scoreboard.formats.count }} different file types, including {{ scoreboard.formats.top }}.{% endif %}</p>
-  <div class="scoreboard-toolbar">
-    <p class="benchmark-period">{{ scoreboard.dateRange }}</p>
-    {% if scoreboard.ecosystems | length %}
-    <label for="compare-ecosystem">Ecosystem
-      <select id="compare-ecosystem">
-        <option value="all">All ecosystems</option>
-        {% for ecosystem in scoreboard.ecosystems %}<option value="{{ loop.index }}">{{ ecosystem.name }}</option>{% endfor %}
-      </select>
-    </label>
-    {% endif %}
-  </div>
+  <section class="comparison-section" aria-labelledby="compare-competitive">
+    <h2 id="compare-competitive">Competitive Analysis</h2>
+    <p class="lede">Twice a day we poll every feed we can for the latest malware samples, as well as benign feeds, and scan them against every provider we have access to.{% if scoreboard.formats.count %} Samples span {{ scoreboard.formats.count }} different file types, including {{ scoreboard.formats.top }}.{% endif %}</p>
+    <div class="scoreboard-toolbar">
+      <p>{{ scoreboard.dateRange }}</p>
+      {% if scoreboard.ecosystems | length %}
+      <label for="compare-ecosystem">Ecosystem
+        <select id="compare-ecosystem">
+          <option value="all">All ecosystems</option>
+          {% for ecosystem in scoreboard.ecosystems %}<option value="{{ loop.index }}">{{ ecosystem.name }}</option>{% endfor %}
+        </select>
+      </label>
+      {% endif %}
+    </div>
 
-  <table class="scores" aria-label="Scanner benchmark">
-    <thead><tr><th scope="col">Engine</th><th scope="col">Malware detected</th><th scope="col">False positives</th></tr></thead>
-    <tbody>{{ rows(scoreboard.all) }}</tbody>
-  </table>
-  {% if scoreboard.ecosystems | length %}
-    <template data-cohort="all"><table><tbody>{{ rows(scoreboard.all) }}</tbody></table></template>
-    {% for ecosystem in scoreboard.ecosystems %}
-      <template data-cohort="{{ loop.index }}"><table><tbody>{{ rows(ecosystem) }}</tbody></table></template>
-    {% endfor %}
-  {% endif %}
-  <div class="legend" role="group" aria-label="Malware verdicts">
-    <span><i class="hostile"></i>Hostile</span><span><i class="suspicious"></i>Suspicious</span><span><i class="error"></i>Error</span>
-  </div>
+    <table class="scores" aria-label="Scanner benchmark">
+      <thead><tr><th scope="col">Engine</th><th scope="col">Malware detected</th><th scope="col">False positives</th></tr></thead>
+      <tbody>{{ rows(scoreboard.all) }}</tbody>
+    </table>
+    {% if scoreboard.ecosystems | length %}
+      <template data-cohort="all"><table><tbody>{{ rows(scoreboard.all) }}</tbody></table></template>
+      {% for ecosystem in scoreboard.ecosystems %}
+        <template data-cohort="{{ loop.index }}"><table><tbody>{{ rows(ecosystem) }}</tbody></table></template>
+      {% endfor %}
+    {% endif %}
+    <div class="legend" role="group" aria-label="Malware verdicts">
+      <span><i class="hostile"></i>Hostile</span><span><i class="suspicious"></i>Suspicious</span><span><i class="error"></i>Error</span>
+    </div>
+  </section>
 
   {% if scoreboard.chart.sensitivity.ascan | length and scoreboard.chart.sensitivity.virustotal | length %}
   <section class="comparison-section" aria-labelledby="compare-sensitivity">
     <h2 id="compare-sensitivity">Tunable Sensitivity: Detection vs False-Positive Rates</h2>
-    <p id="sensitivity-explanation">Use Atomdrift’s <code>-l N</code> flag to target <code>N</code> hostile false positives per 100 million benign samples.</p>
+    <p class="lede" id="sensitivity-explanation">Unlike most malware scanners, Atomdrift allows you to <a href="/scan/how-it-works/">tune sensitivity</a> to your use case using either gzip-style levels (<code>-0</code> through <code>-9</code>) or by defining an acceptable false-positive rate (<code>--fpr</code>). This models how each level impacts this week’s test pool.</p>
     <div class="sensitivity-controls">
       {% for key, name in scoreboard.chart.labels %}{% if key == 'ascan' or key == 'virustotal' %}
       <div class="sensitivity-control {{ key }}" data-engine="{{ key }}">
@@ -92,7 +94,7 @@ description: Detection and false positives for Atomdrift and other scanners on t
 
   {% if scoreboard.latency | length %}
   <section class="comparison-section" aria-labelledby="compare-latency">
-    <h2 id="compare-latency">API latency (P90)</h2>
+    <h2 id="compare-latency">API Latency (P90)</h2>
     <div class="latency-charts">
     {% for chart in scoreboard.latency %}
       <table class="scores latency" aria-labelledby="latency-{{ chart.call }}">
@@ -118,8 +120,8 @@ description: Detection and false positives for Atomdrift and other scanners on t
 
   {% if (scoreboard.chart.runs | length) > 1 %}
   <details class="comparison-section run-history" open>
-    <summary><h2>Detection rate history</h2></summary>
-    <div class="section-heading">
+    <summary><h2>Detection Rate History</h2></summary>
+    <div class="scoreboard-toolbar">
       <p>Malware detected · all ecosystems · last {{ scoreboard.historyDays }} days</p>
       <label for="compare-peer">Compare with
         <select id="compare-peer">

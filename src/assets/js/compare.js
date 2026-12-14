@@ -132,7 +132,8 @@
       endpoints: control.querySelectorAll(".sensitivity-ends span"),
     }));
     function setting(key, name) {
-      return key === "ascan" ? name : name.slice(1) + (name === "n≥1" ? " engine" : " engines");
+      // Atomdrift levels are stored as L0–L9; show the CLI flag (-0 to -9) the page tells readers to use.
+      return key === "ascan" ? name.replace(/^L/, "-") : name.slice(1) + (name === "n≥1" ? " engine" : " engines");
     }
     const selected = (engine) => engine.points[Number(engine.range.value)];
     function readout(engine) {

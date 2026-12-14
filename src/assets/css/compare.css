@@ -12,18 +12,17 @@
 .scoreboard h1, .scoreboard h2 { font-family: Oxanium, sans-serif; font-weight: 700; line-height: 1.2; margin: 0; }
 .scoreboard h1 { font-size: clamp(32px, 5vw, 44px); letter-spacing: -.03em; }
 .scoreboard h2 { font-size: clamp(20px, 3vw, 26px); letter-spacing: -.02em; }
-.scoreboard-toolbar, .scoreboard .section-heading {
-  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 20px;
+/* Every section: heading, optional lede 8px below, first content block 16px below that. */
+.scoreboard :is(.scoreboard-intro, .lede) { margin: 8px 0 0; font-size: 14px; color: var(--iron); text-wrap: pretty; }
+.scoreboard .scoreboard-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px;
+  margin: 16px 0 10px;
 }
-.scoreboard-toolbar { margin: 14px 0 10px; align-items: center; }
-.scoreboard .scoreboard-subhead { margin-top: clamp(28px, 4vw, 40px); }
-.scoreboard .scoreboard-description { margin: 8px 0 0; font-size: 14px; color: var(--iron); max-width: 72ch; }
-.scoreboard .scoreboard-intro { margin: 8px 0 0; font-size: 14px; color: var(--iron); max-width: 72ch; }
 .scoreboard .scoreboard-intro p { margin: 0; }
 .scoreboard .scoreboard-intro ul { margin: 8px 0 0; padding-inline-start: 18px; }
 .scoreboard .scoreboard-intro li + li { margin-top: 4px; }
 .scoreboard .scoreboard-intro strong { color: var(--carbon); font-weight: 600; }
-.scoreboard :is(.benchmark-period, .section-heading p) { color: var(--iron); font-size: 13px; margin: 0; }
+.scoreboard .scoreboard-toolbar p { color: var(--iron); font-size: 13px; margin: 0; }
 .scoreboard label { font-size: 13px; color: var(--iron); }
 .scoreboard select { min-height: 35px; padding: 4px 8px; margin-inline-start: 4px; font: inherit; border: 1px solid #8a8a8a; border-radius: 4px; background: var(--white); color: var(--carbon); }
 .scoreboard .scores { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -49,12 +48,10 @@
 .scoreboard .trend-legend :is(.ascan, .ascan-zero-day) { background: var(--series); }
 .scoreboard .trend-legend .peer { border-top: 2px dashed var(--peer); }
 .scoreboard .comparison-section { margin-top: clamp(40px, 6vw, 64px); }
-.scoreboard .run-history { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.scoreboard .run-history > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; list-style: none; cursor: pointer; }
+.scoreboard .run-history > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none; cursor: pointer; }
 .scoreboard .run-history > summary::-webkit-details-marker { display: none; }
 .scoreboard .run-history > summary::after { content: ""; width: 8px; height: 8px; margin-right: 3px; border: solid var(--slate); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
 .scoreboard .run-history[open] > summary::after { transform: rotate(225deg); }
-.scoreboard .run-history .section-heading { align-items: center; }
 .scoreboard :is(.trend-plot, .sensitivity-plot) { display: block; width: 100%; }
 .scoreboard .chart-data { margin: 8px 0 16px; font-size: 13px; color: var(--iron); }
 .scoreboard .chart-data summary { cursor: pointer; }
@@ -84,7 +81,7 @@
 .scoreboard .ascan { --series: var(--own); color: var(--series); }
 .scoreboard .ascan-zero-day { --series: var(--own-zero-day); color: var(--series); }
 .scoreboard :is(.virustotal, .peer) { --series: var(--peer); color: var(--series); }
-.scoreboard .sensitivity-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 22px; align-items: start; }
+.scoreboard .sensitivity-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 16px; align-items: start; }
 .scoreboard .sensitivity-control { display: grid; gap: 3px; }
 .scoreboard .sensitivity-control label { color: inherit; font-size: 14px; font-weight: 700; }
 .scoreboard .sensitivity-control label i { display: inline-block; width: 9px; height: 9px; margin-inline-end: 5px; background: currentColor; }
@@ -92,9 +89,8 @@
 .scoreboard .sensitivity-control output { color: var(--carbon); font: 600 12px/1.4 ui-monospace, monospace; }
 .scoreboard .sensitivity-control input { width: 100%; min-height: 25px; margin: 0; accent-color: var(--series); }
 .scoreboard .sensitivity-ends { display: flex; justify-content: space-between; color: var(--iron); font-size: 11px; }
-.scoreboard #sensitivity-explanation { margin: 8px 0 0; color: var(--iron); font-size: 14px; text-wrap: pretty; }
-.scoreboard #sensitivity-explanation code { white-space: nowrap; }
-.scoreboard .latency-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 22px; }
+.scoreboard .lede code { white-space: nowrap; }
+.scoreboard .latency-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin-top: 16px; }
 .scoreboard .latency caption { text-align: start; font-size: 14px; font-weight: 700; padding-bottom: 4px; }
 .scoreboard .latency tbody th { width: 30%; color: var(--series); }
 .scoreboard .latency :is(th, td):last-child { width: auto; text-align: start; }
