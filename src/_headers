@@ -12,3 +12,10 @@
 /assets/benchmark.json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
+
+# The compare page's own figures (src/compare/scores.11ty.js), rebuilt with it
+# every cycle. atomdrift.com's plans pages read it from the browser, so it
+# needs CORS and the same five-minute caching as the summary above.
+/compare/scores.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
