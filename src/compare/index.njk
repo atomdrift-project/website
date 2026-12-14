@@ -32,7 +32,16 @@ description: Detection and false positives for Atomdrift and other scanners on t
 <div class="main-full scoreboard" id="compare-scoreboard">
   <div class="scoreboard-header">
     <h1>Zero-day detection</h1>
-    <p class="scoreboard-intro">With support for 170+ file formats, Atomdrift is the least terrible 0-day malware detection available.</p>
+    <div class="scoreboard-intro">
+      <p>Tuned to detect zero-day malware attacks in the supply chain, Atomdrift is radically different from anything else available, commercial or otherwise:</p>
+      <ul>
+        <li><strong>Gap-free analysis:</strong> Capable of <a href="/scan/how-it-works/">detecting malware locally</a>, even before we do upstream. No more waiting for vendor scanning pipelines.</li>
+        <li><strong>Supports the modern software supply chain:</strong> From AppleScript to C to ELF to npm to PNG. Most vendors analyze either source or binaries; <a href="https://github.com/atomdrift-project/cleave/blob/main/FILE_FORMATS.md">we do everything</a>.</li>
+        <li><strong>Zero telemetry, offline-capable:</strong> We’ll check SHA256 hashes and PURLs against threat feeds for faster analysis, but <a href="https://github.com/atomdrift-project/scan/blob/main/docs/privacy.md">that’s it</a>.</li>
+        <li><strong>Open-source, cross-platform:</strong> <a href="https://install.atomdrift.org/">Runs on Windows, macOS, Linux, FreeBSD, illumos, whatever</a>. Hell, it’ll even run on your router or mainframe.</li>
+        <li><strong>Don’t want to deal with local analysis?</strong> Atomdrift is also available via an <a href="https://api.atomdrift.org/">open API</a>.</li>
+      </ul>
+    </div>
   </div>
 
   <div class="scoreboard-toolbar">

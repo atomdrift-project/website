@@ -16,7 +16,11 @@
   display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 20px;
 }
 .scoreboard-toolbar { margin: 14px 0 10px; align-items: center; }
-.scoreboard .scoreboard-intro { margin: 8px 0 0; font-size: 14px; color: var(--iron); }
+.scoreboard .scoreboard-intro { margin: 8px 0 0; font-size: 14px; color: var(--iron); max-width: 72ch; }
+.scoreboard .scoreboard-intro p { margin: 0; }
+.scoreboard .scoreboard-intro ul { margin: 8px 0 0; padding-inline-start: 18px; }
+.scoreboard .scoreboard-intro li + li { margin-top: 4px; }
+.scoreboard .scoreboard-intro strong { color: var(--carbon); font-weight: 600; }
 .scoreboard :is(.benchmark-period, .section-heading p) { color: var(--iron); font-size: 13px; margin: 0; }
 .scoreboard label { font-size: 13px; color: var(--iron); }
 .scoreboard select { min-height: 35px; padding: 4px 8px; margin-inline-start: 4px; font: inherit; border: 1px solid #8a8a8a; border-radius: 4px; background: var(--white); color: var(--carbon); }
