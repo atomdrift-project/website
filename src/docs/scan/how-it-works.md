@@ -3,6 +3,7 @@
 title: "How it works"
 nav: "How it works"
 order: 6
+section: "Start here"
 source: "docs/how-it-works.md"
 templateEngineOverride: md
 ---

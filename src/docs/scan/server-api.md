@@ -3,6 +3,7 @@
 title: "Atomdrift Scan Server API"
 nav: "Server API"
 order: 9
+section: "Reference"
 source: "docs/SERVER_API.md"
 templateEngineOverride: md
 ---

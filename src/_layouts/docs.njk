@@ -3,7 +3,7 @@ layout: base.njk
 ---
 
 <div class="main">
-  <div class="content docs-content" data-pagefind-body>
+  <div class="content docs-content{% if source and page.fileSlug == 'docs' %} docs-home{% endif %}" data-pagefind-body>
     {% include "docs-nav.njk" %}
     <h1>{{ title }}</h1>
     {{ content | safe }}
@@ -15,12 +15,17 @@ layout: base.njk
   <aside class="sidebar docs-search" aria-labelledby="{{ 'docs-toc-title' if docsRepos[tool] else 'docs-search-title' }}">
     {%- if docsRepos[tool] %}
     <h3 id="docs-toc-title">Documentation</h3>
-    <nav aria-labelledby="docs-toc-title">
-      <ul class="docs-toc">
-        {%- for p in collections.docs | docsFor(tool) %}
+    <nav class="docs-toc" aria-labelledby="docs-toc-title">
+      {%- for group in collections.docs | docsFor(tool) | docsSections %}
+      {%- if group.title %}
+      <h4>{{ group.title }}</h4>
+      {%- endif %}
+      <ul>
+        {%- for p in group.pages %}
         <li><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.data.nav }}</a></li>
         {%- endfor %}
       </ul>
+      {%- endfor %}
     </nav>
     {%- endif %}
     <h3 id="docs-search-title">Search the docs</h3>

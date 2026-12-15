@@ -3,6 +3,7 @@
 title: "Environment variables"
 nav: "Environment variables"
 order: 10
+section: "Reference"
 source: "docs/env_vars.md"
 templateEngineOverride: md
 ---

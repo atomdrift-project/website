@@ -3,6 +3,7 @@
 title: "Scanning packages and dependencies"
 nav: "Scanning packages and dependencies"
 order: 3
+section: "Start here"
 source: "docs/packages.md"
 templateEngineOverride: md
 ---

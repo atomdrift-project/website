@@ -3,6 +3,7 @@
 title: "Optional LLM support"
 nav: "Optional LLM support"
 order: 1000
+section: "More"
 source: "docs/LLM.md"
 templateEngineOverride: md
 ---

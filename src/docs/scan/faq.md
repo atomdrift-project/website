@@ -3,6 +3,7 @@
 title: "Frequently asked questions"
 nav: "FAQ"
 order: 7
+section: "Start here"
 source: "docs/FAQ.md"
 templateEngineOverride: md
 ---

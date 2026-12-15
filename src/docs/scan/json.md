@@ -3,6 +3,7 @@
 title: "Atomdrift Scan JSON"
 nav: "JSON output"
 order: 8
+section: "Reference"
 source: "docs/JSON.md"
 templateEngineOverride: md
 ---

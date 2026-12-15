@@ -14,6 +14,10 @@
 /scan/integrations   /scan/integration/   301
 /scan/integrations/  /scan/integration/   301
 
+# The Atomdrift Scan user survey. 302: the form behind it may change.
+/survey   https://docs.google.com/forms/d/e/1FAIpQLSeKoahV4QaS3XCl3GxdwiwYt8f4bGKV2ne9A-CoTEXYwRQP7w/viewform?usp=header  302
+/survey/  https://docs.google.com/forms/d/e/1FAIpQLSeKoahV4QaS3XCl3GxdwiwYt8f4bGKV2ne9A-CoTEXYwRQP7w/viewform?usp=header  302
+
 # The 0-day sample dump (~53MB) exceeds Cloudflare Pages' 25MB per-file limit, so
 # it's served from the scan repo. Keep the pretty URL; atomscan follows the 302.
 /demo/samples.zip  https://raw.githubusercontent.com/atomdrift-project/website/main/demo/samples.zip  302

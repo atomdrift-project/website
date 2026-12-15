@@ -3,6 +3,7 @@
 title: "Privacy and network behavior"
 nav: "Privacy and network behavior"
 order: 5
+section: "Start here"
 source: "docs/privacy.md"
 templateEngineOverride: md
 ---

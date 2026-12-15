@@ -3,6 +3,7 @@
 title: "Integrating with Atomdrift Scan"
 nav: "CI and automation"
 order: 4
+section: "Start here"
 source: "docs/INTEGRATION.md"
 templateEngineOverride: md
 ---

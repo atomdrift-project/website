@@ -3,6 +3,7 @@
 title: "Getting started"
 nav: "Getting started"
 order: 1
+section: "Start here"
 source: "docs/getting-started.md"
 templateEngineOverride: md
 ---

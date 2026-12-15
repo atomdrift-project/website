@@ -114,6 +114,19 @@ module.exports = function(eleventyConfig) {
       .sort(function(a, b) { return a.data.order - b.data.order || a.data.nav.localeCompare(b.data.nav); });
   });
 
+  // docsSections groups docsFor's pages into runs that share a section heading,
+  // in order: [{ title, pages }]. The docs home has no section, so it leads.
+  eleventyConfig.addFilter("docsSections", function(pages) {
+    const groups = [];
+    for (const p of pages || []) {
+      const title = p.data.section || "";
+      const last = groups[groups.length - 1];
+      if (last && last.title === title) last.pages.push(p);
+      else groups.push({ title, pages: [p] });
+    }
+    return groups;
+  });
+
   eleventyConfig.addFilter("dateDisplay", function(date) {
     if (!date) return "";
     const d = new Date(date);
