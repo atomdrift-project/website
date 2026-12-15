@@ -18,6 +18,21 @@ tool: scan
     Hand it a path, a PURL, a URL, or a process. It decomposes what it finds,
     scores it, and exits with a status code your CI can act on.
     <em>(Scan was previously released as litmus.)</em></p>
+
+    <nav class="doc-paths" aria-label="Scan documentation">
+      <a href="/scan/getting-started/" class="primary">
+        <strong>Get started <span aria-hidden="true">&rarr;</span></strong>
+        <span>Install, run a first scan, see a detection.</span>
+      </a>
+      <a href="/scan/integration/#ci-recipes">
+        <strong>Add it to CI <span aria-hidden="true">&rarr;</span></strong>
+        <span>GitHub Actions and GitLab recipes that gate on the exit code.</span>
+      </a>
+      <a href="/scan/docs/">
+        <strong>All documentation <span aria-hidden="true">&rarr;</span></strong>
+        <span>Results, sensitivity, JSON output, server API, privacy.</span>
+      </a>
+    </nav>
     <p>Nothing leaves your machine. <a href="/cleave/">cleave</a> extracts
     what each file can do and <a href="/azoth/">azoth</a> scores those
     capabilities on your CPU. No cloud scanner, no API key, no GPU, no telemetry. The models
@@ -96,6 +111,7 @@ $ atomscan url https://example.com/download</pre>
 
     <h3>Links</h3>
     <ul>
+      <li><a href="/scan/docs/">Documentation</a></li>
       <li><a href="https://github.com/atomdrift-project/scan">Source code</a></li>
       <li><a href="https://github.com/atomdrift-project/scan/releases">Releases</a></li>
       <li><a href="https://github.com/atomdrift-project/scan/issues">Bug tracker</a></li>

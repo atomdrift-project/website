@@ -1111,6 +1111,49 @@ code, .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 0.92em; }
 }
 
 /* ========== DOCS ========== */
+/* Doc entry points on a project page: three cards, the first the main path. */
+.doc-paths {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 24px 0 28px;
+}
+.doc-paths a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--iron);
+  font-size: 14px;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.doc-paths a strong {
+  color: var(--carbon);
+  font-size: 15px;
+  font-weight: 600;
+}
+.doc-paths a strong span { display: inline-block; transition: transform 0.2s; }
+.doc-paths a:hover { border-color: var(--atomdrift-blue); }
+.doc-paths a:hover strong span { transform: translateX(3px); }
+.doc-paths a.primary {
+  background: var(--carbon);
+  border-color: var(--carbon);
+  color: #d4d4d8;
+}
+.doc-paths a.primary strong { color: var(--white); }
+.doc-paths a.primary:hover { background: var(--graphite); border-color: var(--graphite); }
+.doc-paths a:focus-visible { outline: 2px solid var(--atomdrift-blue); outline-offset: 2px; }
+@media (max-width: 700px) {
+  .doc-paths { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .doc-paths a, .doc-paths a strong span { transition: none; }
+}
+
 .docs-nav {
   display: flex;
   flex-wrap: wrap;
