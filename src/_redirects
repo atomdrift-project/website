@@ -10,6 +10,10 @@
 /discoveries/           /news/      301
 /discoveries/feed.xml   /feed.xml   301
 
+# Scan's docs come from its repo since 2026-12-14; INTEGRATION.md is /scan/integration/.
+/scan/integrations   /scan/integration/   301
+/scan/integrations/  /scan/integration/   301
+
 # The 0-day sample dump (~53MB) exceeds Cloudflare Pages' 25MB per-file limit, so
 # it's served from the scan repo. Keep the pretty URL; atomscan follows the 302.
 /demo/samples.zip  https://raw.githubusercontent.com/atomdrift-project/website/main/demo/samples.zip  302

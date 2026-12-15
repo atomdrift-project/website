@@ -7,9 +7,22 @@ layout: base.njk
     {% include "docs-nav.njk" %}
     <h1>{{ title }}</h1>
     {{ content | safe }}
+    {%- if editURL %}
+    <p class="docs-edit"><a href="{{ editURL }}">Edit this page on GitHub</a></p>
+    {%- endif %}
   </div>
 
-  <aside class="sidebar docs-search" aria-labelledby="docs-search-title">
+  <aside class="sidebar docs-search" aria-labelledby="{{ 'docs-toc-title' if docsRepos[tool] else 'docs-search-title' }}">
+    {%- if docsRepos[tool] %}
+    <h3 id="docs-toc-title">Documentation</h3>
+    <nav aria-labelledby="docs-toc-title">
+      <ul class="docs-toc">
+        {%- for p in collections.docs | docsFor(tool) %}
+        <li><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.data.nav }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    {%- endif %}
     <h3 id="docs-search-title">Search the docs</h3>
     <div id="docs-search"></div>
     <p id="docs-search-status" class="visually-hidden" role="status"></p>

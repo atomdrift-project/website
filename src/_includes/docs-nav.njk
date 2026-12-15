@@ -1,5 +1,13 @@
 {#- Per-tool documentation strip. Expects `tool` in context (set in front
-    matter on overview pages, computed for Markdown docs pages). -#}
+    matter on overview pages, computed for Markdown docs pages). A tool whose
+    docs come from its repo has too many pages for a strip: it gets Overview and
+    Documentation here, and the full list in the docs sidebar. -#}
+{%- if docsRepos[tool] -%}
+{%- set _pages = [
+  { slug: "", label: "Overview" },
+  { slug: "docs/", label: "Documentation" }
+] -%}
+{%- else -%}
 {%- set _pages = [
   { slug: "", label: "Overview" },
   { slug: "getting-started/", label: "Getting started" },
@@ -7,9 +15,11 @@
   { slug: "integrations/", label: "Integrations" },
   { slug: "faq/", label: "FAQ" }
 ] -%}
+{%- endif -%}
 <nav class="docs-nav" aria-label="{{ tool }} documentation">
   {%- for p in _pages %}
   {%- set _url = "/" + tool + "/" + p.slug %}
-  <a href="{{ _url }}"{% if page.url == _url %} class="active" aria-current="page"{% endif %}>{{ p.label }}</a>
+  {%- set _here = page.url == _url %}
+  <a href="{{ _url }}"{% if _here or (p.slug and source) %} class="active"{% endif %}{% if _here %} aria-current="page"{% endif %}>{{ p.label }}</a>
   {%- endfor %}
 </nav>

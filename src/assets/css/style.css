@@ -1186,6 +1186,12 @@ pre[class*="language-"] code { background: none; padding: 0; }
 /* Mermaid diagrams */
 .mermaid { display: flex; justify-content: center; margin: 1.5em 0; }
 
+/* Docs sidebar page list, for tools whose docs come from their repo */
+.docs-toc { margin-bottom: 24px; }
+.docs-toc a { color: var(--graphite); }
+.docs-toc a[aria-current="page"] { color: var(--carbon); font-weight: 600; }
+.docs-edit { margin-top: 32px; font-size: 14px; }
+
 /* Docs search (Pagefind UI) */
 .docs-search #docs-search {
   --pagefind-ui-primary: var(--atomdrift-blue);

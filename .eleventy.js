@@ -1,6 +1,36 @@
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
 const markdownItAnchor = require("markdown-it-anchor");
 const markdownItContainer = require("markdown-it-container");
+const fs = require("node:fs");
+const path = require("node:path");
+const docs = require("./scripts/docs.js");
+
+// githubSlug makes a heading's anchor the way GitHub does, so an anchor written
+// against a project's docs on GitHub (faq.md#is-it-free) works here too.
+function githubSlug(s) {
+  return String(s).trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, "").replace(/\s/g, "-");
+}
+
+// docHref rewrites a relative link in a page synced from a project's docs/ (see
+// scripts/docs.js). The documents link each other by file name so the links work
+// on GitHub; here faq.md#x becomes /scan/faq/#x, and anything else relative
+// (../README.md, design/notes.md) goes to the file on GitHub. Null leaves the
+// link alone.
+function docHref(inputPath, href) {
+  const m = /^\.\/src\/docs\/([^/]+)\/[^/]+\.md$/.exec(inputPath || "");
+  if (!m || !docs.repos[m[1]] || !href || /^([a-z][a-z0-9+.-]*:|\/|#)/i.test(href)) return null;
+  const tool = m[1];
+  const i = href.indexOf("#");
+  const file = i < 0 ? href : href.slice(0, i);
+  const hash = i < 0 ? "" : href.slice(i);
+  if (/^[\w.-]+\.md$/i.test(file)) {
+    const slug = docs.docSlug(file);
+    if (fs.existsSync(path.join(__dirname, "src", "docs", tool, `${slug}.md`))) return `/${tool}/${slug}/${hash}`;
+    console.warn(`docs: ${inputPath} links to ${href}, which is not a page here; linking to GitHub`);
+  }
+  const target = path.posix.normalize(`docs/${file}`);
+  return target.startsWith("../") ? null : docs.blobURL(tool, target) + hash;
+}
 
 // Render a named admonition (::: note … :::) as a titled callout box. The block
 // info string may carry a custom title, e.g. `::: warning Heads up`.
@@ -34,6 +64,7 @@ module.exports = function(eleventyConfig) {
     md.use(markdownItAnchor, {
       permalink: markdownItAnchor.permalink.headerLink({ safariReaderFix: true }),
       level: [2, 3, 4],
+      slugify: githubSlug,
     });
     md.use(...admonition("note", "Note"));
     md.use(...admonition("tip", "Tip"));
@@ -48,6 +79,14 @@ module.exports = function(eleventyConfig) {
         return `<pre class="mermaid">${tokens[idx].content}</pre>`;
       }
       return defaultFence(tokens, idx, options, env, self);
+    };
+
+    const defaultLinkOpen = md.renderer.rules.link_open ||
+      ((tokens, idx, options, env, self) => self.renderToken(tokens, idx, options));
+    md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+      const href = docHref(env && env.page && env.page.inputPath, tokens[idx].attrGet("href"));
+      if (href) tokens[idx].attrSet("href", href);
+      return defaultLinkOpen(tokens, idx, options, env, self);
     };
 
     // Wide tables scroll in their own region instead of widening the page.
@@ -66,6 +105,13 @@ module.exports = function(eleventyConfig) {
     return api.getFilteredByTag("news")
       .concat(api.getFilteredByTag("discoveries"))
       .sort(function(a, b) { return b.date - a.date; });
+  });
+
+  // A tool's synced docs pages, in the order its docs README lists them.
+  eleventyConfig.addFilter("docsFor", function(pages, tool) {
+    return (pages || [])
+      .filter(function(p) { return p.data.tool === tool && p.data.nav; })
+      .sort(function(a, b) { return a.data.order - b.data.order || a.data.nav.localeCompare(b.data.nav); });
   });
 
   eleventyConfig.addFilter("dateDisplay", function(date) {

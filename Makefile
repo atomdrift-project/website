@@ -1,4 +1,4 @@
-.PHONY: run build clean install deploy deploy-cf
+.PHONY: run build clean install deploy deploy-cf docs
 
 install:
 	npm install
@@ -14,9 +14,14 @@ build: node_modules
 clean:
 	rm -rf _site node_modules package-lock.json
 
+# Copy each project's committed docs/ into src/docs/<tool>/ (scripts/docs.js).
+docs:
+	node scripts/docs.js
+
 deploy: deploy-cf
 
-deploy-cf: build
+deploy-cf: docs
+	$(MAKE) build
 	npx wrangler pages deploy _site --project-name atomdrift
 
 node_modules: package.json
