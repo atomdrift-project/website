@@ -168,7 +168,7 @@ For commercial support, see [Support](https://atomdrift.org/support/).
 
 ### How do I report a security vulnerability?
 
-See [SECURITY.md](../SECURITY.md). TL;DR: open an issue.
+See [SECURITY.md](../.github/SECURITY.md). TL;DR: open an issue.
 
 ### Where are the rules?!?!?!
 
@@ -176,5 +176,5 @@ In the [traits](https://github.com/atomdrift-project/traits) repository.
 
 ### How do I contribute?
 
-Contributions are welcome; [CONTRIBUTING.md](../CONTRIBUTING.md) covers the
+Contributions are welcome; [CONTRIBUTING.md](../.github/CONTRIBUTING.md) covers the
 toolchain, `make lint`, and `make test`.
