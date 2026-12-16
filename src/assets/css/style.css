@@ -412,26 +412,123 @@ code, .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 0.92em; }
 }
 
 /* ========== PROJECT LIST ========== */
-.projects-page h2 {
-  margin-top: 28px;
+.projects-page .proj-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'SF Mono', Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--graphite);
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+.projects-page h1 + .proj-eyebrow {
+  margin-top: 20px;
+}
+
+.projects-page .proj-eyebrow::before {
+  content: "";
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  background: var(--toxic-muted);
+}
+
+.projects-page .proj-eyebrow.tier-users::before { background: var(--toxic-muted); }
+.projects-page .proj-eyebrow.tier-sec::before { background: #378ADD; }
+.projects-page .proj-eyebrow.tier-fringe::before { background: #1D9E75; }
+.projects-page .proj-eyebrow.tier-incubating::before { background: #EF9F27; }
+
+.projects-page .proj-eyebrow::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* Flagship 3-up end-user cards */
+.content .proj-cards {
+  list-style: none;
+  margin-left: 0;
+  margin-bottom: 10px;
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.proj-card {
+  display: flex;
+  flex-direction: column;
   margin-bottom: 0;
-  border-bottom: 1px solid var(--graphite);
-  padding-bottom: 6px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.projects-page h1 + h2 {
-  margin-top: 18px;
+.proj-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent, var(--border));
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
 }
 
+.proj-card-spectrum {
+  display: flex;
+  height: 4px;
+  width: 100%;
+}
+
+.proj-card-spectrum i {
+  flex: 1;
+  display: block;
+}
+
+.proj-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px 18px 15px;
+}
+
+.proj-card .proj-name {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.proj-card .proj-desc {
+  flex: 1;
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin: 8px 0 14px;
+  max-width: none;
+  color: var(--graphite);
+}
+
+@media (max-width: 740px) {
+  .content .proj-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Ruled rows for secondary tiers */
 .content .proj-list {
   list-style: none;
   margin-left: 0;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   max-width: none;
 }
 
 .proj-list li {
-  padding: 13px 12px;
+  padding: 12px 12px;
   margin-bottom: 0;
   border-bottom: 1px solid var(--border);
   transition: background 0.15s, box-shadow 0.15s;
@@ -439,7 +536,7 @@ code, .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 0.92em; }
 
 .proj-list li:hover {
   background: var(--cream);
-  box-shadow: inset 3px 0 0 0 var(--toxic);
+  box-shadow: inset 3px 0 0 0 var(--accent, var(--toxic));
 }
 
 .proj-head {
@@ -448,6 +545,31 @@ code, .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 0.92em; }
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
+}
+
+.proj-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.proj-spectrum {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5px;
+  transform: translateY(-1px);
+}
+
+.proj-spectrum i {
+  display: block;
+  width: 11px;
+  height: 3px;
+  border-radius: 1.5px;
+}
+
+.proj-spectrum i.gap {
+  width: 3px;
+  background: transparent;
 }
 
 .proj-name {
@@ -842,20 +964,21 @@ code, .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 0.92em; }
 
 /* Single post */
 .post-header {
-  margin-bottom: 24px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
 }
 
 .post-header h1 {
   font-family: 'Oxanium', sans-serif;
   font-size: 26px;
   font-weight: 700;
-  margin-bottom: 6px;
+  line-height: 1.25;
+  margin-bottom: 4px;
 }
 
 .post-header .post-meta {
+  display: block;
   font-size: 13px;
+  line-height: 1.3;
   color: var(--iron);
   font-family: 'SF Mono', Consolas, monospace;
 }
