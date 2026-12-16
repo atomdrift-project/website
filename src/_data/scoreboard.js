@@ -163,8 +163,18 @@ module.exports = function () {
   const dateOptions = { month: "short", day: "numeric", timeZone: "UTC" };
   const period = new Intl.DateTimeFormat("en-US", { ...dateOptions, year: "numeric" });
   const dateFrom = battle.window?.from ? Date.parse(battle.window.from) : end;
+  const byKey = Object.fromEntries(all.rows.map((row) => [row.key, row]));
+  const primary = byKey["ascan-zero-day"] || byKey.ascan;
+  const primaryDetected = primary ? primary.hostile + primary.suspicious : null;
+  const vtDetected = byKey.virustotal ? byKey.virustotal.hostile + byKey.virustotal.suspicious : null;
+  const headline = {
+    detected: primaryDetected != null ? Math.round(primaryDetected) : null,
+    moreThanVirusTotal: primaryDetected != null && vtDetected > 0 && primaryDetected > vtDetected
+      ? Math.round(100 * (primaryDetected - vtDetected) / vtDetected)
+      : null,
+  };
   return {
-    all, ecosystems, days, historyDays,
+    all, ecosystems, days, historyDays, headline,
     dateRange: period.formatRange(dateFrom, end),
     formats: formatMakeup(battle.samples),
     latency: apiLatency(latency, labels),

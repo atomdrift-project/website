@@ -7,15 +7,12 @@ title: Deadly accurate open-source malware detection
   <div class="content">
 
     <h1 class="visually-hidden">Atomdrift</h1>
-    <h2>About</h2>
-    <p>
-Atomdrift is building the next generation of open-source malware and supply-chain attack
-detection tools. Our mission is to build offline, local-first tools that detect even
-subtle supply-chain attacks such as the <a href="https://en.wikipedia.org/wiki/XZ_Utils_backdoor">XZ Utils backdoor</a>.
-</p>
+    <h2>Malware detection built different</h2>
+    <p>Atomdrift is the next generation of open-source malware detection.</p>
 
-<p><a href="/scan">Atomdrift Scan</a> detects more zero-day malware than any scanner we benchmark, open-source or commercial: <a href="/compare/">see Compare</a>.
-Everything is <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>, built to integrate into any pipeline or product, and supports any platform you need to secure, from MacBooks to Windows PCs to IBM mainframes.</p>
+    <p>Inspired by supply-chain attacks such as the <a href="https://en.wikipedia.org/wiki/XZ_Utils_backdoor">XZ Utils backdoor</a>, we're on a <a href="/mission/">mission</a> to provide the open-source community with reliable detection for the most subtle attacks, no matter the source language or destination file format. Everything is <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> and airgap compatible.</p>
+
+    <p>Powered by modern technologies such as blended ML ensembles and self-reinforced learning loops, <a href="/scan/">Atomdrift Scan</a> detects {% if scoreboard.headline.detected != null %}<a href="/compare/">{{ scoreboard.headline.detected }}% of zero-day malware{% if scoreboard.headline.moreThanVirusTotal %} ({{ scoreboard.headline.moreThanVirusTotal }}% more than VirusTotal){% endif %}</a>{% else %}<a href="/compare/">more zero-day malware than VirusTotal</a>{% endif %}, but is still slim enough to run on a Raspberry Pi.</p>
 
     <h2>News <a href="/feed.xml" class="rss-link"><span class="visually-hidden">RSS feed</span><svg class="rss-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg></a></h2>
     <ul class="news-list">
