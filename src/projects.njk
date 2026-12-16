@@ -4,58 +4,149 @@ title: Projects
 ---
 
 <div class="main-full">
-  <div class="content">
+  <div class="content projects-page">
 
-    <h1 class="h2">Projects</h1>
+    <h1>Projects</h1>
 
+    <h2>For end-users</h2>
     <ul class="proj-list">
       <li>
-        <span class="proj-name"><a href="/scan/">scan</a></span>
-        <span class="badge badge-stable">stable</span>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/scan/">scan</a></span>
+          <div class="proj-links">
+            <a href="/scan/">Details</a>
+            <a href="https://github.com/atomdrift-project/scan">Source</a>
+            <a href="https://github.com/atomdrift-project/scan/issues">Issues</a>
+          </div>
+        </div>
         <div class="proj-desc">ClamAV-style local scanner for AI-powered malware detection, focused on zero-day supply-chain attacks</div>
-        <div class="proj-links">
-          <a href="/scan/">Details</a>
-          <a href="https://github.com/atomdrift-project/scan">Source</a>
-          <a href="https://github.com/atomdrift-project/scan/issues">Issues</a>
-        </div>
       </li>
       <li>
-        <span class="proj-name"><a href="/cleave/">cleave</a></span>
-        <span class="badge badge-stable">stable</span>
-        <div class="proj-desc">Static analysis and capability extraction for source, binaries, bytecode, packages, archives, documents, and deployment configuration</div>
-        <div class="proj-links">
-          <a href="/cleave/">Details</a>
-          <a href="https://github.com/atomdrift-project/cleave">Source</a>
-          <a href="https://github.com/atomdrift-project/cleave/issues">Issues</a>
+        <div class="proj-head">
+          <span class="proj-name"><a href="https://sha256.is/">openhash</a></span>
+          <div class="proj-links">
+            <a href="https://sha256.is/">sha256.is</a>
+          </div>
         </div>
-      </li>
-      <li>
-        <span class="proj-name"><a href="/stng/">stng</a></span>
-        <span class="badge badge-stable">stable</span>
-        <div class="proj-desc">String extraction for binary analysis — the good stuff, none of the garbage</div>
-        <div class="proj-links">
-          <a href="/stng/">Details</a>
-          <a href="https://github.com/atomdrift-project/stng">Source</a>
-          <a href="https://github.com/atomdrift-project/stng/issues">Issues</a>
-        </div>
-      </li>
-      <li>
-        <span class="proj-name"><a href="/hood/">hood</a></span>
-        <span class="badge badge-stable">stable</span>
-        <div class="proj-desc">Supply-chain firewall backed by local scanning</div>
-        <div class="proj-links">
-          <a href="/hood/">Details</a>
-          <a href="https://github.com/atomdrift-project/hood">Source</a>
-          <a href="https://github.com/atomdrift-project/hood/issues">Issues</a>
-        </div>
-      </li>
-      <li>
-        <span class="proj-name"><a href="https://sha256.is/">openhash</a></span>
-        <span class="badge badge-stable">stable</span>
         <div class="proj-desc">Look up any file by SHA-256 and see what it does, not just its bytes</div>
-        <div class="proj-links">
-          <a href="https://sha256.is/">Details</a>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/hood/">hood</a></span>
+          <div class="proj-links">
+            <a href="/hood/">Details</a>
+            <a href="https://github.com/atomdrift-project/hood">Source</a>
+            <a href="https://github.com/atomdrift-project/hood/issues">Issues</a>
+          </div>
         </div>
+        <div class="proj-desc">Supply-chain firewall backed by local scanning</div>
+      </li>
+    </ul>
+
+    <h2>For security engineers</h2>
+    <ul class="proj-list">
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/cleave/">cleave</a></span>
+          <div class="proj-links">
+            <a href="/cleave/">Details</a>
+            <a href="https://github.com/atomdrift-project/cleave">Source</a>
+            <a href="https://github.com/atomdrift-project/cleave/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Static analysis and capability extraction for source, binaries, bytecode, packages, archives, documents, and deployment config</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/stng/">stng</a></span>
+          <div class="proj-links">
+            <a href="/stng/">Details</a>
+            <a href="https://github.com/atomdrift-project/stng">Source</a>
+            <a href="https://github.com/atomdrift-project/stng/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">String extraction for binary analysis — the good stuff, none of the garbage</div>
+      </li>
+    </ul>
+
+    <h2>For fringe specialists</h2>
+    <ul class="proj-list">
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/filefacts/">filefacts</a></span>
+          <div class="proj-links">
+            <a href="/filefacts/">Details</a>
+            <a href="https://github.com/atomdrift-project/filefacts">Source</a>
+            <a href="https://github.com/atomdrift-project/filefacts/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Rust library and CLI that turns files into structured, security-relevant facts across source, binaries, packages, and archives</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="https://github.com/atomdrift-project/binform">binform</a></span>
+          <div class="proj-links">
+            <a href="https://github.com/atomdrift-project/binform">Source</a>
+            <a href="https://github.com/atomdrift-project/binform/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Native Rust binary reverse-engineering library — recovers functions, syscalls, and C2 endpoints without rizin</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="https://github.com/atomdrift-project/fletch">fletch</a></span>
+          <div class="proj-links">
+            <a href="https://github.com/atomdrift-project/fletch">Source</a>
+            <a href="https://github.com/atomdrift-project/fletch/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Recursive package URL (PURL) and dependency fetcher with SSRF guards and registry validation</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/azoth/">azoth</a></span>
+          <div class="proj-links">
+            <a href="/azoth/">Details</a>
+            <a href="https://github.com/atomdrift-project/azoth">Source</a>
+            <a href="https://github.com/atomdrift-project/azoth/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Routed LightGBM model ensembles that score extracted capabilities on your CPU</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="https://github.com/atomdrift-project/hopper">hopper</a></span>
+          <div class="proj-links">
+            <a href="https://github.com/atomdrift-project/hopper">Source</a>
+            <a href="https://github.com/atomdrift-project/hopper/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Scalable malware sample store designed to work with atomscan workers</div>
+      </li>
+    </ul>
+
+    <h2>Incubating</h2>
+    <ul class="proj-list">
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="/isomer/">isomer</a></span>
+          <div class="proj-links">
+            <a href="/isomer/">Details</a>
+            <a href="https://github.com/atomdrift-project/isomer">Source</a>
+            <a href="https://github.com/atomdrift-project/isomer/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">Differential supply-chain attack detector — flags malicious changes between two versions</div>
+      </li>
+      <li>
+        <div class="proj-head">
+          <span class="proj-name"><a href="https://github.com/atomdrift-project/isomer-action">isomer-action</a></span>
+          <div class="proj-links">
+            <a href="https://github.com/atomdrift-project/isomer-action">Source</a>
+            <a href="https://github.com/atomdrift-project/isomer-action/issues">Issues</a>
+          </div>
+        </div>
+        <div class="proj-desc">GitHub Action that runs isomer to flag malicious commits in pull requests</div>
       </li>
     </ul>
 
