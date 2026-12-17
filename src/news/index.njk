@@ -2,26 +2,167 @@
 layout: base.njk
 title: News
 permalink: /news/
+description: Releases, project news, and supply-chain malware research from the Atomdrift Project.
 eleventyExcludeFromCollections: true
 ---
 
 <div class="main-full">
-  <div class="content"><h1 class="h2">News <a href="/feed.xml" class="rss-link"><span class="visually-hidden">RSS feed</span><svg class="rss-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg></a></h1></div>
-  <p class="post-summary" style="margin-bottom: 22px;">Releases, project news, and short malware post-mortems from packages and binaries Atomdrift tooling has seen.</p>
-  <ul class="post-list news-list">
-    {%- for post in collections.posts %}
-    {%- set thumb = post.templateContent | firstImage %}
-    <li class="post-item">
-      <a href="{{ post.url }}" class="post-thumb" aria-hidden="true" tabindex="-1">
-        {% if thumb %}<img src="{{ thumb }}" alt="" loading="lazy" width="56" height="56">
-        {% else %}<span class="post-thumb-empty">◆</span>{% endif %}
-      </a>
-      <div class="post-body">
-        <span class="post-date">{{ post.date | dateDisplay }}{% if post.data.ecosystem %} &middot; {{ post.data.ecosystem }}{% endif %}{% if post.data.packageName %} &middot; {{ post.data.packageName }}{% endif %}</span>
-        <a href="{{ post.url }}" class="post-title">{{ post.data.title }}</a>
-        {% if post.data.summary %}<p class="post-summary">{{ post.data.summary }}</p>{% endif %}
+  <div class="news-page" id="news-page" data-filter="all">
+
+    <header class="news-header">
+      <div class="news-header-top">
+        <h1>News</h1>
+        <div class="news-actions">
+          <a href="https://buttondown.com/atomdrift" class="news-btn news-btn-subscribe">
+            <svg class="news-btn-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2.25" y="4" width="15.5" height="12" rx="2"/>
+              <path d="M2.75 5.25L10 10.5l7.25-5.25"/>
+            </svg>
+            <span>Subscribe to weekly newsletter</span>
+          </a>
+          <a href="/feed.xml" class="news-btn news-btn-rss">
+            <svg class="news-btn-icon news-btn-icon-rss" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <circle cx="6.18" cy="17.82" r="2.18"/>
+              <path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/>
+            </svg>
+            <span>RSS</span>
+          </a>
+        </div>
       </div>
-    </li>
-    {%- endfor %}
-  </ul>
+      <p class="news-lede">Releases, project news, and malware research from packages and binaries Atomdrift tooling has seen.</p>
+    </header>
+
+    <div class="news-filters" id="news-filters" role="group" aria-label="Filter dispatches by type" hidden>
+      <button type="button" class="news-filter is-active" data-filter-btn="all" aria-pressed="true">
+        <span>All</span>
+        <span class="news-filter-count">{{ newsFeed.counts.all }}</span>
+      </button>
+      <button type="button" class="news-filter" data-filter-btn="release" aria-pressed="false">
+        <i class="news-dot news-dot--release" aria-hidden="true"></i>
+        <span>Releases</span>
+        <span class="news-filter-count">{{ newsFeed.counts.release }}</span>
+      </button>
+      <button type="button" class="news-filter" data-filter-btn="news" aria-pressed="false">
+        <i class="news-dot news-dot--news" aria-hidden="true"></i>
+        <span>Project news</span>
+        <span class="news-filter-count">{{ newsFeed.counts.news }}</span>
+      </button>
+      <button type="button" class="news-filter" data-filter-btn="research" aria-pressed="false">
+        <i class="news-dot news-dot--research" aria-hidden="true"></i>
+        <span>Research</span>
+        <span class="news-filter-count">{{ newsFeed.counts.research }}</span>
+      </button>
+    </div>
+
+    {% if newsFeed.featured | length %}
+    <section class="news-featured" aria-labelledby="news-latest-heading">
+      <h2 class="visually-hidden" id="news-latest-heading">Latest</h2>
+      <ul class="news-cards">
+        {%- for item in newsFeed.featured %}
+        <li class="news-card kind-{{ item.kind }}">
+          <div class="news-card-bar" aria-hidden="true"></div>
+          <div class="news-card-body">
+            <div class="news-meta">
+              <time datetime="{{ item.dateISO }}" class="news-date">{{ item.dateFull }}</time>
+              <span class="news-sep" aria-hidden="true">&middot;</span>
+              <span class="news-tag news-tag--{{ item.kind }}"><i aria-hidden="true"></i>{{ item.kindLabel }}</span>
+              {%- if item.post.data.ecosystem or item.post.data.packageName %}
+              <span class="news-sep" aria-hidden="true">&middot;</span>
+              {%- if item.post.data.ecosystem %}<span class="news-eco">{{ item.post.data.ecosystem }}</span>{% endif -%}
+              {%- if item.post.data.packageName %}<code class="news-pkg">{{ item.post.data.packageName }}</code>{% endif -%}
+              {%- endif %}
+            </div>
+            <h3 class="news-card-title"><a href="{{ item.post.url }}">{{ item.post.data.title }}</a></h3>
+            {% if item.post.data.summary %}<p class="news-card-summary">{{ item.post.data.summary }}</p>{% endif %}
+            <span class="news-card-more" aria-hidden="true">Read post <span class="news-arrow">&rarr;</span></span>
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <div class="news-archive">
+      {%- for month in newsFeed.months %}
+      <section class="news-month"{% if month.allFeatured %} data-all-featured="true"{% endif %} aria-labelledby="month-{{ month.key }}">
+        <div class="news-month-head">
+          <h2 class="news-month-title" id="month-{{ month.key }}">{{ month.monthName }} <span class="news-month-year">{{ month.year }}</span></h2>
+        </div>
+        <ul class="news-rows">
+          {%- for item in month.items %}
+          {%- set thumb = item.post.templateContent | firstImage %}
+          <li class="news-row kind-{{ item.kind }}" data-kind="{{ item.kind }}"{% if item.featured %} data-featured="true"{% endif %}>
+            <div class="news-row-main">
+              <div class="news-meta">
+                <time datetime="{{ item.dateISO }}" class="news-date">{{ item.dateShort }}</time>
+                <span class="news-sep" aria-hidden="true">&middot;</span>
+                <span class="news-tag news-tag--{{ item.kind }}"><i aria-hidden="true"></i>{{ item.kindLabel }}</span>
+                {%- if item.post.data.ecosystem or item.post.data.packageName %}
+                <span class="news-sep" aria-hidden="true">&middot;</span>
+                {%- if item.post.data.ecosystem %}<span class="news-eco">{{ item.post.data.ecosystem }}</span>{% endif -%}
+                {%- if item.post.data.packageName %}<code class="news-pkg">{{ item.post.data.packageName }}</code>{% endif -%}
+                {%- endif %}
+              </div>
+              <a href="{{ item.post.url }}" class="news-row-title">{{ item.post.data.title }}</a>
+              {% if item.post.data.summary %}<p class="news-row-summary">{{ item.post.data.summary }}</p>{% endif %}
+            </div>
+            {% if thumb %}
+            <div class="news-thumb" aria-hidden="true">
+              <img src="{{ thumb }}" alt="" loading="lazy" width="68" height="68">
+            </div>
+            {% endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endfor %}
+    </div>
+
+    <aside class="news-callout" aria-label="Weekly newsletter">
+      <div class="news-callout-copy">
+        <strong>Weekly dispatches in your inbox</strong>
+        <p>Releases, detection numbers, and supply-chain malware research — sent once a week.</p>
+      </div>
+      <div class="news-callout-actions">
+        <a href="https://buttondown.com/atomdrift" class="news-callout-btn">Subscribe to newsletter <span aria-hidden="true">&rarr;</span></a>
+        <a href="/feed.xml" class="news-callout-rss">RSS feed</a>
+      </div>
+    </aside>
+
+  </div>
 </div>
+
+<script>
+  (function () {
+    var root = document.getElementById("news-page");
+    var bar = document.getElementById("news-filters");
+    if (!root || !bar) return;
+    bar.hidden = false;
+
+    var buttons = bar.querySelectorAll("[data-filter-btn]");
+    var months = root.querySelectorAll(".news-month");
+
+    function applyFilter(kind) {
+      root.setAttribute("data-filter", kind);
+      for (var i = 0; i < buttons.length; i++) {
+        var active = buttons[i].getAttribute("data-filter-btn") === kind;
+        buttons[i].classList.toggle("is-active", active);
+        buttons[i].setAttribute("aria-pressed", active ? "true" : "false");
+      }
+      for (var m = 0; m < months.length; m++) {
+        if (kind === "all") {
+          months[m].hidden = false;
+        } else {
+          var match = months[m].querySelector('.news-row[data-kind="' + kind + '"]');
+          months[m].hidden = !match;
+        }
+      }
+    }
+
+    bar.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-filter-btn]");
+      if (!btn) return;
+      applyFilter(btn.getAttribute("data-filter-btn"));
+    });
+  })();
+</script>
