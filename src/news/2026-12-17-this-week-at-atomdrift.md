@@ -1,8 +1,8 @@
 ---
 title: "This week at Atomdrift!"
 date: 2026-12-17
-summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
-description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, a 95% reduction in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, a 95% reduction in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
 ---
 
 This was a bonkers week for us at the Atomdrift Project; the biggest week since the inception of the project. We've hit the semi-big-time: we're processing 1.8T of new content and handling 3.4M HTTP requests a day, and now have a [shiny new release](/news/2026-12-16-scan-v3/) under our belt.
@@ -23,11 +23,11 @@ We've long had a "labs" site that allowed you to examine samples and verdicts; b
 
 Content is now filtered by confidence levels so you don't have to filter through undecided edge cases. We've also begun tagging which items we found ahead of any other threat feed with `[1st]`, so you can see just how far ahead of the competition we are. We have big plans here for 2027.
 
-## 87% decrease in false positives
+## 95% reduction in false positives
 
-After training so hard to improve [recall rates](/compare/), we shifted [Azoth's](/azoth/) reinforcement learning system to focus on continuously lowering the false-positive rate. Since December 6th, we've reduced ML false-positives by 95%, with 87% of that landing this past week alone.
+After training so hard to improve [recall](/compare/), we shifted [Azoth's](/azoth/) reinforcement learning system to focus on continuously lowering the false-positive rate. It's worked too — since December 6th, our ML false-positive rate has been reduced by 95%, down to a measly 0.000576%.
 
-We're now down to 576 false-positives per 100M (0.000576%); which is still 10&times; higher than we would like, so work there continues.
+We aren't stopping there either. With our consensus-based verdict approach, the actual observed rate in the wild is even lower!
 
 ## New Appeals System
 
