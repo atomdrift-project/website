@@ -1,14 +1,92 @@
 ---
 layout: base.njk
+ogType: article
 ---
+{%- set postCtx = collections.posts | postContext(page, { title: title, date: date, kind: kind, tags: tags, ecosystem: ecosystem, packageName: packageName }, content) %}
+{%- set cur = postCtx.current %}
 
 <div class="main-full">
-  <div class="post-header">
-    <h1>{{ title }}</h1>
-    <span class="post-meta">{{ date | dateDisplay }}</span>
-  </div>
-  <div class="post-body">
-    {{ content | safe }}
-  </div>
-  <p style="margin-top: 24px; font-size: 0.8125rem;"><a href="/news/">&larr; All news</a></p>
+  <article class="news-post kind-{{ cur.kind }}">
+
+    <div class="post-topbar">
+      <a href="/news/" class="post-back">
+        <span class="post-back-arrow" aria-hidden="true">&larr;</span>
+        <span>All news</span>
+      </a>
+      {% include "news-actions.njk" %}
+    </div>
+
+    <header class="post-header">
+      <div class="news-meta">
+        {%- if cur.dateFull %}
+        <time datetime="{{ cur.dateISO }}" class="news-date">{{ cur.dateFull }}</time>
+        <span class="news-sep" aria-hidden="true">&middot;</span>
+        {%- endif %}
+        <a href="/news/?kind={{ cur.kind }}" class="news-tag news-tag--{{ cur.kind }}"><i aria-hidden="true"></i>{{ cur.kindLabel }}</a>
+        {%- if cur.ecosystem or cur.packageName %}
+        <span class="news-sep" aria-hidden="true">&middot;</span>
+        {%- if cur.ecosystem %}<span class="news-eco">{{ cur.ecosystem }}</span>{% endif -%}
+        {%- if cur.packageName %}<code class="news-pkg">{{ cur.packageName }}</code>{% endif -%}
+        {%- endif %}
+        <span class="news-sep" aria-hidden="true">&middot;</span>
+        <span class="post-reading-time">{{ postCtx.readingMinutes }} min read</span>
+      </div>
+      <h1>{{ title }}</h1>
+    </header>
+
+    <div class="post-body{% if isDiscovery or ('discoveries' in (tags or [])) %} discovery-body{% endif %}">
+      {{ content | safe }}
+    </div>
+
+    {% include "news-callout.njk" %}
+
+    {%- if postCtx.older or postCtx.newer %}
+    <nav class="post-nav" aria-label="More dispatches">
+      {%- if postCtx.older %}
+      <a href="{{ postCtx.older.url }}" class="post-nav-card post-nav-card--prev kind-{{ postCtx.older.kind }}">
+        <span class="post-nav-top">
+          <span class="post-nav-dir"><span class="post-nav-arrow" aria-hidden="true">&larr;</span> Previous</span>
+          <span class="post-nav-meta">
+            <time datetime="{{ postCtx.older.dateISO }}" class="news-date">{{ postCtx.older.dateFull }}</time>
+            <span class="news-sep" aria-hidden="true">&middot;</span>
+            <span class="news-tag news-tag--{{ postCtx.older.kind }}"><i aria-hidden="true"></i>{{ postCtx.older.kindLabel }}</span>
+          </span>
+        </span>
+        <span class="post-nav-title">{{ postCtx.older.title }}</span>
+      </a>
+      {%- else %}
+      <a href="/news/" class="post-nav-card post-nav-card--prev post-nav-card--archive">
+        <span class="post-nav-top">
+          <span class="post-nav-dir"><span class="post-nav-arrow" aria-hidden="true">&larr;</span> News archive</span>
+        </span>
+        <span class="post-nav-title">Browse all dispatches</span>
+        <span class="post-nav-sub">{{ postCtx.totalPosts }} releases, project updates, and malware post-mortems</span>
+      </a>
+      {%- endif %}
+
+      {%- if postCtx.newer %}
+      <a href="{{ postCtx.newer.url }}" class="post-nav-card post-nav-card--next kind-{{ postCtx.newer.kind }}">
+        <span class="post-nav-top">
+          <span class="post-nav-dir">Newer <span class="post-nav-arrow" aria-hidden="true">&rarr;</span></span>
+          <span class="post-nav-meta">
+            <time datetime="{{ postCtx.newer.dateISO }}" class="news-date">{{ postCtx.newer.dateFull }}</time>
+            <span class="news-sep" aria-hidden="true">&middot;</span>
+            <span class="news-tag news-tag--{{ postCtx.newer.kind }}"><i aria-hidden="true"></i>{{ postCtx.newer.kindLabel }}</span>
+          </span>
+        </span>
+        <span class="post-nav-title">{{ postCtx.newer.title }}</span>
+      </a>
+      {%- else %}
+      <a href="/news/" class="post-nav-card post-nav-card--next post-nav-card--archive">
+        <span class="post-nav-top">
+          <span class="post-nav-dir">News archive <span class="post-nav-arrow" aria-hidden="true">&rarr;</span></span>
+        </span>
+        <span class="post-nav-title">Browse all dispatches</span>
+        <span class="post-nav-sub">{{ postCtx.totalPosts }} releases, project updates, and malware post-mortems</span>
+      </a>
+      {%- endif %}
+    </nav>
+    {%- endif %}
+
+  </article>
 </div>

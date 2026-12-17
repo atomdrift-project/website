@@ -4,6 +4,7 @@ const markdownItContainer = require("markdown-it-container");
 const fs = require("node:fs");
 const path = require("node:path");
 const docs = require("./scripts/docs.js");
+const news = require("./scripts/news.js");
 
 // githubSlug makes a heading's anchor the way GitHub does, so an anchor written
 // against a project's docs on GitHub (faq.md#is-it-free) works here too.
@@ -105,6 +106,10 @@ module.exports = function(eleventyConfig) {
     return api.getFilteredByTag("news")
       .concat(api.getFilteredByTag("discoveries"))
       .sort(function(a, b) { return b.date - a.date; });
+  });
+
+  eleventyConfig.addFilter("postContext", function(posts, page, data, contentHtml) {
+    return news.buildPostContext(posts, page, data, contentHtml);
   });
 
   // A tool's synced docs pages, in the order its docs README lists them.
@@ -1218,7 +1223,7 @@ module.exports = function(eleventyConfig) {
   // Pull the first <img> src out of rendered post content, for listing thumbnails.
   eleventyConfig.addFilter("firstImage", function(content) {
     if (!content) return "";
-    const m = content.match(/<img\b[^>]*\bsrc="([^"]+)"/i);
+    const m = content.match(/<img\b(?![^>]*\bdata-no-thumb\b)[^>]*\bsrc="([^"]+)"/i);
     return m ? m[1] : "";
   });
 

@@ -5,6 +5,22 @@ summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift
 description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, a 95% reduction in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
 ---
 
+<aside class="listening-inlet" aria-label="Listening to this week">
+  <img src="/assets/images/rust-in-peace.jpg" alt="Megadeth — Rust in Peace album cover" width="316" height="316" loading="lazy" data-no-thumb>
+  <div class="listening-inlet-meta">
+    <span class="listening-inlet-eyebrow">
+      <svg class="listening-inlet-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M6 12.5V3.75l7-1.5v8.75"/>
+        <circle cx="4.25" cy="12.5" r="1.75"/>
+        <circle cx="11.25" cy="11" r="1.75"/>
+      </svg>
+      Listening to this week
+    </span>
+    <strong class="listening-inlet-album">Rust in Peace</strong>
+    <span class="listening-inlet-artist">Megadeth <span class="listening-inlet-year">&middot; 1990</span></span>
+  </div>
+</aside>
+
 This was a bonkers week for us at the Atomdrift Project; the biggest week since the inception of the project. We've hit the semi-big-time: we're processing 1.8T of new content and handling 3.4M HTTP requests a day, and now have a [shiny new release](/news/2026-12-16-scan-v3/) under our belt.
 
 Now that we can breathe again, let's reflect:

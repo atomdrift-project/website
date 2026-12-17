@@ -6,7 +6,7 @@
   <title>{{ pageTitle or title }} - The Atomdrift Project</title>
   <meta name="description" content="{{ description or summary or 'Open-source malware and supply-chain attack detection across binaries, packages, scripts, and source — Apache 2.0.' }}">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{ ogType or 'website' }}">
   <meta property="og:title" content="{{ pageTitle or title }} - The Atomdrift Project">
   <meta property="og:description" content="{{ description or summary or 'Open-source malware and supply-chain attack detection across binaries, packages, scripts, and source — Apache 2.0.' }}">
 {% if noindex %}
