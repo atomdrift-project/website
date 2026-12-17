@@ -1,0 +1,57 @@
+---
+title: "This week at Atomdrift!"
+date: 2026-12-17
+summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+---
+
+This was a bonkers week for us at the Atomdrift Project; the biggest week since the inception of the project. We've hit the semi-big-time: we're processing 1.8T of new content and handling 3.4M HTTP requests a day, and now have a [shiny new release](/news/2026-12-16-scan-v3/) under our belt.
+
+Now that we can breathe again, let's reflect:
+
+## Atomdrift Scan v3.0.0 GA
+
+After months of development, we shipped [Atomdrift Scan](/scan/) v3. The biggest improvements that aren't mentioned elsewhere in this update are:
+
+- Integration with [OpenHash](https://sha256.is/); our new threat intelligence system
+- 4&times; faster binary analysis thanks to our new [native Rust implementation](https://github.com/atomdrift-project/binform)
+- Signature tamper detection for PE, macOS, APK, XPI, CRX3
+
+## 87% decrease in false positives
+
+After training so hard to improve [recall rates](/compare/), we shifted [Azoth's](/azoth/) reinforcement learning system to focus on continuously lowering the false-positive rate. Since December 6th, we've reduced ML false-positives by 95%, with 87% of that landing this past week alone.
+
+We're now down to 576 false-positives per 100M (0.000576%); which is still 10&times; higher than we would like, so work there continues.
+
+## New Appeals System
+
+False-positives got you down? We now have two ways to fix them:
+
+- **Interactive:** Visit [`https://sha256.is/<hash>`](https://sha256.is/) &rarr; click "Rescan" &rarr; "Report False Positive"
+- **API:** See [`https://api.atomdrift.org/#appeal`](https://api.atomdrift.org/#appeal)
+
+Appeals are triaged by a bot within 15 minutes; as well as a human eventually.
+
+## More Static Reverse-Engineering & Unpacking
+
+This past week we added [Go garble](https://github.com/burrowers/garble) recovery, MIPS, RISC-V, and ARM OABI syscalls, [pickle](https://docs.python.org/3/library/pickle.html) emulation, plus [GGUF](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md), [Inno Setup](https://jrsoftware.org/isinfo.php), and better `.lnk` extraction.
+
+## 12,000 more rules!
+
+The supply-chain was busy this week. Major areas of investment for rule development were:
+
+- Supply-chain worms & trojanized IDE extensions
+- IIS / ASP&#46;NET webshells and exploits ([NemesIIS](https://nvd.nist.gov/vuln/detail/CVE-2026-142748))
+- Blockchain and smart-contract C2
+- MFA relays and lures
+- Crypters, repeating-XOR payloads, and in-memory loaders
+- Ransomware Lockers & Miners
+- AI agent, [MCP](https://modelcontextprotocol.io/) & GGUF poisoning
+- GitHub Actions Attacks ([Redis](https://redis.io/blog/security-incident-update-on-redis-development-systems-and-software-releases))
+- Linux kTLS Exploits ([DirtyWrap](https://www.openwall.com/lists/oss-security/2026/12/16/1))
+
+All of these [rules](https://github.com/atomdrift-project/traits) run [offline](/scan/) or [online](https://api.atomdrift.org/) — take your pick!
+
+## Honeypot Data Feed
+
+We haven't announced this anywhere yet, but we've begun hosting honeypots emulating 30+ platforms as a data collection source within Atomdrift. It's already allowed us to collect and analyze 20,000 new samples (such as new NemesIIS variations), most of which had not yet been published to any threat feeds.
