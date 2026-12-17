@@ -1,8 +1,8 @@
 ---
 title: "This week at Atomdrift!"
 date: 2026-12-17
-summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
-description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+summary: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
+description: "Processing 1.8T of new content and 3.4M HTTP requests a day, Atomdrift Scan v3.0.0 GA, the OpenHash (sha256.is) launch, an 87% drop in ML false positives, a new appeals system, 12,000 new rules, and a 30+ platform honeypot feed."
 ---
 
 This was a bonkers week for us at the Atomdrift Project; the biggest week since the inception of the project. We've hit the semi-big-time: we're processing 1.8T of new content and handling 3.4M HTTP requests a day, and now have a [shiny new release](/news/2026-12-16-scan-v3/) under our belt.
@@ -16,6 +16,12 @@ After months of development, we shipped [Atomdrift Scan](/scan/) v3. The biggest
 - Integration with [OpenHash](https://sha256.is/); our new threat intelligence system
 - 4&times; faster binary analysis thanks to our new [native Rust implementation](https://github.com/atomdrift-project/binform)
 - Signature tamper detection for PE, macOS, APK, XPI, CRX3
+
+## OpenHash launch!
+
+We've long had a "labs" site that allowed you to examine samples and verdicts; but this last week we've finally decided to make it a first-class citizen and not a toy: [https://sha256.is/](https://sha256.is/)
+
+Content is now filtered by confidence levels so you don't have to filter through undecided edge cases. We've also begun tagging which items we found ahead of any other threat feed with `[1st]`, so you can see just how far ahead of the competition we are. We have big plans here for 2027.
 
 ## 87% decrease in false positives
 
