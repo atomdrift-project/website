@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T20:58:03.596445247Z",
+  "generated_at": "2026-12-20T09:19:36.422946492Z",
   "fp_rate": 0,
-  "best_det": 56.8,
+  "best_det": 57.21153846153846,
   "median_hours": 6,
   "window": {
-    "from": "2026-12-13T07:47:30.348095025Z",
-    "to": "2026-12-19T20:58:03.596445247Z",
+    "from": "2026-12-13T20:04:08.868856404Z",
+    "to": "2026-12-20T09:19:36.422946492Z",
     "days": 7,
     "runs": 14
   },
   "best_scanner": "virustotal",
-  "det_rate": 75.36,
-  "samples": 625,
+  "det_rate": 75,
+  "samples": 624,
   "engines": 9
 }
