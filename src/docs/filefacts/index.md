@@ -8,8 +8,8 @@ structured, security-relevant facts. It identifies formats and exposes lazy
 views over text, symbols, sections, metrics, metadata, ASTs, and archive
 members.
 
-Latest release: [v3.3.0](https://github.com/atomdrift-project/filefacts/releases/tag/v3.3.0)
-(2026-12-16).
+Latest release: [v3.4.1](https://github.com/atomdrift-project/filefacts/releases/tag/v3.4.1)
+(2026-12-21).
 
 Use it when building a classifier, triage pipeline, dataset, or any tool that
 needs more than a MIME type. It is the extraction layer used by
@@ -31,7 +31,7 @@ As a Rust library:
 
 ```toml
 [dependencies]
-filefacts = "3.3.0"
+filefacts = "3.4.1"
 ```
 
 As a CLI on macOS or Linux:
