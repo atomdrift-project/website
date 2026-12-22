@@ -6,11 +6,11 @@ title: "Getting started"
 
 ```toml
 [dependencies]
-filefacts = "2.0.1"
+filefacts = { git = "https://github.com/atomdrift-project/filefacts", tag = "v3.6.0" }
 ```
 
 ```rust
-let parsed = filefacts::open(&bytes)?;
+let parsed = filefacts::open(&bytes);
 let identity = parsed.fileid();
 let metrics = parsed.metrics();
 let symbols = parsed.symbols();

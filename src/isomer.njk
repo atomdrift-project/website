@@ -28,8 +28,9 @@ title: "isomer — Differential supply-chain attack detection"
     supply-chain attacks, written up in our public
     <a href="https://isotope13.io/compendium/">compendium</a>,
     judges the drift. That is how it flags a backdoor nobody has seen
-    before, from behavior alone, with no signature. Offline CLI built for CI,
-    powered by <a href="/scan/">Atomdrift Scan</a>. Apache 2.0, no
+    before, from behavior alone, with no signature. Local CLI built for CI,
+    powered by <a href="/scan/">Atomdrift Scan</a>. It checks live registry
+    metadata by default; <code>--offline</code> turns that off. Apache 2.0, no
     telemetry.</p>
 
     <div class="admonition warning">
@@ -60,18 +61,19 @@ title: "isomer — Differential supply-chain attack detection"
 <pre class="install-block">isomer ci                             # zero-config in CI: derives base..head from the environment
 isomer fs   &lt;old-path&gt; &lt;new-path&gt;     # compare two trees; follows the dependency graph
 isomer git  --repo &lt;url&gt; &lt;old&gt; &lt;new&gt;  # compare two commits/branches/tags of a remote repo   (planned)
-isomer purl &lt;purl@a&gt; &lt;purl@b&gt;         # compare two published package versions               (planned)
-isomer oci  &lt;old-image&gt; &lt;new-image&gt;   # compare two container images                         (planned)</pre>
-    <p><code>ci</code> and <code>fs</code> are implemented. Output is
+isomer purl &lt;purl@a&gt; &lt;purl@b&gt;         # compare two published package versions
+isomer oci  &lt;old-image&gt; &lt;new-image&gt;   # compare two container images</pre>
+    <p>Everything but <code>git</code> is implemented. Output is
     terminal, JSON, SARIF, or Markdown. Old, then new, like <code>diff</code>.
     Exit codes: 0 clean, 1 findings at or above <code>--fail-on</code>,
     2 operational error, never confused with findings.</p>
 
     <h2>Install</h2>
-    <p>Prebuilt binaries for macOS (signed and notarized) and Linux are on
+    <p>Prebuilt binaries for macOS (signed and notarized), Linux, Windows,
+    FreeBSD, and illumos are on
     the <a href="https://github.com/atomdrift-project/isomer/releases">releases
     page</a>.</p>
-    <p>From source (Rust 1.94+):</p>
+    <p>From source (Rust 1.97+):</p>
 <pre class="install-block">git clone https://github.com/atomdrift-project/isomer.git
 cd isomer
 make install</pre>
@@ -99,8 +101,8 @@ make install</pre>
     <h3>Project info</h3>
     <dl class="stats">
       <dt>Status</dt><dd>experimental</dd>
-      <dt>Version</dt><dd>0.6.0</dd>
-      <dt>Release Date</dt><dd>2026-12-16</dd>
+      <dt>Version</dt><dd>0.7.0</dd>
+      <dt>Release Date</dt><dd>2026-12-22</dd>
       <dt>License</dt><dd>Apache 2.0</dd>
       <dt>Language</dt><dd>Rust</dd>
     </dl>

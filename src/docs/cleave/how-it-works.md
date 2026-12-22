@@ -6,8 +6,8 @@ cleave turns files into inspectable capabilities:
 
 1. [filefacts](/filefacts/) identifies the format and parses reusable views such
    as text, metrics, symbols, sections, AST facts, and archive members.
-2. cleave recursively opens supported containers and enriches executables with
-   optional Rizin and UPX analysis.
+2. cleave recursively opens supported containers and unpacks UPX executables
+   when UPX is installed.
 3. YAML and YARA-X traits match structural facts and byte patterns.
 4. Composite traits combine lower-level evidence into behaviors aligned broadly
    with MBC and MITRE ATT&CK.
@@ -28,7 +28,7 @@ on your machine.
 
 Findings are deterministic when the bytes, traits bundle, options, platform
 filters, and installed analysis tools are fixed. Reports include an analysis
-timestamp, and adding or upgrading Rizin can add facts, so serialized output is
+timestamp, and adding or upgrading UPX can add facts, so serialized output is
 not byte-for-byte stable across environments.
 
 ## Network behavior

@@ -16,9 +16,6 @@ Or install with Rust 1.97 or newer:
 cargo install --git https://github.com/atomdrift-project/stng
 ```
 
-Rizin or radare2 is optional. It enables deeper address recovery and the
-`--xorscan` pass.
-
 ## First extraction
 
 ```bash
@@ -42,8 +39,8 @@ stng --json malware.bin          # machine-readable output
 ```bash
 stng --xor 0xAB malware.bin
 stng --xor secretkey malware.bin
-stng --xorscan malware.bin       # slower; requires Rizin or radare2
+stng --xorscan malware.bin       # XOR-scan Go binaries too
 ```
 
-Start with the default automatic single-byte XOR pass. Use `--xorscan` only
-when the quick result or other evidence justifies the extra analysis time.
+XOR detection is on by default, except for Go binaries. Add `--xorscan` to
+include them, or `--no-xor` to turn XOR detection off.

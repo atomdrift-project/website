@@ -20,7 +20,7 @@ uses that report with Azoth to produce benign, suspicious, or hostile verdicts.
 ## Is the output deterministic?
 
 The findings are deterministic when input, rules, tools, options, and platform
-filters are fixed. Reports include timestamps, and optional Rizin/UPX analysis
+filters are fixed. Reports include timestamps, and optional UPX unpacking
 can change the facts available.
 
 ## Why did a benign program receive suspicious findings?

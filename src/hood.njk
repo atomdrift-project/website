@@ -55,8 +55,11 @@ title: "hood — Supply-chain firewall"
       <li><strong>Zero system changes.</strong> Each command gets an ephemeral
       loopback proxy and a per-process CA. Your system trust store is never
       touched.</li>
-      <li><strong>Fails closed.</strong> Hostile verdicts, suspicious verdicts,
-      and scan errors block. Local commands like <code>go test</code> and
+      <li><strong>Blocks malware, not your build.</strong> Hostile and
+      strongly suspicious downloads are blocked. Low-grade suspicious ones pass
+      with a warning; <code>HOOD_BYPASS=0</code> blocks those too. Files hood
+      cannot parse pass through, but if the scanner itself cannot start,
+      the command does not run. Local commands like <code>go test</code> and
       <code>cargo build</code> run untouched, and JS installs skip lifecycle
       scripts unless you opt in.</li>
     </ul>
@@ -156,8 +159,8 @@ hood install</pre>
 
     <h3>Project info</h3>
     <dl class="stats">
-      <dt>Version</dt><dd>1.0.0</dd>
-      <dt>Release Date</dt><dd>2026-12-21</dd>
+      <dt>Version</dt><dd>1.1.0</dd>
+      <dt>Release Date</dt><dd>2026-12-22</dd>
       <dt>License</dt><dd>Apache 2.0</dd>
       <dt>Language</dt><dd>Rust</dd>
     </dl>

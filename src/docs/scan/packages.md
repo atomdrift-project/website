@@ -60,7 +60,8 @@ Choose what to follow:
 - `all`: everything above
 - `none`: only the artifact you asked about
 
-A bare `--follow`, and the default, select `dependencies,references`.
+A bare `--follow`, and the default, select `all`. `atomscan serve` uses the
+same defaults.
 
 `--follow-depth N` sets how many steps to follow. The default is `1`: what
 the artifact refers to, and nothing those payloads refer to in turn. `2`
@@ -69,11 +70,17 @@ so raise it deliberately.
 
 ```bash
 atomscan --follow=none ./project              # this tree only
-atomscan --follow=all ./project               # include CI actions too
+atomscan --follow=dependencies ./project      # only declared dependencies
 atomscan --follow --follow-depth 2 ./project  # two steps deep
 ```
 
 `SCAN_FOLLOW` sets the default for a whole deployment.
+
+A server that stays silent for 1.5 seconds is given up on, and not asked
+again. After three timeouts in a row, from any servers, atomscan assumes you
+may be offline and follows nothing new for a minute. URLs that appear only in
+source comments are not followed, unless the file also looks like a
+downloader.
 
 Following contacts registries and the hosts an artifact names; see
 [Privacy and network behavior](privacy.md).

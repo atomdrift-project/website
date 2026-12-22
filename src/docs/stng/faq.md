@@ -4,18 +4,18 @@ title: "FAQ"
 
 ## Does stng need network access?
 
-No. It reads local bytes and optional local analysis tools. It has no account,
+No. It reads local bytes. It has no account,
 telemetry, model download, or cloud-scoring requirement.
 
 ## Do I need Rizin or radare2?
 
-No. stng works without either. Install one for deeper address recovery and
-`--xorscan` multi-byte XOR analysis.
+No. stng stopped using them in 3.0; everything runs in-process.
 
 ## Why is a string missing?
 
 Default filters remove likely noise. Try `--unfiltered`, reduce
-`--min-length`, or use `--xorscan` when obfuscation is suspected.
+`--min-length`, or use `--xorscan` if the file is a Go
+binary, which the XOR scan otherwise skips.
 
 ## Why is the output large?
 
@@ -24,9 +24,8 @@ matters. Compiler metadata and encoded payloads can produce many candidates.
 
 ## Is the output deterministic?
 
-With the same file, stng version, options, cache state, and optional analysis
-tool version, extraction is deterministic. Installing or upgrading Rizin can
-add or change recovered strings.
+Yes. With the same file, stng version, and options, extraction is
+deterministic.
 
 ## Can stng tell me whether a file is malware?
 

@@ -4,19 +4,18 @@ title: "FAQ"
 
 ## Does filefacts need network access?
 
-No. The library and CLI inspect local bytes and optional local tools. There is
+No. The library and CLI inspect local bytes. There is
 no telemetry, model download, or cloud API.
 
 ## Is everything in-process?
 
-No. Most parsers are in-process, including Authenticode verification. For PE,
-ELF, and Mach-O files, deeper recovery can invoke Rizin or radare2 when one is
-installed.
+The parsers are, including Authenticode verification and function recovery for
+PE, ELF, and Mach-O files. filefacts no longer runs Rizin or radare2.
 
 ## Is output reproducible?
 
-Yes when the bytes, filefacts build, requested views, configuration, and
-optional tool versions are fixed. Pin those inputs for model training and
+Yes when the bytes, filefacts build, requested views, and configuration are
+fixed. Pin those inputs for model training and
 incident reprocessing.
 
 ## What happens on damaged input?

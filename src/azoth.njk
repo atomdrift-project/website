@@ -19,10 +19,10 @@ title: "azoth — Open-source AI model for general malware detection"
     to that score and calls the file benign, suspicious, or hostile.</p>
 
     <p>It is a routed ensemble. One general LightGBM model scores every file.
-    Specialists for 6 file groups and 62 file types score files in their own
-    domain: PE, ELF, JavaScript, PDF, and so on. A file is flagged when any
-    route crosses its threshold. Routing exists because evidence differs by
-    format. A PE's section table is signal. A PDF's stream dictionary is
+    Specialists for 14 file groups and 74 file types score files in their own
+    domain: PE, ELF, JavaScript, PDF, and so on. A file is flagged when its
+    combined score crosses the active operating point. Routing exists because
+    evidence differs by format. A PE's section table is signal. A PDF's stream dictionary is
     signal. A shell script's token distribution is signal. A generalist
     trained over all of them learns averages; a specialist learns the
     format.</p>
@@ -45,8 +45,8 @@ title: "azoth — Open-source AI model for general malware detection"
     has its own directory holding a <code>models/seed_*.onnx</code> ensemble
     and <code>feature_spec.json</code>, the features those models expect.
     Scores are the models' raw probabilities; there is no separate
-    calibrator. The deployed default is FPR 6000: 6,000 expected false positives per 100 million
-    benign files, or 60 per million.</p>
+    calibrator. The deployed default is FPR500: a target of 500 false positives per
+    100 million benign files, or 5 per million.</p>
 
     <h2>Design</h2>
     <p><strong>No prompt injection.</strong> There is no instruction channel.
@@ -63,8 +63,8 @@ title: "azoth — Open-source AI model for general malware detection"
     laptop, a CI runner, or an endpoint agent.</p>
 
     <h2>Numbers</h2>
-    <p>Thresholds were fit on a 17.5-million-row partition of the labeled
-    corpus. Published numbers come from a locked 2.2-million-row test
+    <p>Thresholds were fit on an 8.4-million-row partition of the labeled
+    corpus. Published numbers come from a locked 8.4-million-row test
     partition, disjoint from training and calibration. Per-filetype PR AUC,
     ROC AUC, F1, and recall at the deployed default are on
     <a href="https://github.com/atomdrift-project/azoth">GitHub</a>,

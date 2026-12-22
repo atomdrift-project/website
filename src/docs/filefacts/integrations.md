@@ -5,7 +5,7 @@ title: "Integrations"
 ## Rust pipeline
 
 ```rust
-let parsed = filefacts::open(&bytes)?;
+let parsed = filefacts::open(&bytes);
 let feature_row = (
     parsed.fileid(),
     parsed.metrics(),
@@ -37,10 +37,8 @@ Record these alongside extracted features:
 - input SHA-256
 - filefacts crate/CLI version and `SCHEMA_VERSION`
 - enabled views and configuration
-- Rizin/radare2 presence and version
 
-Use a pinned build and toolchain for train/serve parity. The same bytes can
-produce additional deep binary facts when Rizin is added or upgraded.
+Use the same pinned build for train/serve parity.
 
 Parser failures are surfaced through the `errors` view. Preserve them instead
 of silently treating missing facts as zero; “not present” and “could not

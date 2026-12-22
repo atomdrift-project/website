@@ -41,14 +41,14 @@ tool: scan
     <p>We have a <a href="/survey">speedy 5-question survey</a> to learn how
     &amp; why you are using Atomdrift, and what improvements we should make. We
     would love to hear from you! 🙏</p>
-    <p>Nothing leaves your machine. <a href="/cleave/">cleave</a> extracts
+    <p>Your files never leave your machine. <a href="/cleave/">cleave</a> extracts
     what each file can do and <a href="/azoth/">azoth</a> scores those
     capabilities on your CPU. No cloud scanner, no API key, no GPU, no telemetry. The models
     retrain continuously from new samples, threat feeds, and published
     research, and ship about 1,000 rule updates a day.</p>
     <p>Sensitivity is a false-positive rate, not a dial labelled medium.
     The default sensitivity level, 5, uses the model's recommended
-    false-positive-rate level: currently 1,250 false positives per 100 million
+    false-positive-rate level: currently 500 false positives per 100 million
     benign files. Sensitivity levels <code>-0</code> through <code>-9</code>
     halve or double it a level at a time, and <code>--fpr N</code> sets the
     false-positive-rate level directly. Go higher when missing something costs
@@ -68,10 +68,11 @@ tool: scan
     </ul>
 
     <p><strong>Network behavior.</strong> Analysis is local. The CLI touches
-    the network for two things: rule and model updates, at most once a day,
-    and following the packages and URLs a sample references, so a clean
-    wrapper cannot hide a dirty payload. Turn both off with
-    <code>SCAN_NO_UPDATE_CHECK=1 atomscan --no-update --follow=none …</code>.</p>
+    the network to update its rules and models and check for new releases, to
+    look up hashes and public package names in <a href="https://sha256.is/">OpenHash</a>, and to follow the packages
+    and URLs a sample references, so a clean wrapper cannot hide a dirty
+    payload. <code>--local</code> skips OpenHash; <code>--offline</code> turns
+    everything off. <a href="/scan/privacy/">Every connection, listed &rarr;</a></p>
 
     <h2>Install</h2>
 
@@ -133,8 +134,8 @@ $ atomscan url https://example.com/download</pre>
 
     <h3>Project info</h3>
     <dl class="stats">
-      <dt>Version</dt><dd><a href="https://github.com/atomdrift-project/scan/releases/tag/v3.1.0">3.1.0</a></dd>
-      <dt>Release Date</dt><dd>2026-12-21</dd>
+      <dt>Version</dt><dd><a href="https://github.com/atomdrift-project/scan/releases/tag/v3.2.0">3.2.0</a></dd>
+      <dt>Release Date</dt><dd>2026-12-22</dd>
       <dt>License</dt><dd>Apache 2.0</dd>
       <dt>Language</dt><dd>Rust</dd>
     </dl>

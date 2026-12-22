@@ -18,8 +18,7 @@ cd cleave
 make install
 ```
 
-Rizin is recommended for deeper executable analysis. UPX is optional and adds
-runtime unpacking for supported files.
+UPX is optional and adds runtime unpacking for supported files.
 
 ## First analysis
 

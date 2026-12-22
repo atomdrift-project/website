@@ -35,23 +35,23 @@ title: Projects
           </div>
         </div>
       </li>
-    </ul>
-
-    <h2 class="proj-eyebrow tier-sec">For security engineers</h2>
-    <ul class="proj-list">
-      <li style="--accent: #1D9E75">
-        <div class="proj-head">
-          <span class="proj-id">
-            <span class="proj-name"><a href="/hood/">hood</a></span>
-            <span class="proj-spectrum" aria-hidden="true"><i style="background:#1D9E75"></i><i style="background:#EF9F27"></i><i style="background:#E24B4A"></i></span>
-          </span>
+      <li class="proj-card" style="--accent: #1D9E75">
+        <div class="proj-card-spectrum" aria-hidden="true">
+          <i style="background:#1D9E75"></i><i style="background:#EF9F27"></i><i style="background:#E24B4A"></i>
+        </div>
+        <div class="proj-card-body">
+          <span class="proj-name"><a href="/hood/">hood</a></span>
+          <p class="proj-desc">Supply-chain firewall backed by local scanning for package managers and <code>curl</code>.</p>
           <div class="proj-links">
             <a href="/hood/">Details</a>
             <a href="https://github.com/atomdrift-project/hood">Source</a>
           </div>
         </div>
-        <div class="proj-desc">Supply-chain firewall backed by local scanning for package managers and <code>curl</code></div>
       </li>
+    </ul>
+
+    <h2 class="proj-eyebrow tier-sec">For security engineers</h2>
+    <ul class="proj-list">
       <li style="--accent: #378ADD">
         <div class="proj-head">
           <span class="proj-id">
@@ -105,7 +105,7 @@ title: Projects
             <a href="https://github.com/atomdrift-project/binform">Source</a>
           </div>
         </div>
-        <div class="proj-desc">Native Rust binary reverse-engineering library — recovers functions, syscalls, and C2 endpoints without rizin</div>
+        <div class="proj-desc">Native Rust library that recovers functions, control flow, and call and syscall arguments from ELF, PE, and Mach-O binaries</div>
       </li>
       <li style="--accent: #1D9E75">
         <div class="proj-head">
@@ -117,7 +117,7 @@ title: Projects
             <a href="https://github.com/atomdrift-project/fletch">Source</a>
           </div>
         </div>
-        <div class="proj-desc">Recursive package URL (PURL) and dependency fetcher with SSRF guards and registry validation</div>
+        <div class="proj-desc">Finds the packages, URLs, and images a file references, and fetches them through an SSRF-guarded client</div>
       </li>
       <li style="--accent: #E24B4A">
         <div class="proj-head">
@@ -142,7 +142,7 @@ title: Projects
             <a href="https://github.com/atomdrift-project/hopper">Source</a>
           </div>
         </div>
-        <div class="proj-desc">Scalable malware sample store designed to work with atomscan workers</div>
+        <div class="proj-desc">Sample registry, job queue, and result store for running a fleet of scan workers</div>
       </li>
     </ul>
 
