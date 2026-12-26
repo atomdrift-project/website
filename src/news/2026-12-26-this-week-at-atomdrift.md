@@ -5,6 +5,22 @@ summary: "Supply-chain shenanigans with Anacron, Eclipse Temurin, AdalFlow, and 
 description: "This week at Atomdrift, we hit 97.8% on our zero-day benchmark, added unified diff parsing and Kubernetes support, and shipped 21,500 more rules."
 ---
 
+<aside class="listening-inlet" aria-label="Listening to this week">
+  <img src="/assets/images/my-arms-your-hearse.jpg" alt="Opeth — My Arms, Your Hearse album cover" width="316" height="316" loading="lazy" data-no-thumb>
+  <div class="listening-inlet-meta">
+    <span class="listening-inlet-eyebrow">
+      <svg class="listening-inlet-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M6 12.5V3.75l7-1.5v8.75"/>
+        <circle cx="4.25" cy="12.5" r="1.75"/>
+        <circle cx="11.25" cy="11" r="1.75"/>
+      </svg>
+      Listening to this week
+    </span>
+    <strong class="listening-inlet-album">My Arms, Your Hearse</strong>
+    <span class="listening-inlet-artist">Opeth <span class="listening-inlet-year">&middot; 1998</span></span>
+  </div>
+</aside>
+
 We knew Christmas would be a wild week this year, but not quite like this! We took it easy over the holidays, but still detected over 1,500 supply-chain attacks — mostly the usual typosquatting junk, but also some particularly wild ones. **On Christmas Eve, we also hit a new high in our [zero-day benchmark](/compare/), catching 97.8% of samples with 0% false positives.**
 
 ## This week in Supply-Chain Shenanigans
@@ -17,7 +33,7 @@ TL;DR, this was a simple privesc backdoor hiding in the cron implementation used
 
 We've been demoing differential analysis for months via the [isomer PoC](/isomer/), but this attack kicked the effort into high gear. Expect to see it land in the next release.
 
-[Debian source package](https://sha256.is/file/376c5b2852a8791eef9bfaa893c670925ea8e857e538046f1dc0fc58defe5c34) · [Ubuntu package](https://sha256.is/file/9c9892bd309f019c9146dfda9fedb0952c26981ddc6df718d1220ef6d6a6cad8)
+Examples: [Debian source package](https://sha256.is/file/376c5b2852a8791eef9bfaa893c670925ea8e857e538046f1dc0fc58defe5c34), [Ubuntu package](https://sha256.is/file/9c9892bd309f019c9146dfda9fedb0952c26981ddc6df718d1220ef6d6a6cad8)
 
 ### Eclipse Temurin — Enterprise Java pwned
 
@@ -25,7 +41,7 @@ With [over a billion downloads and Docker pulls](https://adoptium.net/), Eclipse
 
 In replay, [Atomdrift Scan](/scan/) blocked one of the installer workflows with rules we had **33h50m before [SafeDep's report](https://github.com/adoptium/infrastructure/issues/4634)**. We missed the Azure workflow they reported first.
 
-[GitHub Actions workflow](https://sha256.is/file/ed64e4bfa915b79deb75e7007205f3ef9c2acb8728b0d15b8a1bf70154fac00b) · [Signed download manifest](https://sha256.is/file/9347a6fa77bc4a6f17b6ca474a76043c3d0366368e132b60d43defcf9ec18222)
+Examples: [GitHub Actions workflow](https://sha256.is/file/ed64e4bfa915b79deb75e7007205f3ef9c2acb8728b0d15b8a1bf70154fac00b), [Signed download manifest](https://sha256.is/file/9347a6fa77bc4a6f17b6ca474a76043c3d0366368e132b60d43defcf9ec18222)
 
 ### AdalFlow — Not another AI framework compromise :(
 
@@ -33,7 +49,7 @@ AI frameworks continue to be popular targets for attackers. Is it because of poo
 
 [AdalFlow](https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack) (~7,700 monthly downloads) shipped nine compromised releases on PyPI. Importing any of them installed a credential stealer. Our first hostile rule match on 1.1.5 dates back to **62h57m before [StepSecurity's report](https://github.com/SylphAI-Inc/AdalFlow/issues/532)**. In replay, we could block 1.1.5 at least 14 hours before the report and all nine wheels by the next morning.
 
-[AdalFlow 1.1.5 wheel](https://sha256.is/file/d6f8f40b74b74a3a1f79d7e69b073b9a7b93ba6992654eb495be37b8ca623459) · [The credential stealer](https://sha256.is/file/f22605519aeca2d729e259a4683cde6e619f48acc2cd79f557362b1a181affaa)
+Examples: [AdalFlow 1.1.5 wheel](https://sha256.is/file/d6f8f40b74b74a3a1f79d7e69b073b9a7b93ba6992654eb495be37b8ca623459), [The credential stealer](https://sha256.is/file/f22605519aeca2d729e259a4683cde6e619f48acc2cd79f557362b1a181affaa)
 
 ### QuickFetch — Credit card skimming via 3rd-party JavaScript
 
@@ -41,7 +57,7 @@ You know how you have to track your list of subprocessors for compliance reasons
 
 Our first suspicious findings on the UserWay and ArrowPOS samples came December 23, **a day after Sansec's roundup**. Neither sample triggered an offline block. [OpenHash](https://sha256.is/) now flags UserWay's widget as hostile based on three threat feeds.
 
-[UserWay widget](https://sha256.is/file/29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a) · [ArrowPOS ordering bundle](https://sha256.is/file/1ba5b0ecd68107f0f82a99b6682e4ff20a2a39977111c587988395b618288860)
+Examples: [UserWay widget](https://sha256.is/file/29dc89246a8c1037735d668a982816f4ca3524a5d24f73faa187ff5d0c610c5a), [ArrowPOS ordering bundle](https://sha256.is/file/1ba5b0ecd68107f0f82a99b6682e4ff20a2a39977111c587988395b618288860)
 
 ## What's Up at Atomdrift?
 
