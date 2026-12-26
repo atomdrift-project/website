@@ -1661,6 +1661,20 @@ a.news-tag:hover {
   line-height: 1.7;
 }
 
+.post-body .sample-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.post-body .sample-label::before {
+  content: "";
+  width: 1.1em;
+  height: 0.75em;
+  background: var(--toxic-dark);
+  clip-path: polygon(0 42%, 76% 42%, 55% 11%, 63% 0, 100% 50%, 63% 100%, 55% 89%, 76% 58%, 0 58%);
+}
+
 .post-body h2 {
   font-family: 'Oxanium', sans-serif;
   font-size: 20.5px;
