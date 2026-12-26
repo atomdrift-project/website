@@ -63,11 +63,11 @@ While I'd love to say we nailed this attack ahead of time, our rules didn't flag
 
 We've been cooking with gas this week!
 
-- **Patch file parsing** — Atomdrift Scan v3.4 adds support for unified diff files. This, uncoincidentally, is the format the Anacron attack used to distribute its source code.
 - **[Kubernetes support](/scan/kubernetes/)** — Thanks to some help from our friends at Chainguard, we're now Kubernetes compatible! We publish new open-source airgap-friendly images every day and new images for our Zero-Day Feed users every 15 minutes.
 - **Holy Optimization, Batman!** Users said v3 took up too many resources, and we listened. v3.4 is now 20× faster for offline scanning and requires 45% less memory.
 - **21,500 more rules!** Specific areas of investment include detection for pull requests that steal CI secrets, counterfeit LLM models, PyPI credential collectors, and fake agent skills that distribute infostealers.
 - **[Hood](/hood/)**, our under-the-radar open-source developer firewall, recently graduated to stable after months of simmering in our repos. The latest release includes malware detection for Debian APT users.
+- **Patch file parsing** — Atomdrift Scan v3.4 adds support for unified diff files. This, uncoincidentally, is the format the Anacron attack used to distribute its source code.
 - **Better Atom feeds** — After learning how you were using the OpenHash Atom feeds, we've tuned them for threat intelligence pipelines. Let us know how we did!
 
 ## What's next?
