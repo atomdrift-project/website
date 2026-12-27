@@ -2119,15 +2119,25 @@ a.news-tag:hover {
   }
 }
 
+.scan-overview .install-block {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  color: var(--carbon);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-bottom: 20px;
+}
+
+.scan-overview .install-block span { color: var(--iron); }
+.scan-overview code { white-space: nowrap; }
+
 .scan-screenshot {
   margin: 22px 0 24px;
-  max-width: 540px;
 }
 
 .release-screenshot {
   float: right;
   width: min(410px, 43%);
-  max-width: none;
   margin: 2px 0 20px 32px;
 }
 
@@ -2408,47 +2418,37 @@ a.news-tag:hover {
 }
 
 /* ========== DOCS ========== */
-/* Doc entry points on a project page: three cards, the first the main path. */
-.doc-paths {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin: 24px 0 28px;
-}
+/* Guide links in the project sidebar */
 .doc-paths a {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 14px 16px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 2px 12px;
+  padding: 12px 0;
   color: var(--iron);
   font-size: 14px;
   line-height: 1.45;
-  text-decoration: none;
-  transition: border-color 0.2s, background 0.2s;
 }
-.doc-paths a strong {
+.doc-paths a + a { border-top: 1px solid var(--border); }
+.doc-paths svg {
+  grid-row: span 2;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  stroke: var(--atomdrift-blue);
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.doc-paths strong {
   color: var(--carbon);
   font-size: 15px;
   font-weight: 600;
 }
-.doc-paths a strong span { display: inline-block; transition: transform 0.2s; }
-.doc-paths a:hover { border-color: var(--atomdrift-blue); }
-.doc-paths a:hover strong span { transform: translateX(3px); }
-.doc-paths a.primary {
-  background: var(--carbon);
-  border-color: var(--carbon);
-  color: #d4d4d8;
-}
-.doc-paths a.primary strong { color: var(--white); }
-.doc-paths a.primary:hover { background: var(--graphite); border-color: var(--graphite); }
-.doc-paths a:focus-visible { outline: 2px solid var(--atomdrift-blue); outline-offset: 2px; }
-@media (max-width: 700px) {
-  .doc-paths { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .doc-paths a, .doc-paths a strong span { transition: none; }
+.doc-paths a:hover { text-decoration: none; }
+.doc-paths a:is(:hover, :focus-visible) strong {
+  color: var(--atomdrift-blue);
+  text-decoration: underline;
 }
 
 .docs-nav {

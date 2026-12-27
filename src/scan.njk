@@ -1,151 +1,181 @@
 ---
 layout: base.njk
-title: "Atomdrift Scan — Open-source local malware scanner"
+title: "Atomdrift Scan — Open-source malware scanner"
+description: "Atomdrift Scan uses machine learning to detect zero-day attacks on the software supply chain. Scan files, packages, URLs, and running processes on your own machine."
 tool: scan
 ---
 
 <div class="main">
-  <div class="content" data-pagefind-body>
+  <div class="content scan-overview" data-pagefind-body>
 
     <div class="project-header">
       <h1 class="project-title"><img src="/assets/images/scan.svg" alt="Atomdrift Scan" class="proj-logo"></h1>
       <span class="badge badge-stable">stable</span>
     </div>
     {% include "docs-nav.njk" %}
-    <p>Atomdrift Scan is a local malware scanner built for the software
-    supply chain: the package that landed on npm an hour ago, the binary in
-    a vendor tarball, the thing a coworker just ran with <code>curl | sh</code>.
-    Hand it a path, a PURL, a URL, or a process. It decomposes what it finds,
-    scores it, and exits with a status code your CI can act on.
-    <em>(Scan was previously released as litmus.)</em></p>
 
-    <nav class="doc-paths" aria-label="Scan documentation">
-      <a href="/scan/getting-started/" class="primary">
-        <strong>Get started <span aria-hidden="true">&rarr;</span></strong>
-        <span>Install, run a first scan, see a detection.</span>
-      </a>
-      <a href="/scan/integration/#ci-recipes">
-        <strong>Add it to CI <span aria-hidden="true">&rarr;</span></strong>
-        <span>GitHub Actions and GitLab recipes that gate on the exit code.</span>
-      </a>
-      <a href="/scan/docs/">
-        <strong>All documentation <span aria-hidden="true">&rarr;</span></strong>
-        <span>Results, sensitivity, JSON output, server API, privacy.</span>
-      </a>
-    </nav>
+    <p>Atomdrift Scan is an open-source malware scanner that uses machine
+    learning to detect zero-day attacks on the software supply chain.
+    It runs on your CPU and supports 170+ file formats, from C and Lua
+    source code to npm packages and ELF binaries.</p>
+
+    {% set scan = scoreboard.all.rows | find("key", "ascan") %}
+    {% if scan and scoreboard.all.bad %}
+    <p>With the open-source rules, Scan flagged
+    <strong>{{ (scan.hostile + scan.suspicious) | pct1 }}%</strong> of the
+    zero-day malware samples in our <a href="/compare/">latest comparison</a>.</p>
+    {% endif %}
 
     <figure class="scan-screenshot">
-      <a href="/assets/images/scan-screenshot.png" title="Open full-size screenshot"><img src="/assets/images/scan-screenshot.png" alt="Atomdrift Scan v3.0.0 terminal output detecting a hostile VBScript webshell, a SPARC64 ELF IoT bot, and a trojanized VS Code extension in 4.7 seconds" width="1652" height="1956"></a>
+      <a href="/assets/images/scan-screenshot.png" title="Open full-size screenshot">
+        <img src="/assets/images/scan-screenshot.png" alt="In 4.7 seconds, atomscan ~/Downloads flags a VBScript web shell, a SPARC64 bot, and the Pink Slime VS Code extension as hostile." width="1652" height="1956">
+      </a>
     </figure>
 
-    <p>We have a <a href="/survey">speedy 5-question survey</a> to learn how
-    &amp; why you are using Atomdrift, and what improvements we should make. We
-    would love to hear from you! 🙏</p>
-    <p>Your files never leave your machine. <a href="/cleave/">cleave</a> extracts
-    what each file can do and <a href="/azoth/">azoth</a> scores those
-    capabilities on your CPU. No cloud scanner, no API key, no GPU, no telemetry. The models
-    retrain continuously from new samples, threat feeds, and published
-    research, and ship about 1,000 rule updates a day.</p>
-    <p>Sensitivity is a false-positive rate, not a dial labelled medium.
-    The default sensitivity level, 5, uses the model's recommended
-    false-positive-rate level: currently 500 false positives per 100 million
-    benign files. Sensitivity levels <code>-0</code> through <code>-9</code>
-    halve or double it a level at a time, and <code>--fpr N</code> sets the
-    false-positive-rate level directly. Go higher when missing something costs
-    more than a second look.
-    <a href="/scan/integration/#choose-a-sensitivity-level">How the levels work &rarr;</a></p>
-    <p>Measured daily against live zero-day malware, next to
-    VirusTotal, Socket, ClamAV, and others.
-    <a href="/compare/">See the numbers &rarr;</a></p>
+    <h2>How it works</h2>
+    <p>Take Pink Slime, the last file in the scan above. What’s a VS Code
+    color theme doing with Windows Task Scheduler?</p>
 
-    <h2>Capabilities</h2>
-    <ul class="feature-list">
-      <li><strong>File scanning:</strong> files, directories, archives, PURLs, and URLs</li>
-      <li><strong>Process scanning:</strong> running processes, via their on-disk image. Memory-resident analysis is not implemented yet.</li>
-      <li><strong>Explainable verdicts:</strong> every score ships with a ranked list of the capabilities that drove it</li>
-      <li><strong>Optional LLM second opinion:</strong> <code>--llm</code> sends the extracted evidence to an OpenAI-compatible endpoint and blends the answer with the ML verdict</li>
-      <li><strong>Pluggable models:</strong> <code>--model-dir</code> swaps in any bundle trained on cleave's capability schema</li>
-    </ul>
+    <p>Inside the extension, <a href="/cleave/">cleave</a> found a native
+    Node.js add-on called <code>theme.node</code>. It contains code to
+    register a scheduled task and delete itself. We didn’t have to run
+    the extension to find either behavior.</p>
 
-    <p><strong>Network behavior.</strong> Analysis is local. The CLI touches
-    the network to update its rules and models and check for new releases, to
-    look up hashes and public package names in <a href="https://sha256.is/">OpenHash</a>, and to follow the packages
-    and URLs a sample references, so a clean wrapper cannot hide a dirty
-    payload. <code>--local</code> skips OpenHash; <code>--offline</code> turns
-    everything off. <a href="/scan/privacy/">Every connection, listed &rarr;</a></p>
+    <p>We use <a href="https://github.com/atomdrift-project/traits">over 200,000
+    deterministic rules</a> to break files down into <em>behavioral atoms</em>
+    like these. Our <a href="/azoth/">LightGBM models</a> recognize combinations
+    of atoms we’ve seen in other malware. That’s how we can
+    <a href="/scan/how-it-works/">detect malware we’ve never seen before</a>.</p>
 
-    <h2>Install</h2>
+    <p>We scan fresh samples from threat feeds every day. When we miss one,
+    we use reinforcement learning to improve our rules.</p>
 
-    <p>Installer (macOS, Linux, BSD, Solaris, illumos, and Android):</p>
-    <pre class="install-block">curl -fsSL https://install.atomdrift.org/scan.sh | sh</pre>
+    <h2 id="install">Install</h2>
+    <p><strong>macOS, Linux, BSD, illumos, and Android</strong></p>
+    <pre class="install-block">curl -fsSL https://install.atomdrift.org/<wbr>scan.sh | sh</pre>
 
-    <p>On macOS and Linux the installer hands off to Homebrew when it finds
-    one, so Homebrew manages upgrades, PATH, and dependencies. Pass
-    <code>--method binary</code> to use the prebuilt release directly.</p>
+    <p><strong>Windows PowerShell</strong></p>
+    <pre class="install-block">irm https://install.atomdrift.org/<wbr>scan.ps1 | iex</pre>
 
-    <p>Windows PowerShell:</p>
-    <pre class="install-block">irm https://install.atomdrift.org/scan.ps1 | iex</pre>
-
-    <p>Every supported platform, requirement, and release download is on the
-    <a href="https://install.atomdrift.org/">install page</a>.</p>
-
-    <p>From source:</p>
-    <pre class="install-block">
-git clone --depth 1 https://github.com/atomdrift-project/scan.git
+    <p>Or, if you have <a href="https://rust-lang.org/">Rust</a> installed
+    and 15 minutes to spare, build it from source.</p>
+    <pre class="install-block">git clone --depth 1 https://github.com/<wbr>atomdrift-project/scan.git
 cd scan
-make install
-</pre>
+make install</pre>
+
+    <p>You can also download a <a href="https://install.atomdrift.org/">prebuilt
+    binary</a> or use a <a href="/scan/containers/">container image</a> that
+    includes the rules and models.</p>
 
     <h2>Usage</h2>
-    <pre class="install-block">$ atomscan &lt;path&gt;
-$ atomscan -f json &lt;path&gt;    # machine-readable output
-$ atomscan purl npm/left-pad@1.3.0
-$ atomscan url https://example.com/download</pre>
+    <p>Try <code>atomscan</code> on your Downloads directory. It scans
+    subdirectories and unpacks archives automatically.</p>
+    <pre class="install-block">atomscan ~/Downloads</pre>
 
-    <p>Exit codes, so CI needs no parsing:</p>
-    <pre class="install-block">0 benign   1 hostile   2 suspicious   3 analysis error   4 incomplete rule set; re-run</pre>
+    <p>The first scan downloads the rules, models, and known-file filters.
+    A clean scan prints one line. If we flag a file,
+    <a href="/scan/results/">the report shows you why</a>. For another
+    opinion, use <a href="/scan/llm/"><code>--llm</code></a> with a local
+    or hosted model.</p>
 
-    <p>The first scan downloads the model, rule, and bloom-filter bundles.
-    <code>atomscan version</code> prints the exact inventory installed.</p>
+    <p>Want to <a href="/scan/packages/">check a package</a> before you install
+    it? Give <code>atomscan</code> a Package URL (PURL). It’ll fetch the release
+    from the registry and scan it without running any install scripts.</p>
+    <pre class="install-block"><span># Scan an npm package by version</span>
+atomscan purl npm/left-pad@1.3.0
 
-    <p style="margin-top: 12px; font-size: 0.8125rem;">For deeper binary analysis, install
-    <a href="https://upx.github.io/">UPX</a> (unpacking),
-    <a href="https://github.com/dscharrer/innoextract">innoextract</a> (Inno Setup installers), and upstream
-    <a href="https://7-zip.org/">7-Zip</a> (disk images; p7zip cannot read APFS, so
-    <code>.dmg</code> contents go unscanned).</p>
+<span># Fetch and scan a URL</span>
+atomscan url https://example.com/download
 
+<span># Scan running executables on disk</span>
+atomscan ps
+
+<span># Get the results as JSON</span>
+atomscan -f json /bin/ls</pre>
+
+    <p>In <a href="/scan/integration/#ci-recipes">CI</a>, run <code>atomscan .</code>
+    and check the <a href="/scan/integration/#gate-on-the-exit-code">exit code</a>.
+    For a per-file report, use <a href="/scan/json/">JSON output</a>.</p>
+    <ul>
+      <li><code>0</code> Clean scan</li>
+      <li><code>1</code> Hostile file detected</li>
+      <li><code>2</code> Suspicious or dual-use file detected</li>
+      <li><code>3</code> A file couldn’t be scanned</li>
+      <li><code>4</code> Some YARA rules failed to load or run</li>
+    </ul>
+
+    <h2>Sensitivity</h2>
+    <p>We use gzip-style sensitivity levels, from <code>-0</code> through
+    <code>-9</code>. Start at the default, <code>-5</code>. Turn it up to
+    catch more malware or down to get fewer false positives.</p>
+
+    <p>To <a href="/scan/integration/#choose-a-sensitivity-level">set a
+    false-positive rate</a> directly, use <code>--fpr N</code>. For example,
+    <code>--fpr 500</code> targets 500 false positives per 100 million benign files.</p>
+
+    <h2>Scanning offline</h2>
+    <p>We don’t collect telemetry. By default, <code>atomscan</code>
+    checks for updates, looks up file hashes and public package names in
+    <a href="https://sha256.is/">OpenHash</a>, and
+    <a href="/scan/packages/#following-references">follows dependencies and downloads</a>
+    it finds in the code.</p>
+    <p>Use <code>--local</code> to skip OpenHash. Once you have the rules and
+    models, <code>--offline</code> turns off <a href="/scan/privacy/">all network
+    access</a>. You can even <a href="/scan/privacy/#scanning-offline">scan on
+    an air-gapped machine</a>.</p>
+
+    <h2>Feedback</h2>
+    <p>What are you scanning? What did we miss? We’d love to hear from
+    you in our <a href="/survey">five-question survey</a>.</p>
   </div>
 
   <aside class="sidebar" aria-label="Project links">
+    <h3 id="scan-guides">Guides</h3>
+    <nav class="doc-paths" aria-labelledby="scan-guides">
+      <a href="/scan/getting-started/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>
+        <strong>Getting started</strong>
+        <span>Install and run your first scan</span>
+      </a>
+      <a href="/scan/results/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10l2 2 4-4"/></svg>
+        <strong>Understanding results</strong>
+        <span>See why a file was flagged</span>
+      </a>
+      <a href="/scan/packages/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>
+        <strong>Packages and dependencies</strong>
+        <span>Check a package before installing it</span>
+      </a>
+      <a href="/scan/integration/#ci-recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 7.5v9m12-9V9a4 4 0 0 1-4 4h-4a4 4 0 0 0-4 4"/></svg>
+        <strong>CI and automation</strong>
+        <span>GitHub Actions and GitLab CI</span>
+      </a>
+    </nav>
 
-    <h3>Links</h3>
+    <h3>On GitHub</h3>
     <ul>
-      <li><a href="/scan/docs/">Documentation</a></li>
       <li><a href="https://github.com/atomdrift-project/scan">Source code</a></li>
       <li><a href="https://github.com/atomdrift-project/scan/releases">Releases</a></li>
       <li><a href="https://github.com/atomdrift-project/scan/issues">Bug tracker</a></li>
-    </ul>
-
-    <h3>Contributing</h3>
-    <ul>
-      <li><a href="https://github.com/atomdrift-project/scan">Fork on GitHub</a></li>
-      <li><a href="https://github.com/atomdrift-project/scan/issues">Open an issue</a></li>
+      <li><a href="https://github.com/atomdrift-project/scan/blob/main/.github/CONTRIBUTING.md">Contributing</a></li>
     </ul>
 
     <h3>Project info</h3>
     <dl class="stats">
       <dt>Version</dt><dd><a href="https://github.com/atomdrift-project/scan/releases/tag/v3.4.2">3.4.2</a></dd>
-      <dt>Release Date</dt><dd>2026-12-26</dd>
+      <dt>Released</dt><dd>2026-12-26</dd>
       <dt>License</dt><dd>Apache 2.0</dd>
       <dt>Language</dt><dd>Rust</dd>
     </dl>
 
     <h3>Related</h3>
     <ul>
-      <li><a href="/azoth/">azoth</a> — the AI model</li>
-      <li><a href="/cleave/">cleave</a> — deep static analysis</li>
+      <li><a href="/cleave/">cleave</a> — capability extraction</li>
       <li><a href="/stng/">stng</a> — string extraction</li>
+      <li><a href="/azoth/">azoth</a> — trained model bundle</li>
+      <li><a href="https://sha256.is/">OpenHash</a> — sample corpus</li>
     </ul>
-
   </aside>
 </div>
