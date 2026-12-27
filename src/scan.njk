@@ -16,14 +16,54 @@ tool: scan
 
     <p>Atomdrift Scan is an open-source malware scanner that uses machine
     learning to detect zero-day attacks on the software supply chain.
-    It runs on your CPU and supports 170+ file formats, from C and Lua
-    source code to npm packages and ELF binaries.</p>
+    We support 170+ file formats, from C and Lua to npm packages and ELF binaries.</p>
 
-    {% set scan = scoreboard.all.rows | find("key", "ascan") %}
-    {% if scan and scoreboard.all.bad %}
-    <p>With the open-source rules, Scan flagged
-    <strong>{{ (scan.hostile + scan.suspicious) | pct1 }}%</strong> of the
-    zero-day malware samples in our <a href="/compare/">latest comparison</a>.</p>
+    <p>Scan runs on your CPU, even <a href="/scan/privacy/#scanning-offline">offline</a>.
+    <a href="#install">Give it a spin <span aria-hidden="true">&darr;</span></a></p>
+
+    {% set malware = scoreboard.scan.malware %}
+    {% set good = scoreboard.scan.knownGood %}
+    {% if malware and good %}
+    <div class="scan-benchmark">
+      <table>
+        <caption><strong>Open-source feed with OpenHash</strong> <span>{{ scoreboard.dateRange }}</span></caption>
+        <thead>
+          <tr>
+            <th scope="col">Verdict</th>
+            <th scope="col">Malware ({{ malware.total }})</th>
+            <th scope="col">Known good ({{ good.total }})</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Hostile</th><td>{{ malware.hostile }}</td><td>{{ good.hostile }}</td></tr>
+          <tr><th scope="row">Suspicious</th><td>{{ malware.suspicious }}</td><td>{{ good.suspicious }}</td></tr>
+          <tr><th scope="row">Benign</th><td>{{ malware.benign }}</td><td>{{ good.benign }}</td></tr>
+          {% if malware.noVerdict or good.noVerdict %}
+          <tr><th scope="row">No verdict</th><td>{{ malware.noVerdict }}</td><td>{{ good.noVerdict }}</td></tr>
+          {% endif %}
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Flagged</th>
+            <td>{{ malware.flagged }} ({{ malware.percent | pct1 }}%)</td>
+            <td>{{ good.flagged }} ({{ good.percent | pct1 }}%)</td>
+          </tr>
+        </tfoot>
+      </table>
+      <details>
+        <summary>How we test</summary>
+        <p>Twice a day we scan fresh malware from threat feeds and a separate
+        set of known-good files. Only the first scan of each file counts
+        for this period.{% if battle.malware_age.n %} For malware, the median
+        time between our first sighting and the scan was
+        {{ battle.malware_age.median_hours | pct1 }}&nbsp;hours.{% endif %}</p>
+        <p>Here, “flagged” includes hostile and suspicious verdicts. Our
+        <a href="/compare/#compare-competitive">comparison</a> counts only hostile
+        verdicts on known-good files as false positives. We test the
+        <a href="/compare/#zero-day-feed-note">commercial Zero-Day Feed</a> separately.</p>
+      </details>
+      <a href="/compare/#compare-competitive">Compare scanners <span aria-hidden="true">&rarr;</span></a>
+    </div>
     {% endif %}
 
     <figure class="scan-screenshot">
@@ -33,55 +73,47 @@ tool: scan
     </figure>
 
     <h2>How it works</h2>
-    <p>Take Pink Slime, the last file in the scan above. What’s a VS Code
-    color theme doing with Windows Task Scheduler?</p>
+    <p>Take Pink Slime, the last file above. What’s a VS Code color theme
+    doing with Windows Task Scheduler?</p>
 
-    <p>Inside the extension, <a href="/cleave/">cleave</a> found a native
-    Node.js add-on called <code>theme.node</code>. It contains code to
-    register a scheduled task and delete itself. We didn’t have to run
-    the extension to find either behavior.</p>
+    <p>Inside the extension, <a href="/cleave/">cleave</a> found
+    <code>theme.node</code>, a native Node.js add-on with code to register a
+    scheduled task and delete itself.</p>
 
-    <p>We use <a href="https://github.com/atomdrift-project/traits">over 200,000
-    deterministic rules</a> to break files down into <em>behavioral atoms</em>
-    like these. Our <a href="/azoth/">LightGBM models</a> recognize combinations
-    of atoms we’ve seen in other malware. That’s how we can
-    <a href="/scan/how-it-works/">detect malware we’ve never seen before</a>.</p>
+    <p>We use <a href="https://github.com/atomdrift-project/traits">200,000+
+    deterministic rules</a> to break files down into
+    <a href="/scan/how-it-works/">behavioral atoms</a> like these. Our
+    LightGBM ensembles look for combinations we’ve seen in malware before.</p>
 
-    <p>We scan fresh samples from threat feeds every day. When we miss one,
-    we use reinforcement learning to improve our rules.</p>
+    <p>Scheduling a task leaves different clues in a PowerShell script and
+    a Windows binary. That’s why <a href="/azoth/">azoth</a> combines a
+    general model with specialists for file groups and individual formats.</p>
 
     <h2 id="install">Install</h2>
-    <p><strong>macOS, Linux, BSD, illumos, and Android</strong></p>
+    <p>On macOS, Linux, BSD, illumos, or Android, YOLO it with our
+    <a href="https://install.atomdrift.org/scan.sh">shell script</a>.</p>
     <pre class="install-block">curl -fsSL https://install.atomdrift.org/<wbr>scan.sh | sh</pre>
 
     <p><strong>Windows PowerShell</strong></p>
     <pre class="install-block">irm https://install.atomdrift.org/<wbr>scan.ps1 | iex</pre>
 
     <p>Or, if you have <a href="https://rust-lang.org/">Rust</a> installed
-    and 15 minutes to spare, build it from source.</p>
+    and 15 minutes to spare, build it from a Git checkout.</p>
     <pre class="install-block">git clone --depth 1 https://github.com/<wbr>atomdrift-project/scan.git
 cd scan
 make install</pre>
 
-    <p>You can also download a <a href="https://install.atomdrift.org/">prebuilt
-    binary</a> or use a <a href="/scan/containers/">container image</a> that
-    includes the rules and models.</p>
-
     <h2>Usage</h2>
-    <p>Try <code>atomscan</code> on your Downloads directory. It scans
-    subdirectories and unpacks archives automatically.</p>
+    <p>Start with your Downloads directory. <code>atomscan</code> walks
+    subdirectories and unpacks archives.</p>
     <pre class="install-block">atomscan ~/Downloads</pre>
 
     <p>The first scan downloads the rules, models, and known-file filters.
-    A clean scan prints one line. If we flag a file,
-    <a href="/scan/results/">the report shows you why</a>. For another
-    opinion, use <a href="/scan/llm/"><code>--llm</code></a> with a local
-    or hosted model.</p>
+    A clean scan prints one line. To see what happens when we flag a file,
+    <a href="/scan/getting-started/#see-a-detection">try the test script</a>
+    and <a href="/scan/results/#reading-a-card">read the verdict</a>.</p>
 
-    <p>Want to <a href="/scan/packages/">check a package</a> before you install
-    it? Give <code>atomscan</code> a Package URL (PURL). It’ll fetch the release
-    from the registry and scan it without running any install scripts.</p>
-    <pre class="install-block"><span># Scan an npm package by version</span>
+    <pre class="install-block"><span># Check an npm package before installing it</span>
 atomscan purl npm/left-pad@1.3.0
 
 <span># Fetch and scan a URL</span>
@@ -90,43 +122,33 @@ atomscan url https://example.com/download
 <span># Scan running executables on disk</span>
 atomscan ps
 
-<span># Get the results as JSON</span>
-atomscan -f json /bin/ls</pre>
+<span># Get a JSON report for CI</span>
+atomscan -f json .</pre>
 
-    <p>In <a href="/scan/integration/#ci-recipes">CI</a>, run <code>atomscan .</code>
-    and check the <a href="/scan/integration/#gate-on-the-exit-code">exit code</a>.
-    For a per-file report, use <a href="/scan/json/">JSON output</a>.</p>
-    <ul>
-      <li><code>0</code> Clean scan</li>
-      <li><code>1</code> Hostile file detected</li>
-      <li><code>2</code> Suspicious or dual-use file detected</li>
-      <li><code>3</code> A file couldn’t be scanned</li>
-      <li><code>4</code> Some YARA rules failed to load or run</li>
-    </ul>
+    <p>We don’t collect telemetry. By default, <code>atomscan</code> checks
+    hashes and public package names
+    against <a href="https://sha256.is/">OpenHash</a> and
+    <a href="/scan/packages/#following-references">follows dependencies and downloads</a>.
+    Use <code>--local</code> to skip OpenHash or <code>--offline</code> to
+    <a href="/scan/privacy/">disable all network access</a>.</p>
 
-    <h2>Sensitivity</h2>
-    <p>We use gzip-style sensitivity levels, from <code>-0</code> through
-    <code>-9</code>. Start at the default, <code>-5</code>. Turn it up to
-    catch more malware or down to get fewer false positives.</p>
+    <p>In <a href="/scan/integration/#ci-recipes">CI</a>, check the
+    <a href="/scan/integration/#gate-on-the-exit-code">exit code</a>.
+    A completed scan returns <code>0</code> for a clean run, <code>1</code>
+    for hostile files, or <code>2</code> for suspicious or dual-use files.</p>
 
-    <p>To <a href="/scan/integration/#choose-a-sensitivity-level">set a
-    false-positive rate</a> directly, use <code>--fpr N</code>. For example,
-    <code>--fpr 500</code> targets 500 false positives per 100 million benign files.</p>
+    <h2>What we miss</h2>
+    <p>We never run the code we scan, so we can miss a payload generated
+    at runtime. A password-protected archive can also
+    <a href="/scan/how-it-works/#limits">hide files from us</a>.</p>
 
-    <h2>Scanning offline</h2>
-    <p>We don’t collect telemetry. By default, <code>atomscan</code>
-    checks for updates, looks up file hashes and public package names in
-    <a href="https://sha256.is/">OpenHash</a>, and
-    <a href="/scan/packages/#following-references">follows dependencies and downloads</a>
-    it finds in the code.</p>
-    <p>Use <code>--local</code> to skip OpenHash. Once you have the rules and
-    models, <code>--offline</code> turns off <a href="/scan/privacy/">all network
-    access</a>. You can even <a href="/scan/privacy/#scanning-offline">scan on
-    an air-gapped machine</a>.</p>
+    <p>We get false positives, too. You can
+    <a href="/scan/integration/#choose-a-sensitivity-level">tune sensitivity</a>
+    with gzip-style levels (<code>-0</code> through <code>-9</code>, default
+    <code>-5</code>) or set a target false-positive rate with <code>--fpr N</code>.</p>
 
-    <h2>Feedback</h2>
-    <p>What are you scanning? What did we miss? We’d love to hear from
-    you in our <a href="/survey">five-question survey</a>.</p>
+    <p><a href="/scan/faq/#it-flagged-a-tool-i-trust-why">Tell us what we got wrong</a>
+    or take our <a href="/survey">five-question survey</a>. We’d love to hear from you!</p>
   </div>
 
   <aside class="sidebar" aria-label="Project links">

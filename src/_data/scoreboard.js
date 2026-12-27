@@ -13,6 +13,18 @@ const historyDays = 30; // the trend spans longer than the scoreboard's window
 const scored = (row) => ["hostile", "suspicious", "benign", "nodata", "errored", "unsupported"]
   .reduce((n, tier) => n + (row[tier] || 0), 0);
 
+// The Scan overview shows the open-source scanner's verdicts on both sets.
+// A suspicious result counts as a flag on either set, including known-good files.
+function scanVerdicts(board) {
+  const row = board.leaderboard.find((entry) => entry.scanner === "ascan");
+  const total = row && scored(row);
+  if (!total) return null;
+  const { hostile, suspicious, benign } = row;
+  const flagged = hostile + suspicious;
+  return { total, hostile, suspicious, benign, noVerdict: total - flagged - benign,
+    flagged, percent: 100 * flagged / total };
+}
+
 // Milliseconds as a reader would say them: 340 ms, 4.2 s, 3m 10s.
 function duration(ms) {
   if (ms < 1000) return `${Math.round(ms)} ms`;
@@ -175,6 +187,7 @@ module.exports = function () {
   };
   return {
     all, ecosystems, days, historyDays, headline,
+    scan: { malware: scanVerdicts(detection), knownGood: scanVerdicts(falsePositives) },
     dateRange: period.formatRange(dateFrom, end),
     formats: formatMakeup(battle.samples),
     latency: apiLatency(latency, labels),
