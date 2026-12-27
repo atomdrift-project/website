@@ -18,52 +18,17 @@ tool: scan
     learning to detect zero-day attacks on the software supply chain.
     We support 170+ file formats, from C and Lua to npm packages and ELF binaries.</p>
 
+    {% set result = scoreboard.headline %}
+    {% if result.detected != null %}
+    <p>As of {{ result.asOf | dateDisplay }}, Scan flags
+    <strong>{{ result.detected }}% of zero-day malware</strong>{% if result.usesZeroDayFeed %} with the
+    <a href="/compare/#zero-day-feed-note">Zero-Day Feed</a>{% endif %}{% if result.moreThanVirusTotal %}
+    &mdash; {{ result.moreThanVirusTotal }}% more than VirusTotal{% endif %} in our tests.
+    It works <a href="/scan/privacy/#scanning-offline">offline</a>, too!
+    <a href="/compare/#compare-competitive">See results&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+    {% else %}
     <p>Scan runs on your CPU, even <a href="/scan/privacy/#scanning-offline">offline</a>.
     <a href="#install">Give it a spin <span aria-hidden="true">&darr;</span></a></p>
-
-    {% set malware = scoreboard.scan.malware %}
-    {% set good = scoreboard.scan.knownGood %}
-    {% if malware and good %}
-    <div class="scan-benchmark">
-      <table>
-        <caption><strong>Open-source feed with OpenHash</strong> <span>{{ scoreboard.dateRange }}</span></caption>
-        <thead>
-          <tr>
-            <th scope="col">Verdict</th>
-            <th scope="col">Malware ({{ malware.total }})</th>
-            <th scope="col">Known good ({{ good.total }})</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Hostile</th><td>{{ malware.hostile }}</td><td>{{ good.hostile }}</td></tr>
-          <tr><th scope="row">Suspicious</th><td>{{ malware.suspicious }}</td><td>{{ good.suspicious }}</td></tr>
-          <tr><th scope="row">Benign</th><td>{{ malware.benign }}</td><td>{{ good.benign }}</td></tr>
-          {% if malware.noVerdict or good.noVerdict %}
-          <tr><th scope="row">No verdict</th><td>{{ malware.noVerdict }}</td><td>{{ good.noVerdict }}</td></tr>
-          {% endif %}
-        </tbody>
-        <tfoot>
-          <tr>
-            <th scope="row">Flagged</th>
-            <td>{{ malware.flagged }} ({{ malware.percent | pct1 }}%)</td>
-            <td>{{ good.flagged }} ({{ good.percent | pct1 }}%)</td>
-          </tr>
-        </tfoot>
-      </table>
-      <details>
-        <summary>How we test</summary>
-        <p>Twice a day we scan fresh malware from threat feeds and a separate
-        set of known-good files. Only the first scan of each file counts
-        for this period.{% if battle.malware_age.n %} For malware, the median
-        time between our first sighting and the scan was
-        {{ battle.malware_age.median_hours | pct1 }}&nbsp;hours.{% endif %}</p>
-        <p>Here, “flagged” includes hostile and suspicious verdicts. Our
-        <a href="/compare/#compare-competitive">comparison</a> counts only hostile
-        verdicts on known-good files as false positives. We test the
-        <a href="/compare/#zero-day-feed-note">commercial Zero-Day Feed</a> separately.</p>
-      </details>
-      <a href="/compare/#compare-competitive">Compare scanners <span aria-hidden="true">&rarr;</span></a>
-    </div>
     {% endif %}
 
     <figure class="scan-screenshot">
