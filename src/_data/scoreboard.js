@@ -169,7 +169,6 @@ module.exports = function () {
   const vtDetected = byKey.virustotal ? byKey.virustotal.hostile + byKey.virustotal.suspicious : null;
   const headline = {
     asOf: end,
-    usesZeroDayFeed: primary?.key === "ascan-zero-day",
     detected: primaryDetected != null ? Math.round(primaryDetected) : null,
     moreThanVirusTotal: primaryDetected != null && vtDetected > 0 && primaryDetected > vtDetected
       ? Math.round(100 * (primaryDetected - vtDetected) / vtDetected)
