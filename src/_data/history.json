@@ -1,46 +1,5 @@
 [
   {
-    "at": "2026-11-08T10:07:59.367720328Z",
-    "detection": {
-      "aikido": 0.061224489795918366,
-      "ascan": 0.6326530612244898,
-      "clamav": 0.16326530612244897,
-      "guarddog": 0.12244897959183673,
-      "malcontent": 0.42857142857142855,
-      "malscan": 0,
-      "ossgadget-backdoor": 0,
-      "safedep": 0.10204081632653061,
-      "socket": 0.10204081632653061,
-      "virustotal": 0.5510204081632653
-    },
-    "detected": {
-      "aikido": 0.061224489795918366,
-      "ascan": 0.7755102040816326,
-      "clamav": 0.16326530612244897,
-      "guarddog": 0.12244897959183673,
-      "malcontent": 0.6530612244897959,
-      "malscan": 0,
-      "ossgadget-backdoor": 0.3877551020408163,
-      "safedep": 0.10204081632653061,
-      "socket": 0.10204081632653061,
-      "virustotal": 0.5918367346938775
-    },
-    "false_positive": {
-      "aikido": 0,
-      "ascan": 0,
-      "clamav": 0,
-      "guarddog": 0,
-      "malcontent": 0,
-      "malscan": 0,
-      "ossgadget-backdoor": 0,
-      "safedep": 0,
-      "socket": 0,
-      "virustotal": 0
-    },
-    "bad": 49,
-    "good": 48
-  },
-  {
     "at": "2026-11-08T21:57:13.234364883Z",
     "detection": {
       "aikido": 0.044444444444444446,
@@ -3900,36 +3859,36 @@
   {
     "at": "2026-12-29T09:21:31.841281702Z",
     "detection": {
-      "aikido": 0.08695652173913043,
-      "ascan": 0.9565217391304348,
-      "ascan-local": 0.8260869565217391,
-      "ascan-supporter": 0.9565217391304348,
-      "ascan-zero-day": 0.9565217391304348,
-      "ascan-zero-day-local": 0.8260869565217391,
-      "ascan-zero-day-local-llm": 0.8913043478260869,
-      "clamav": 0.21739130434782608,
-      "guarddog": 0.06521739130434782,
-      "malcontent": 0.32608695652173914,
-      "rl": 0.06521739130434782,
-      "safedep": 0.043478260869565216,
-      "socket": 0.06521739130434782,
-      "virustotal": 0.6956521739130435
+      "aikido": 0.08888888888888889,
+      "ascan": 0.9777777777777777,
+      "ascan-local": 0.8444444444444444,
+      "ascan-supporter": 0.9777777777777777,
+      "ascan-zero-day": 0.9777777777777777,
+      "ascan-zero-day-local": 0.8444444444444444,
+      "ascan-zero-day-local-llm": 0.9111111111111111,
+      "clamav": 0.2222222222222222,
+      "guarddog": 0.044444444444444446,
+      "malcontent": 0.3333333333333333,
+      "rl": 0.06666666666666667,
+      "safedep": 0.044444444444444446,
+      "socket": 0.06666666666666667,
+      "virustotal": 0.7111111111111111
     },
     "detected": {
-      "aikido": 0.15217391304347827,
+      "aikido": 0.15555555555555556,
       "ascan": 1,
-      "ascan-local": 0.8695652173913043,
+      "ascan-local": 0.8888888888888888,
       "ascan-supporter": 1,
       "ascan-zero-day": 1,
-      "ascan-zero-day-local": 0.8695652173913043,
-      "ascan-zero-day-local-llm": 0.9130434782608695,
-      "clamav": 0.21739130434782608,
-      "guarddog": 0.10869565217391304,
-      "malcontent": 0.6086956521739131,
-      "rl": 0.10869565217391304,
-      "safedep": 0.043478260869565216,
-      "socket": 0.06521739130434782,
-      "virustotal": 0.782608695652174
+      "ascan-zero-day-local": 0.8888888888888888,
+      "ascan-zero-day-local-llm": 0.9333333333333333,
+      "clamav": 0.2222222222222222,
+      "guarddog": 0.08888888888888889,
+      "malcontent": 0.6,
+      "rl": 0.08888888888888889,
+      "safedep": 0.044444444444444446,
+      "socket": 0.06666666666666667,
+      "virustotal": 0.8
     },
     "false_positive": {
       "aikido": 0,
@@ -3947,7 +3906,60 @@
       "socket": 0,
       "virustotal": 0
     },
-    "bad": 46,
+    "bad": 45,
+    "good": 50
+  },
+  {
+    "at": "2026-12-29T20:48:12.447324769Z",
+    "detection": {
+      "aikido": 0.13333333333333333,
+      "ascan": 0.8222222222222222,
+      "ascan-local": 0.7333333333333333,
+      "ascan-supporter": 0.8222222222222222,
+      "ascan-zero-day": 0.8222222222222222,
+      "ascan-zero-day-local": 0.7333333333333333,
+      "ascan-zero-day-local-llm": 0.8,
+      "clamav": 0.08888888888888889,
+      "guarddog": 0.044444444444444446,
+      "malcontent": 0.4222222222222222,
+      "rl": 0.08888888888888889,
+      "safedep": 0.044444444444444446,
+      "socket": 0.15555555555555556,
+      "virustotal": 0.5333333333333333
+    },
+    "detected": {
+      "aikido": 0.13333333333333333,
+      "ascan": 0.9111111111111111,
+      "ascan-local": 0.8,
+      "ascan-supporter": 0.9111111111111111,
+      "ascan-zero-day": 0.9111111111111111,
+      "ascan-zero-day-local": 0.8,
+      "ascan-zero-day-local-llm": 0.9111111111111111,
+      "clamav": 0.08888888888888889,
+      "guarddog": 0.06666666666666667,
+      "malcontent": 0.6222222222222222,
+      "rl": 0.13333333333333333,
+      "safedep": 0.044444444444444446,
+      "socket": 0.15555555555555556,
+      "virustotal": 0.6666666666666666
+    },
+    "false_positive": {
+      "aikido": 0,
+      "ascan": 0,
+      "ascan-local": 0,
+      "ascan-supporter": 0,
+      "ascan-zero-day": 0,
+      "ascan-zero-day-local": 0,
+      "ascan-zero-day-local-llm": 0,
+      "clamav": 0,
+      "guarddog": 0.08,
+      "malcontent": 0.02,
+      "rl": 0,
+      "safedep": 0,
+      "socket": 0,
+      "virustotal": 0
+    },
+    "bad": 45,
     "good": 50
   }
 ]
