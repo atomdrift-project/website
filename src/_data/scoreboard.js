@@ -163,15 +163,18 @@ module.exports = function () {
   const dateOptions = { month: "short", day: "numeric", timeZone: "UTC" };
   const period = new Intl.DateTimeFormat("en-US", { ...dateOptions, year: "numeric" });
   const dateFrom = battle.window?.from ? Date.parse(battle.window.from) : end;
-  const byKey = Object.fromEntries(all.rows.map((row) => [row.key, row]));
-  const primary = byKey["ascan-zero-day"] || byKey.ascan;
-  const primaryDetected = primary ? primary.hostile + primary.suspicious : null;
-  const vtDetected = byKey.virustotal ? byKey.virustotal.hostile + byKey.virustotal.suspicious : null;
+  // Match Compare's all-ecosystems window and its standard Atomdrift row.
+  const detected = (key) => {
+    const row = all.rows.find((row) => row.key === key);
+    return row && all.bad ? row.hostile + row.suspicious : null;
+  };
+  const scan = detected("ascan");
+  const vt = detected("virustotal");
   const headline = {
     asOf: end,
-    detected: primaryDetected != null ? Math.round(primaryDetected) : null,
-    moreThanVirusTotal: primaryDetected != null && vtDetected > 0 && primaryDetected > vtDetected
-      ? Math.round(100 * (primaryDetected - vtDetected) / vtDetected)
+    detected: scan,
+    moreThanVirusTotal: scan != null && vt > 0 && scan > vt
+      ? Math.round(100 * (scan - vt) / vt)
       : null,
   };
   return {

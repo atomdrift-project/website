@@ -20,8 +20,8 @@ tool: scan
 
     {% set result = scoreboard.headline %}
     {% if result.detected != null %}
-    <p>As of {{ result.asOf | dateDisplay }}, Scan flags
-    <strong>{{ result.detected }}% of zero-day malware</strong> in our tests{% if result.moreThanVirusTotal %}
+    <p>In our {% if scoreboard.days %}{{ scoreboard.days }}-day {% endif %}test ending {{ result.asOf | dateDisplay }}, Scan flagged
+    <strong>{{ result.detected | pct1 }}% of zero-day malware</strong>{% if result.moreThanVirusTotal %}
     &mdash; {{ result.moreThanVirusTotal }}% more than VirusTotal{% endif %}.
     It works <a href="/scan/privacy/#scanning-offline">offline</a>, too!
     <a href="/compare/#compare-competitive">See results&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
